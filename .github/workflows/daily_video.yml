@@ -1,0 +1,136 @@
+name: Daily Finance Short
+
+# Every day: pick an unused topic -> clone the voice -> render -> upload UNLISTED to @TheMoneyMathTV
+# -> save the used topic back to data/cloud_history.json -> tell Zapier (which emails the link).
+# The repo is public, so this log is public: nothing below prints a secret or the voice file.
+
+on:
+  schedule:
+    - cron: '0 6 * * *'          # 06:00 UTC = 11:30 IST
+  workflow_dispatch: {}
+
+permissions:
+  contents: write                # to commit data/cloud_history.json after an upload
+
+concurrency:
+  group: daily-video
+  cancel-in-progress: false
+
+jobs:
+  make-short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      PYTHONIOENCODING: utf-8
+      HISTORY_PATH: data/cloud_history.json
+      IMAGEIO_FFMPEG_EXE: /usr/bin/ffmpeg     # system ffmpeg (has libass for the captions)
+      HF_HOME: ${{ github.workspace }}/.hf-cache
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: System packages (ffmpeg, Arial-compatible fonts)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-liberation fonts-dejavu-core
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Python packages (CPU-only PyTorch)
+        run: |
+          pip install --quiet torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet -r requirements.txt
+
+      - name: Cache voice + caption models
+        uses: actions/cache@v4
+        with:
+          path: .hf-cache
+          key: hf-models-v1
+
+      - name: Write secrets to files (never printed)
+        env:
+          CLIENT_SECRETS: ${{ secrets.YOUTUBE_CLIENT_SECRETS }}
+          TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+          VOICE_PASSPHRASE: ${{ secrets.VOICE_PASSPHRASE }}
+        run: |
+          printf '%s' "$CLIENT_SECRETS" > client_secrets.json
+          printf '%s' "$TOKEN_JSON" > token.json
+          printf '%s' "$VOICE_PASSPHRASE" > /tmp/voice_pass
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 \
+            -in config/my_voice_ref.wav.enc -out config/my_voice_ref.wav -pass file:/tmp/voice_pass
+          rm -f /tmp/voice_pass
+          echo "secrets written, voice clip decrypted ($(stat -c%s config/my_voice_ref.wav) bytes)"
+
+      - name: 1 - Pick topic + exact math
+        id: research
+        run: |
+          set +e
+          python 1_research.py --require-new
+          code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          if [ $code -ne 0 ] && [ $code -ne 3 ]; then exit $code; fi
+
+      - name: 2 - Cloned voice (F5-TTS)
+        if: steps.research.outputs.code == '0'
+        run: python 2_voice.py --engine f5
+
+      - name: 3 - Render
+        if: steps.research.outputs.code == '0'
+        id: render
+        run: |
+          python 3_render.py
+          echo "folder=$(cat output/latest_video.txt)" >> "$GITHUB_OUTPUT"
+
+      - name: 4 - Upload (unlisted, channel-checked)
+        if: steps.research.outputs.code == '0'
+        run: python 4_upload.py --video-dir "${{ steps.render.outputs.folder }}"
+
+      - name: Save used topic
+        if: steps.research.outputs.code == '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/cloud_history.json
+          git commit -m "Used topic: $(python -c "import json;print(json.load(open('data/cloud_history.json'))[-1]['theme_id'])")"
+          git pull --rebase --autostash --quiet && git push --quiet
+
+      - name: Tell Zapier (success)
+        if: steps.research.outputs.code == '0'
+        env:
+          ZAPIER_URL: ${{ secrets.ZAPIER_WEBHOOK_URL }}
+          FOLDER: ${{ steps.render.outputs.folder }}
+        run: |
+          python - <<'EOF'
+          import json, os, urllib.request
+          up = json.load(open(os.path.join(os.environ["FOLDER"], "upload.json"), encoding="utf-8"))
+          meta = json.load(open(os.path.join(os.environ["FOLDER"], "metadata.json"), encoding="utf-8"))
+          body = {"status": "uploaded", "title": meta.get("title"), "url": up.get("url"),
+                  "privacy": up.get("status"), "channel": (up.get("channel") or {}).get("handle"),
+                  "note": "Unlisted. Review it, then set it to Public in YouTube Studio."}
+          req = urllib.request.Request(os.environ["ZAPIER_URL"], json.dumps(body).encode(), {"Content-Type": "application/json"})
+          print("Zapier:", urllib.request.urlopen(req, timeout=30).status)
+          EOF
+
+      - name: Tell Zapier (no new topics)
+        if: steps.research.outputs.code == '3'
+        env:
+          ZAPIER_URL: ${{ secrets.ZAPIER_WEBHOOK_URL }}
+        run: |
+          curl -sS -o /dev/null -w "Zapier: %{http_code}\n" -X POST -H "Content-Type: application/json" \
+            -d '{"status":"no_new_topics","note":"Every topic template is used. Add new themes before the next run. Nothing was uploaded."}' "$ZAPIER_URL"
+
+      - name: Tell Zapier (failed)
+        if: failure()
+        env:
+          ZAPIER_URL: ${{ secrets.ZAPIER_WEBHOOK_URL }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          curl -sS -o /dev/null -w "Zapier: %{http_code}\n" -X POST -H "Content-Type: application/json" \
+            -d "{\"status\":\"failed\",\"run\":\"$RUN_URL\",\"note\":\"Nothing new was published. Open the run log to see which step failed.\"}" "$ZAPIER_URL"
+
+      - name: Remove secrets and voice from the runner
+        if: always()
+        run: rm -f client_secrets.json token.json config/my_voice_ref.wav

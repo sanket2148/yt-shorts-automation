@@ -1,0 +1,39 @@
+# ── Secrets: NEVER commit (they go in GitHub repository secrets) ──
+client_secrets.json
+token.json
+token_*.json
+_github_secrets/
+*.pem
+.env
+
+# ── Voice: only the ENCRYPTED reference clip (config/my_voice_ref.wav.enc) is committed ──
+config/*.wav
+config/*.m4a
+config/*.mp3
+config/*.aac
+config/*.ogg
+config/*.flac
+
+# ── Big / local-only stuff ──
+.venv/
+__pycache__/
+*.pyc
+vendor/
+output/
+shorts3d/
+faceless-shorts/
+remotion_short/node_modules/
+remotion_short/public/
+remotion_short/props.json
+.agents/
+
+# ── Local experiments ──
+tmp_*.py
+zap_bridge.py
+make_remotion_test.py
+
+# local topic history (the cloud uses data/cloud_history.json)
+data/history.json
+
+# model cache on the CI runner
+.hf-cache/
