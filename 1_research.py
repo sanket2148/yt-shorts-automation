@@ -18,6 +18,7 @@ import requests
 from bs4 import BeautifulSoup
 
 import finance_calculator
+import topics
 
 HISTORY_PATH = os.environ.get("HISTORY_PATH", os.path.join("data", "history.json"))  # GitHub Actions uses data/cloud_history.json
 
@@ -44,100 +45,9 @@ FINANCE_FEEDS = [
     }
 ]
 
-FINANCE_THEMES = [
-    {
-        "id": "fee_drag",
-        "keywords": ["fee", "advisor", "mutual fund", "expense ratio", "401k", "401(k)", "hidden cost", "portfolio drag"],
-        "calculator": lambda: finance_calculator.calculate_fee_drag(500, 0.08, 0.01, 30),
-        "title_template": "The 1% Fee Costing You {hook_number} 💸",
-        "script_template": (
-            "Did you know a tiny 1% financial advisory fee could cost you {hook_number} in retirement? "
-            "Here is the brutal math most people never see. "
-            "If you invest $500 a month into low-cost index funds earning 8% a year, "
-            "your portfolio grows to {gross_final} over thirty years. "
-            "Only {total_invested} came out of your pocket. "
-            "But if an advisor or mutual fund charges just a 1% fee, your net return drops to 7%. "
-            "Your final balance shrinks to {net_final}. "
-            "That means you handed over {amount_lost} in pure compound wealth for identical investments. "
-            "Always check your expense ratios today. Are you managing your own funds? "
-            "Comment below and subscribe for daily wealth math!"
-        )
-    },
-    {
-        "id": "compound_early",
-        "keywords": ["compound interest", "early investing", "roth ira", "retirement age", "start early", "twenties"],
-        "calculator": lambda: finance_calculator.calculate_compound_early(350, 0.09, 10, 20, 30, 65),
-        "title_template": "Starting at 20 vs 30: {hook_number} Mistake 📈",
-        "script_template": (
-            "Waiting just ten years to invest will cost you {hook_number} in cold hard cash. "
-            "Look at this wealth math. "
-            "Person A invests $350 a month from age 20 to 30, puts in just {invested_a} total, and never deposits another dime. "
-            "By age 65, that small sum compounds to {final_a}. "
-            "Now look at Person B. They wait until age 30, but invest $350 every single month for thirty-five years straight, "
-            "putting in {invested_b} out of pocket. "
-            "Their final balance is only {final_b}. "
-            "Person A invested {invested_diff} less, yet retired with {final_diff} more. "
-            "Time in the market beats timing the market every single time. "
-            "What age did you start investing? Tell us in the comments!"
-        )
-    },
-    {
-        "id": "mortgage_cost",
-        "keywords": ["mortgage", "interest rate", "housing", "home price", "fed rate", "refinance", "loan"],
-        "calculator": lambda: finance_calculator.calculate_mortgage_cost(450000, 0.10, 0.071, 0.035, 30),
-        # Primary data behind the rate claims (always cited for this theme)
-        "fixed_sources": [
-            {"title": "Freddie Mac Primary Mortgage Market Survey", "url": "https://www.freddiemac.com/pmms", "publisher": "Freddie Mac"},
-            {"title": "FRED: 30-Year Fixed Rate Mortgage Average", "url": "https://fred.stlouisfed.org/series/MORTGAGE30US", "publisher": "St. Louis Fed"},
-        ],
-        "title_template": "A 7% Mortgage Steals {hook_number} In Interest 🏠",
-        "script_template": (
-            "If you buy a house today at 7.1% interest, you will pay {hook_number} just in bank interest. "
-            "Here is the shocking truth about thirty-year mortgages. "
-            "On a home costing $450,000 with 10% down, you borrow {loan_amount}. "
-            "At 7.1%, your payment is {monthly_pmt}. "
-            "Over thirty years, you do not just pay back {loan_amount}. You pay nearly one million dollars, "
-            "with {hook_number} paid straight to the bank. That is more than the entire price of the house. "
-            "Back in early 2022, at 3.5%, total interest was only $250,000. "
-            "That rate jump costs you an extra {interest_diff}. "
-            "Would you rent and invest the difference, or buy? Let us know below!"
-        )
-    },
-    {
-        "id": "inflation_trap",
-        "keywords": ["inflation", "cash", "savings account", "cpi", "purchasing power", "hysa", "bank"],
-        "calculator": lambda: finance_calculator.calculate_inflation_trap(100000, 0.035, 20),
-        "title_template": "Cash Is A Trap: {hook_number} Lost To Inflation ⚠️",
-        "script_template": (
-            "Keeping $100,000 sitting in cash quietly erased {hook_number} of your purchasing power. "
-            "Here is why cash is the deadliest investment trap. "
-            "At an average inflation rate of 3.5%, prices double every twenty years. "
-            "That $100,000 in your bank account will still say $100,000 on paper. "
-            "But in the real world, its true buying power plummets to just {final_purchasing_power}. "
-            "You lost {hook_number} in real wealth without ever seeing a minus sign on your bank statement. "
-            "Cash gives the illusion of safety, but guaranteed inflation guarantees loss. "
-            "Keep an emergency fund, and invest the rest in productive assets. "
-            "How much cash do you keep on hand? Share your strategy below!"
-        )
-    },
-    {
-        "id": "sp500_millionaire",
-        "keywords": ["s&p 500", "index fund", "voo", "millionaire", "passive income", "etf", "vanguard", "wealth"],
-        "calculator": lambda: finance_calculator.calculate_sp500_millionaire(450, 0.10, 30),
-        "title_template": "$450 A Month Builds A {hook_number} Portfolio 💰",
-        "script_template": (
-            "You do not need a six-figure salary to build a fortune of {hook_number}. "
-            "Here is the simple math behind the S&P 500. "
-            "If you invest $450 every month into a broad market index fund averaging 10% annual returns, "
-            "you deposit {total_invested} of your own earnings over thirty years. "
-            "Because of compounding, your final balance reaches an astonishing {final_portfolio}. "
-            "Over {interest_gained} of that total is pure profit that you never worked for. "
-            "Compound interest does all the heavy lifting while you sleep. "
-            "Consistency always beats trying to pick winning stocks. "
-            "Which index fund is your favorite? Tell us in the comments and subscribe for daily wealth math!"
-        )
-    }
-]
+# Topics live in topics.py: 15 themes x several number variants, each one a different video.
+FINANCE_THEMES = topics.THEMES
+THEME_BY_ID = {t["id"]: t for t in FINANCE_THEMES}
 
 
 def load_history() -> list:
@@ -200,45 +110,58 @@ class NoNewTopics(Exception):
     pass
 
 
+def used_topics(history: list):
+    """Topic keys already made, and the position of each theme's latest video in the history."""
+    used, last_used = set(), {}
+    for i, h in enumerate(history):
+        theme = THEME_BY_ID.get(h.get("theme_id"))
+        if not theme:
+            continue
+        # Entries from before variants existed count as the theme's first (original) variant
+        used.add(h.get("topic_key") or topics.variant_key(theme["id"], theme["variants"][0]))
+        last_used[theme["id"]] = i
+    return used, last_used
+
+
+def headline_for(theme: dict, candidates: list):
+    for cand in candidates:
+        text = f"{cand['title']} {cand.get('summary', '')}".lower()
+        if any(k in text for k in theme["keywords"]):
+            return cand
+    return None
+
+
 def match_theme_and_deduplicate(candidates: list, history: list, require_new: bool = False):
     """
-    Matches live headlines to our high-RPM wealth math themes.
-    Picks a theme not recently covered in data/history.json.
+    Picks the next video: a theme/number combination never made before.
+    Themes rotate (the one used longest ago, or never, goes first), so the channel does not
+    repeat a subject two days in a row; among equally fresh themes, one in today's news wins.
+    Returns (theme, params, candidate headline).
     """
-    past_theme_ids = {h.get("theme_id") for h in history if "theme_id" in h}
-    
-    # Priority ranking of themes based on freshness
-    available_themes = [t for t in FINANCE_THEMES if t["id"] not in past_theme_ids]
-    if not available_themes:
+    used, last_used = used_topics(history)
+    options = []
+    for order, theme in enumerate(FINANCE_THEMES):
+        free = [v for v in theme["variants"] if topics.variant_key(theme["id"], v) not in used]
+        if free:
+            options.append((theme, free[0], order))
+
+    if not options:
         if require_new:
-            raise NoNewTopics("Every topic template has already been used; add new themes to FINANCE_THEMES.")
-        # If all covered, reset and allow oldest
-        available_themes = FINANCE_THEMES
+            raise NoNewTopics("Every topic and number variant has been used; add variants in topics.py.")
+        oldest = min(FINANCE_THEMES, key=lambda t: last_used.get(t["id"], -1))
+        options = [(oldest, oldest["variants"][0], 0)]
 
-    best_match = None
-    best_candidate = None
-
-    for theme in available_themes:
-        for cand in candidates:
-            text = f"{cand['title']} {cand['summary']}".lower()
-            if any(k in text for k in theme["keywords"]):
-                best_match = theme
-                best_candidate = cand
-                break
-        if best_match:
-            break
-
-    # If no RSS headline matched directly, select the freshest high-RPM theme
-    if not best_match:
-        best_match = available_themes[0]
-        best_candidate = {
-            "title": f"Wealth Math: {best_match['id'].replace('_', ' ').title()}",
-            "link": "https://www.cnbc.com/personal-finance/",
-            "feed_name": "Calculated Theme"
-        }
-
-    print(f"[1_research] Selected theme: '{best_match['id']}' (Title context: '{best_candidate['title'][:50]}...')")
-    return best_match, best_candidate
+    options.sort(key=lambda o: (last_used.get(o[0]["id"], -1), headline_for(o[0], candidates) is None, o[2]))
+    theme, params, _ = options[0]
+    cand = headline_for(theme, candidates) or {
+        "title": f"Wealth Math: {theme['id'].replace('_', ' ').title()}",
+        "link": "https://www.cnbc.com/personal-finance/",
+        "feed_name": "Calculated Theme",
+    }
+    remaining = sum(len([v for v in t["variants"] if topics.variant_key(t["id"], v) not in used]) for t in FINANCE_THEMES)
+    print(f"[1_research] Selected: {topics.variant_key(theme['id'], params)} "
+          f"(news context: '{cand['title'][:50]}...'); {remaining - 1} unused topics left after this one")
+    return theme, params, cand
 
 
 def cross_check_finance_sources(query_text: str, initial_url: str) -> list:
@@ -315,7 +238,7 @@ def speech_friendly_money(script: str) -> str:
     return re.sub(r"(?:(\b[A-Za-z]+) )?\$(\d[\d,]*\d)(?![\d,]*\s*(?:million|billion))", repl, script)
 
 
-def generate_finance_metadata(theme: dict, candidate: dict, sources: list) -> dict:
+def generate_finance_metadata(theme: dict, params: dict, candidate: dict, sources: list) -> dict:
     """
     Runs deterministic finance calculator and crafts metadata:
     - title under 58 chars
@@ -324,7 +247,7 @@ def generate_finance_metadata(theme: dict, candidate: dict, sources: list) -> di
     - chart_data
     - description with disclaimer + sources
     """
-    calc = theme["calculator"]()
+    calc = theme["calc"](**params)
     # Theme's primary data sources first, then the news story; skip opaque Google News redirects
     news = [s for s in sources if "news.google.com/rss/articles" not in s["url"]]
     merged = []
@@ -335,30 +258,26 @@ def generate_finance_metadata(theme: dict, candidate: dict, sources: list) -> di
     hook_number = calc["hook_number"]
     hook_label = calc["hook_label"]
 
-    title = theme["title_template"].format(hook_number=hook_number)
+    # Fill templates with exactly computed values + this variant's inputs ({p_years}, {p_apr}, ...)
+    format_kwargs = {k: v for k, v in calc.items() if isinstance(v, str)}
+    format_kwargs.update({f"p_{k}": topics.fmt_param(k, v) for k, v in params.items()})
+    format_kwargs.update(theme.get("extra", lambda p, c: {})(params, calc))
+    format_kwargs["hook_number"] = hook_number
+
+    title = theme["title_template"].format(**format_kwargs)
     # Ensure title is strictly under 58 characters
     if len(title) > 57:
         title = title[:54].rsplit(" ", 1)[0] + " 💸"
 
-    # Fill script template with mathematically exact variables
-    format_kwargs = {k: v for k, v in calc.items() if isinstance(v, str)}
-    format_kwargs["hook_number"] = hook_number
     script = speech_friendly_money(theme["script_template"].format(**format_kwargs))
     word_count = len(script.split())
 
     # Build description
     source_lines = [f"{i}. {s['url']}" for i, s in enumerate(sources, 1)]
-    summaries = {
-        "fee_drag": "A 1% fee sounds tiny. Here is exactly how much it compounds into over 30 years.",
-        "compound_early": "Starting 10 years earlier beats investing for 35 years. Here is the exact compound interest math.",
-        "mortgage_cost": "Today's mortgage rates change the true cost of a home. Here is the exact interest math on a 30-year loan.",
-        "inflation_trap": "Cash feels safe, but inflation quietly shrinks it. Here is exactly how much buying power you lose.",
-        "sp500_millionaire": "You don't need a huge salary to build wealth. Here is the exact math of investing monthly in an index fund.",
-    }
     hashtags = " ".join(metadata_tags := ["#Shorts", "#PersonalFinance", "#MoneyMath", "#Investing", "#Wealth"])
     description = (
         f"{calc['headline']}\n\n"
-        f"{summaries.get(theme['id'], 'Here is the exact money math, calculated step by step.')}\n"
+        f"{theme.get('summary', 'Here is the exact money math, calculated step by step.')}\n"
         f"All numbers are calculated exactly; rates and sources are listed below.\n\n"
         f"Disclaimer: This video is for educational and entertainment purposes only and does not constitute financial, legal, or tax advice.\n\n"
         f"Sources:\n" + "\n".join(source_lines) + f"\n\n{hashtags}"
@@ -366,6 +285,8 @@ def generate_finance_metadata(theme: dict, candidate: dict, sources: list) -> di
 
     metadata = {
         "theme_id": theme["id"],
+        "topic_key": topics.variant_key(theme["id"], params),
+        "params": params,
         "title": title,
         "hook_number": hook_number,
         "hook_label": hook_label,
@@ -387,25 +308,29 @@ def main():
     parser.add_argument("--output", type=str, default="output/metadata.json", help="Path to output metadata JSON")
     parser.add_argument("--require-new", action="store_true",
                         help="Exit with code 3 instead of repeating a topic when every theme is used (for scheduled runs)")
-    parser.add_argument("--theme", type=str, default=None, help="Optional manual theme override (fee_drag, mortgage_cost, compound_early, inflation_trap, sp500_millionaire)")
+    parser.add_argument("--theme", type=str, default=None, help="Optional manual theme override (any id in topics.py)")
+    parser.add_argument("--variant", type=int, default=0, help="With --theme: which number variant (0 = original)")
     args = parser.parse_args()
 
     os.makedirs(os.path.dirname(args.output) or ".", exist_ok=True)
     history = load_history()
 
     if args.theme:
-        matched_theme = next((t for t in FINANCE_THEMES if t["id"] == args.theme), FINANCE_THEMES[0])
+        matched_theme = THEME_BY_ID.get(args.theme)
+        if not matched_theme:
+            sys.exit(f"[1_research] Unknown theme '{args.theme}'. Choose from: {', '.join(THEME_BY_ID)}")
+        params = matched_theme["variants"][min(args.variant, len(matched_theme["variants"]) - 1)]
         candidate = {"title": f"Manual {args.theme}", "link": "https://www.cnbc.com/personal-finance/"}
     else:
         candidates = fetch_finance_entries()
         try:
-            matched_theme, candidate = match_theme_and_deduplicate(candidates, history, args.require_new)
+            matched_theme, params, candidate = match_theme_and_deduplicate(candidates, history, args.require_new)
         except NoNewTopics as e:
             print(f"[1_research] STOP: {e}")
             sys.exit(3)
 
     sources = cross_check_finance_sources(candidate["title"], candidate.get("link", ""))
-    metadata = generate_finance_metadata(matched_theme, candidate, sources)
+    metadata = generate_finance_metadata(matched_theme, params, candidate, sources)
 
     # Validate constraints
     assert len(metadata["title"]) <= 58, f"Title length {len(metadata['title'])} exceeds 58 characters!"
@@ -421,6 +346,7 @@ def main():
     # Save to history
     save_history({
         "theme_id": metadata["theme_id"],
+        "topic_key": metadata["topic_key"],
         "title": metadata["title"],
         "hook_number": metadata["hook_number"],
         "date": metadata["generated_at"]

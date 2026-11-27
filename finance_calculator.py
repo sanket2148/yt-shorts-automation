@@ -7,6 +7,11 @@ inflation erosion, and wealth accumulation calculations for Tier-1 finance audie
 from typing import Dict, Any, List
 
 
+def _pct(x: float) -> str:
+    """0.08 -> '8%', 0.071 -> '7.1%', 0.0025 -> '0.25%'."""
+    return f"{x * 100:.2f}".rstrip("0").rstrip(".") + "%"
+
+
 def calculate_fee_drag(
     monthly_contrib: float = 500.0,
     annual_return: float = 0.08,
@@ -44,25 +49,25 @@ def calculate_fee_drag(
     return {
         "scenario": "fee_drag",
         "hook_number": f"${final_lost:,.0f}",
-        "hook_label": "LOST TO 1% ADVISORY FEES",
-        "headline": f"A tiny 1% fee silently siphons ${final_lost:,.0f} from your retirement.",
+        "hook_label": f"LOST TO {_pct(fee_pct)} FEES",
+        "headline": f"A tiny {_pct(fee_pct)} fee silently siphons ${final_lost:,.0f} from your retirement.",
         "total_invested": f"${total_invested:,.0f}",
         "gross_final": f"${final_gross:,.0f}",
         "net_final": f"${final_net:,.0f}",
         "amount_lost": f"${final_lost:,.0f}",
         "chart_data": {
             "type": "area",
-            "title": "Portfolio Value vs 1% Fee Drag",
+            "title": f"Portfolio Value vs {_pct(fee_pct)} Fee Drag",
             "x_label": "Years Invested",
             "y_label": "Portfolio ($)",
             "x_ticks": timeline_years,
             "series": [
                 {"name": "No Fee (Index Fund)", "values": series_gross, "color": "#10B981"},
-                {"name": "1% Fee Portfolio", "values": series_net, "color": "#EF4444"}
+                {"name": f"{_pct(fee_pct)} Fee Portfolio", "values": series_net, "color": "#EF4444"}
             ]
         },
         "key_facts": [
-            {"badge": "TOTAL COST", "metric": f"${final_lost:,.0f}", "detail": "Total wealth consumed by 1% fee"},
+            {"badge": "TOTAL COST", "metric": f"${final_lost:,.0f}", "detail": f"Total wealth consumed by {_pct(fee_pct)} fee"},
             {"badge": "OUT-OF-POCKET", "metric": f"${total_invested:,.0f}", "detail": f"Invested: ${monthly_contrib:.0f}/mo over {years} yrs"},
             {"badge": "TRUE RETURN", "metric": f"${final_gross:,.0f}", "detail": "Value with low-cost index funds"}
         ]
@@ -100,25 +105,28 @@ def calculate_mortgage_cost(
         "scenario": "mortgage_cost",
         "hook_number": f"${interest_high:,.0f}",
         "hook_label": "PURE INTEREST PAID TO BANK",
-        "headline": f"At 7.1% interest, you pay ${interest_high:,.0f} just for borrowing.",
+        "headline": f"At {_pct(rate_high)} interest, you pay ${interest_high:,.0f} just for borrowing.",
         "loan_amount": f"${loan_amount:,.0f}",
         "monthly_pmt": f"${pmt_high:,.0f}/mo",
+        "pmt_plain": f"${pmt_high:,.0f}",
+        "total_high": f"${total_high:,.0f}",
+        "interest_low": f"${interest_low:,.0f}",
         "interest_diff": f"${interest_diff:,.0f}",
         "chart_data": {
             "type": "bar",
             "title": "Loan Principal vs Total Interest Paid",
             "x_label": "Mortgage Scenario",
             "y_label": "Dollars ($)",
-            "categories": ["3.5% Rate (Early 2022)", "7.1% Rate (Today)"],
+            "categories": [f"{_pct(rate_low)} Rate (Early 2022)", f"{_pct(rate_high)} Rate"],
             "series": [
                 {"name": "Principal Borrowed", "values": [round(loan_amount), round(loan_amount)], "color": "#38BDF8"},
                 {"name": "Total Interest Paid", "values": [round(interest_low), round(interest_high)], "color": "#EF4444"}
             ]
         },
         "key_facts": [
-            {"badge": "TOTAL INTEREST", "metric": f"${interest_high:,.0f}", "detail": f"Paid on a ${loan_amount:,.0f} mortgage at 7.1%"},
+            {"badge": "TOTAL INTEREST", "metric": f"${interest_high:,.0f}", "detail": f"Paid on a ${loan_amount:,.0f} mortgage at {_pct(rate_high)}"},
             {"badge": "MONTHLY COST", "metric": f"${pmt_high:,.0f}/MO", "detail": f"Principal + interest payment"},
-            {"badge": "RATE PENALTY", "metric": f"+${interest_diff:,.0f}", "detail": "Extra interest paid vs 3.5% rate"}
+            {"badge": "RATE PENALTY", "metric": f"+${interest_diff:,.0f}", "detail": f"Extra interest paid vs {_pct(rate_low)} rate"}
         ]
     }
 
@@ -219,11 +227,11 @@ def calculate_inflation_trap(
         "scenario": "inflation_trap",
         "hook_number": f"${eroded:,.0f}",
         "hook_label": "PURCHASING POWER ERASED",
-        "headline": f"Inflation quietly stole ${eroded:,.0f} from $100,000 in cash.",
+        "headline": f"Inflation quietly stole ${eroded:,.0f} from ${cash_amount:,.0f} in cash.",
         "final_purchasing_power": f"${real_values[-1]:,.0f}",
         "chart_data": {
             "type": "line",
-            "title": "$100,000 Real Cash Value (3.5% Inflation)",
+            "title": f"${cash_amount:,.0f} Real Cash Value ({_pct(inflation_rate)} Inflation)",
             "x_label": "Years in Cash",
             "y_label": "Real Purchasing Power ($)",
             "x_ticks": timeline,
@@ -233,7 +241,7 @@ def calculate_inflation_trap(
         },
         "key_facts": [
             {"badge": "VALUE LOST", "metric": f"${eroded:,.0f}", "detail": f"Purchasing power erased over {years} years"},
-            {"badge": "REMAINING VALUE", "metric": f"${real_values[-1]:,.0f}", "detail": "True value of your $100,000"},
+            {"badge": "REMAINING VALUE", "metric": f"${real_values[-1]:,.0f}", "detail": f"True value of your ${cash_amount:,.0f}"},
             {"badge": "INFLATION RATE", "metric": f"{inflation_rate*100:.1f}% / YEAR", "detail": "Silent annual tax on uninvested cash"}
         ]
     }
@@ -270,13 +278,13 @@ def calculate_sp500_millionaire(
         "scenario": "sp500_millionaire",
         "hook_number": f"${final_portfolio:,.0f}",
         "hook_label": "RETIREMENT NEST EGG",
-        "headline": f"Investing $450 a month turns into ${final_portfolio:,.0f}.",
+        "headline": f"Investing ${monthly_contrib:,.0f} a month turns into ${final_portfolio:,.0f}.",
         "final_portfolio": f"${final_portfolio:,.0f}",
         "total_invested": f"${final_invested:,.0f}",
         "interest_gained": f"${interest_gained:,.0f}",
         "chart_data": {
             "type": "area",
-            "title": "$450/Month: Contributions vs Pure Growth",
+            "title": f"${monthly_contrib:,.0f}/Month: Contributions vs Pure Growth",
             "x_label": "Years Invested",
             "y_label": "Value ($)",
             "x_ticks": timeline,
@@ -286,7 +294,7 @@ def calculate_sp500_millionaire(
             ]
         },
         "key_facts": [
-            {"badge": "FINAL WEALTH", "metric": f"${final_portfolio:,.0f}", "detail": f"Reached with ${monthly_contrib:.0f}/month at 10% return"},
+            {"badge": "FINAL WEALTH", "metric": f"${final_portfolio:,.0f}", "detail": f"Reached with ${monthly_contrib:.0f}/month at {_pct(annual_return)} return"},
             {"badge": "OUT OF POCKET", "metric": f"${final_invested:,.0f}", "detail": "Total amount you actually deposited"},
             {"badge": "PURE COMPOUND", "metric": f"{growth_share:.0f}% OF TOTAL", "detail": f"${interest_gained:,.0f} is free compound interest"}
         ]
