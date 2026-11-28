@@ -17,7 +17,7 @@ permissions:
 
 concurrency:
   group: daily-video
-  cancel-in-progress: false
+  cancel-in-progress: true      # a newer run (e.g. a fix) replaces one still running
 
 jobs:
   make-short:
