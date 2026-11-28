@@ -1,6 +1,6 @@
 name: Daily Finance Short
 
-# Every day: pick an unused topic -> clone the voice -> render -> upload UNLISTED to @TheMoneyMathTV
+# Every day: pick an unused topic -> Sam vs Jo story -> clone the voice -> Tall Tale 3D render -> upload UNLISTED to @TheMoneyMathTV
 # -> save the used topic back to data/cloud_history.json -> tell Zapier (which emails the link).
 # The repo is public, so this log is public: nothing below prints a secret or the voice file.
 
@@ -22,7 +22,7 @@ concurrency:
 jobs:
   make-short:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 360          # GitHub's maximum; the 3D render runs on the CPU
     env:
       PYTHONIOENCODING: utf-8
       HISTORY_PATH: data/cloud_history.json
@@ -31,6 +31,13 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+
+      - name: Test or real run
+        id: mode
+        # a push whose run_now.txt says "test" renders the video but does NOT upload or use up the topic
+        run: |
+          if [ "${{ github.event_name }}" = "push" ] && grep -qi test run_now.txt; then echo "test=1" >> "$GITHUB_OUTPUT"; echo "TEST RUN: no upload";
+          else echo "test=0" >> "$GITHUB_OUTPUT"; fi
 
       - name: System packages (ffmpeg, Arial-compatible fonts)
         run: |
@@ -42,6 +49,10 @@ jobs:
           python-version: '3.12'
           cache: pip
 
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
       - name: Python packages (CPU-only PyTorch)
         run: |
           pip install --quiet torch torchaudio --index-url https://download.pytorch.org/whl/cpu
@@ -51,7 +62,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: .hf-cache
-          key: hf-models-v1
+          key: hf-models-v2
 
       - name: Write secrets to files (never printed)
         env:
@@ -76,23 +87,38 @@ jobs:
           echo "code=$code" >> "$GITHUB_OUTPUT"
           if [ $code -ne 0 ] && [ $code -ne 3 ]; then exit $code; fi
 
+      - name: 1b - Sam vs Jo story
+        if: steps.research.outputs.code == '0'
+        run: python make_story.py
+
       - name: 2 - Cloned voice (F5-TTS)
         if: steps.research.outputs.code == '0'
         run: python 2_voice.py --engine f5
 
-      - name: 3 - Render
+      - name: 3 - Render Tall Tale 3D
         if: steps.research.outputs.code == '0'
         id: render
         run: |
-          python 3_render.py
+          python render_talltale.py
           echo "folder=$(cat output/latest_video.txt)" >> "$GITHUB_OUTPUT"
 
+      - name: Keep the video + contact sheet (downloadable from the run page for 7 days)
+        if: always() && steps.research.outputs.code == '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: talltale-video
+          path: |
+            output/final_short.mp4
+            talltale/script.json
+          retention-days: 7
+          if-no-files-found: ignore
+
       - name: 4 - Upload (unlisted, channel-checked)
-        if: steps.research.outputs.code == '0'
+        if: steps.research.outputs.code == '0' && steps.mode.outputs.test != '1'
         run: python 4_upload.py --video-dir "${{ steps.render.outputs.folder }}"
 
       - name: Save used topic
-        if: steps.research.outputs.code == '0'
+        if: steps.research.outputs.code == '0' && steps.mode.outputs.test != '1'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -101,7 +127,7 @@ jobs:
           git pull --rebase --autostash --quiet && git push --quiet
 
       - name: Tell Zapier (success)
-        if: steps.research.outputs.code == '0'
+        if: steps.research.outputs.code == '0' && steps.mode.outputs.test != '1'
         env:
           ZAPIER_URL: ${{ secrets.ZAPIER_WEBHOOK_URL }}
           FOLDER: ${{ steps.render.outputs.folder }}

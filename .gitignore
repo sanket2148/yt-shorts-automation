@@ -37,3 +37,9 @@ data/history.json
 
 # model cache on the CI runner
 .hf-cache/
+
+# Tall Tale working files (made fresh on every run)
+talltale/data/
+talltale/renders/
+talltale/review/
+talltale/script.json
