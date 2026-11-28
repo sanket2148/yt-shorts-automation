@@ -8,6 +8,9 @@ on:
   schedule:
     - cron: '0 6 * * *'          # 06:00 UTC = 11:30 IST
   workflow_dispatch: {}
+  push:                          # also runs when run_now.txt changes (start a run with a git push)
+    branches: [main]
+    paths: ['run_now.txt']
 
 permissions:
   contents: write                # to commit data/cloud_history.json after an upload
