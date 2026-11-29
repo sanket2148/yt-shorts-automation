@@ -26,5 +26,12 @@
     "title": "$450 A Month Builds $1,017,220 💰",
     "hook_number": "$1,017,220",
     "date": "2026-11-28T15:19:54.972549+00:00"
+  },
+  {
+    "theme_id": "car_loan_term",
+    "topic_key": "car_loan_term:apr=0.08,long_months=72,principal=40000,short_months=48",
+    "title": "The Long Car Loan Trap: $3,623 Extra 🚗",
+    "hook_number": "$3,623",
+    "date": "2026-11-29T15:21:31.459825+00:00"
   }
 ]
