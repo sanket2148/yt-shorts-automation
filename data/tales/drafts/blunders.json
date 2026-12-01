@@ -1,0 +1,1456 @@
+[
+  {
+    "id": "pizza_bitcoin",
+    "title": "He Paid 10,000 Bitcoin For 2 Pizzas 🍕",
+    "hero": "geek",
+    "other": "man",
+    "set": {
+      "sign": "PIZZA PALACE",
+      "counter": "ORDERS",
+      "poster": [
+        "!HOT",
+        "PIZZA"
+      ],
+      "wall": "#7A2E2E"
+    },
+    "lines": [
+      {
+        "text": "A programmer paid ^10,000 Bitcoin for two pizzas.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "happy",
+        "card": {
+          "label": "TWO PIZZAS",
+          "value": "10,000 BTC",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "In May 2010, Florida coder Laszlo Hanyecz posted online: who'll bring me pizza for Bitcoin?",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "sly"
+      },
+      {
+        "text": "Someone pointed out those coins were worth only about ^$41.",
+        "shot": "banker_sad",
+        "card": {
+          "label": "COINS WORTH",
+          "value": "$41",
+          "color": "red"
+        }
+      },
+      {
+        "text": "On May 22, a 19-year-old named Jeremy Sturdivant took the deal.",
+        "shot": "fence"
+      },
+      {
+        "text": "Two large Papa John's pizzas arrived for Laszlo.",
+        "shot": "pan",
+        "prop": "parcels"
+      },
+      {
+        "text": "Laszlo happily handed over the ^10,000 Bitcoin.",
+        "shot": "counter_stack",
+        "who": "hero",
+        "card": {
+          "label": "HE PAID",
+          "value": "10,000 BTC",
+          "color": "red"
+        }
+      },
+      {
+        "text": "But in 2021, Bitcoin hit an all-time high of about ^$68,990 per coin.",
+        "shot": "banker_laugh",
+        "card": {
+          "label": "2021 HIGH",
+          "value": "$68,990",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "At that price, those pizza coins would have been worth about ^$690 million.",
+        "shot": "fence_react",
+        "who": "other",
+        "card": {
+          "label": "PIZZA COINS",
+          "value": "$690M",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "Lesson: what you spend today has a future price. Know what you're really giving up.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "dizzy"
+      },
+      {
+        "text": "and that's how, back in 2010,",
+        "shot": "end",
+        "cards": [
+          {
+            "label": "HE PAID",
+            "value": "10,000 BTC",
+            "color": "red"
+          },
+          {
+            "label": "2021 PEAK",
+            "value": "$690M",
+            "color": "gold"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "10,000 BTC at bitcoin's 2021 all-time high of $68,990 (CoinDesk)",
+        "expr": "10000*68990",
+        "shown": "$690 million"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Laszlo Hanyecz, a Florida programmer, bought two pizzas with bitcoin on May 22, 2010",
+        "source": "https://www.coindesk.com/learn/what-is-bitcoin-pizza-day/",
+        "quote": "The occasion commemorates an early cryptocurrency adopter who bought two pizzas using bitcoin on May 22, 2010."
+      },
+      {
+        "claim": "He was a Floridian programmer",
+        "source": "https://www.coindesk.com/learn/what-is-bitcoin-pizza-day/",
+        "quote": "The person in question was a Floridian programmer named Laszlo Hanyecz, who was also an early bitcoin miner."
+      },
+      {
+        "claim": "On May 18 he posted on Bitcointalk offering 10,000 BTC for two large pizzas",
+        "source": "https://www.coindesk.com/learn/what-is-bitcoin-pizza-day/",
+        "quote": "On May 18, Hanyecz announced on a forum called Bitcointalk.org that he was looking to buy pizza – preferably two large ones – using bitcoin. He offered 10,000 BTC to anyone who would be willing to order, collect and bring them to him."
+      },
+      {
+        "claim": "The 10,000 BTC were worth about $41 at the time",
+        "source": "https://www.coindesk.com/learn/what-is-bitcoin-pizza-day/",
+        "quote": "Someone pointed out that he could get $41 for those bitcoins on a certain exchange website"
+      },
+      {
+        "claim": "Papa John's pizzas, bought from 19-year-old Jeremy Sturdivant; 10,000 bitcoins traded",
+        "source": "https://www.coindesk.com/learn/what-is-bitcoin-pizza-day/",
+        "quote": "“I just want to report that I successfully traded 10,000 bitcoins for pizza.” The pizzas were made by Papa John’s, but Hanyecz had bought them secondhand from an 19-year-old named Jeremy Sturdivant"
+      },
+      {
+        "claim": "At bitcoin's all-time high of $68,990 the coins would have been worth around $690 million",
+        "source": "https://www.coindesk.com/learn/what-is-bitcoin-pizza-day/",
+        "quote": "if Hanyecz had hypothetically sold his entire stash at bitcoin’s all-time high of $68,990, he could have made around $690 million"
+      }
+    ],
+    "description": "On May 22, 2010, programmer Laszlo Hanyecz traded 10,000 Bitcoin for two Papa John's pizzas, the first known Bitcoin purchase of physical goods. At the 2021 high, those coins would have been worth about $690 million.",
+    "tags": [
+      "bitcoin",
+      "bitcoin pizza day",
+      "laszlo hanyecz",
+      "crypto history",
+      "money story",
+      "opportunity cost",
+      "personal finance",
+      "shorts"
+    ]
+  },
+  {
+    "id": "landfill_bitcoin",
+    "title": "8,000 Bitcoin Buried In A Landfill 🗑️",
+    "hero": "man",
+    "other": "oldman",
+    "set": {
+      "sign": "CITY COUNCIL",
+      "counter": "WASTE",
+      "poster": [
+        "!NO",
+        "ENTRY"
+      ],
+      "wall": "#2E4A3A"
+    },
+    "lines": [
+      {
+        "text": "Under a Welsh landfill lies the key to ^8,000 Bitcoin.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "worried",
+        "card": {
+          "label": "LOST KEY",
+          "value": "8,000 BTC",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "In early 2009, James Howells mined those coins at his home in Newport.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "proud"
+      },
+      {
+        "text": "In August 2013, the drive holding his private key was dumped there by mistake.",
+        "shot": "counter",
+        "prop": "key"
+      },
+      {
+        "text": "That autumn Bitcoin soared, and his coins were suddenly worth about ^£9 million.",
+        "shot": "banker_laugh",
+        "card": {
+          "label": "LATE 2013",
+          "value": "£9 MILLION",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "Within weeks, he met the city council to ask about getting the drive back.",
+        "shot": "banker",
+        "mood": "neutral"
+      },
+      {
+        "text": "He even offered the city ^10% of whatever he recovered.",
+        "shot": "counter_stack",
+        "who": "hero",
+        "card": {
+          "label": "OFFER TO CITY",
+          "value": "10%",
+          "color": "green"
+        }
+      },
+      {
+        "text": "He told a court his coins were worth over ^£600 million.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "shock",
+        "card": {
+          "label": "HIS CLAIM",
+          "value": "£600M+",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "But in January 2025, a High Court judge ruled for the council and ended the case.",
+        "shot": "fence_react",
+        "who": "other"
+      },
+      {
+        "text": "Lesson: a fortune is only as safe as its backup. Keep copies of your keys.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "sad"
+      },
+      {
+        "text": "and that's why, as far as we know,",
+        "shot": "end",
+        "cards": [
+          {
+            "label": "LOST",
+            "value": "8,000 BTC",
+            "color": "red"
+          },
+          {
+            "label": "HIS CLAIM",
+            "value": "£600M+",
+            "color": "gold"
+          }
+        ]
+      }
+    ],
+    "math": [],
+    "facts": [
+      {
+        "claim": "Howells mined 8,000 Bitcoin in early 2009 after first running the software at his home in Newport, South Wales",
+        "source": "https://www.bailii.org/ew/cases/EWHC/Ch/2025/22.html",
+        "quote": "On 15 February 2009 the claimant ran Bitcoin software for the first time at his home in Newport, South Wales. In early 2009 he was able to mine 8,000 Bitcoin"
+      },
+      {
+        "claim": "In August 2013 the hard drive with the private key was deposited in error at Docksway Landfill, Newport; he says the coins are worth over £600 million",
+        "source": "https://www.bailii.org/ew/cases/EWHC/Ch/2025/22.html",
+        "quote": "in August 2013 a hard drive containing the private key to his Bitcoin was deposited in error at Docksway Landfill Site, Newport, which is owned and operated by the defendant, Newport City Council. He says that his Bitcoin are now worth in excess of £600 million"
+      },
+      {
+        "claim": "In Oct-Nov 2013 his holding rose to about £9 million",
+        "source": "https://www.bailii.org/ew/cases/EWHC/Ch/2025/22.html",
+        "quote": "In October and November 2013 the value of Bitcoin rose sharply and the claimant's holding increased in value to approximately £9 million."
+      },
+      {
+        "claim": "He met the council on 25 November 2013 about access to the drive",
+        "source": "https://www.bailii.org/ew/cases/EWHC/Ch/2025/22.html",
+        "quote": "The claimant first met with a local representative of the defendant (Mr Gwyn Jones, the Operations Manager) on 25 November 2013 to discuss the question of access to the Hard Drive."
+      },
+      {
+        "claim": "He offered the city 10% of the value recovered",
+        "source": "https://www.bailii.org/ew/cases/EWHC/Ch/2025/22.html",
+        "quote": "his offer to give to the city of Newport 10% of the value he realises from his Bitcoin in the event that he recovers the Hard Drive and the private key"
+      },
+      {
+        "claim": "On 9 January 2025 the High Court gave summary judgment for the council",
+        "source": "https://www.bailii.org/ew/cases/EWHC/Ch/2025/22.html",
+        "quote": "Howells v Newport City Council [2025] EWHC 22 (Ch) (09 January 2025) ... it is open to me to strike out the claim under CPR Part 3 or to give summary judgment for the defendant under CPR Part 24. The latter course seems preferable."
+      }
+    ],
+    "description": "In 2013 a hard drive holding the private key to James Howells' 8,000 Bitcoin went to a Newport landfill by mistake. He spent over a decade trying to get it back, until the High Court ruled for the council in January 2025.",
+    "tags": [
+      "bitcoin",
+      "james howells",
+      "lost bitcoin",
+      "landfill",
+      "crypto",
+      "money story",
+      "backups",
+      "shorts"
+    ]
+  },
+  {
+    "id": "apple_wayne_800",
+    "title": "He Sold 10% Of Apple For $800 🍎",
+    "hero": "oldman",
+    "other": "geek",
+    "set": {
+      "sign": "APPLE CO. 1976",
+      "counter": "CONTRACTS",
+      "poster": [
+        "!10%",
+        "STAKE"
+      ],
+      "wall": "#2E3A5A"
+    },
+    "lines": [
+      {
+        "text": "He owned ^10% of Apple and sold it for $800.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "smug",
+        "card": {
+          "label": "HIS STAKE",
+          "value": "10%",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "In 1976, Ronald Wayne, then 41, started Apple with Steve Jobs and Steve Wozniak.",
+        "shot": "fence"
+      },
+      {
+        "text": "He typed up the partnership papers. Jobs and Wozniak got 45% each.",
+        "shot": "counter",
+        "prop": "paper:DEAL"
+      },
+      {
+        "text": "Twelve days later, he walked away, afraid he'd be personally liable for company debts.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "worried"
+      },
+      {
+        "text": "He cashed out his stake for just ^$800.",
+        "shot": "banker_laugh",
+        "card": {
+          "label": "SOLD FOR",
+          "value": "$800",
+          "color": "red"
+        }
+      },
+      {
+        "text": "Months later, a letter offered ^$1,500 to give up every claim. He signed.",
+        "shot": "banker",
+        "mood": "sly",
+        "card": {
+          "label": "FINAL PAYOUT",
+          "value": "$1,500",
+          "color": "red"
+        }
+      },
+      {
+        "text": "By 2016, a 10% share of Apple was worth almost ^$60 billion.",
+        "shot": "fence_react",
+        "who": "other",
+        "card": {
+          "label": "10% IN 2016",
+          "value": "$60 BILLION",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "He even sold his copy of the contract for ^$500. It later fetched $1.6 million.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "tired",
+        "card": {
+          "label": "CONTRACT SOLD",
+          "value": "$500",
+          "color": "red"
+        }
+      },
+      {
+        "text": "Lesson: selling early caps your upside forever. Know exactly what you're giving away.",
+        "shot": "cash",
+        "who": "other"
+      },
+      {
+        "text": "Wayne says his reasons were sound, even though",
+        "shot": "end",
+        "cards": [
+          {
+            "label": "SOLD FOR",
+            "value": "$800",
+            "color": "red"
+          },
+          {
+            "label": "10% IN 2016",
+            "value": "$60B",
+            "color": "gold"
+          }
+        ]
+      }
+    ],
+    "math": [],
+    "facts": [
+      {
+        "claim": "Wayne was given a 10% stake and cashed out 12 days after Apple's inception for $800",
+        "source": "https://fortune.com/article/apple-cofounder-sold-10-percent-stake-for-800-dollars-would-be-worth-400-billion-today/",
+        "quote": "was originally given a 10% stake in the now $4 trillion computer company. He cashed out just 12 days after Apple’s inception for $800"
+      },
+      {
+        "claim": "The sale happened in 1976",
+        "source": "https://fortune.com/article/apple-cofounder-sold-10-percent-stake-for-800-dollars-would-be-worth-400-billion-today/",
+        "quote": "Apple cofounder Ronald Wayne sold his 10% stake for $800 in 1976"
+      },
+      {
+        "claim": "Wayne was 41; Jobs and Wozniak got 45% each and Wayne 10%; he typed up the documents",
+        "source": "https://www.bbc.com/news/technology-35940300",
+        "quote": "When he was 41, he worked at Atari. ... Wayne typed up the documents there and then, on an IBM typewriter ... Jobs and Wozniak got 45% each, and Wayne had 10%"
+      },
+      {
+        "claim": "Twelve days later he left, fearing personal liability for debts",
+        "source": "https://www.bbc.com/news/technology-35940300",
+        "quote": "Twelve days later Wayne removed himself from the contract. ... \"If the company goes poof, we are individually liable for the debts,\" Wayne explained."
+      },
+      {
+        "claim": "Months later a letter offered $1,500 to sign away all interest",
+        "source": "https://www.bbc.com/news/technology-35940300",
+        "quote": "Months after severing formal ties with Apple, Wayne received a letter. ... In return he was given $1,500."
+      },
+      {
+        "claim": "In 2016 a 10% share of Apple would be worth almost $60bn",
+        "source": "https://www.bbc.com/news/technology-35940300",
+        "quote": "Today, a 10% share of Apple would be worth almost $60bn."
+      },
+      {
+        "claim": "He sold his copy of the contract for $500; it fetched $1.6m at auction in 2011",
+        "source": "https://www.bbc.com/news/technology-35940300",
+        "quote": "selling his copy of the original signed contract, for $500. In 2011, that same document fetched $1.6m at auction."
+      },
+      {
+        "claim": "He says his reasons are still sound",
+        "source": "https://www.bbc.com/news/technology-35940300",
+        "quote": "\"For very excellent reasons that are still sound to me today,\" he said"
+      }
+    ],
+    "description": "Ronald Wayne co-founded Apple in 1976 with a 10% stake, then walked away 12 days later for $800, plus $1,500 later to give up any claim. By 2016 that 10% would have been worth almost $60 billion.",
+    "tags": [
+      "apple",
+      "ronald wayne",
+      "steve jobs",
+      "startup equity",
+      "money story",
+      "investing",
+      "opportunity cost",
+      "shorts"
+    ]
+  },
+  {
+    "id": "blockbuster_netflix_50m",
+    "title": "Blockbuster Passed On Netflix For $50M 📼",
+    "hero": "man",
+    "other": "man",
+    "set": {
+      "sign": "VIDEO RENTALS",
+      "counter": "RETURNS",
+      "poster": [
+        "!LATE",
+        "FEES"
+      ],
+      "wall": "#1E2A5A"
+    },
+    "lines": [
+      {
+        "text": "Blockbuster could have bought Netflix for ^$50 million.",
+        "shot": "banker",
+        "mood": "smug",
+        "card": {
+          "label": "ASKING PRICE",
+          "value": "$50 MILLION",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "In 2000, Netflix was a young DVD rent-by-mail service, and it was losing money.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "worried"
+      },
+      {
+        "text": "Founders Reed Hastings and Marc Randolph sat down with Blockbuster's top executives.",
+        "shot": "fence"
+      },
+      {
+        "text": "Their offer: Blockbuster could buy the whole company for $50 million.",
+        "shot": "counter",
+        "prop": "paper:$50M"
+      },
+      {
+        "text": "Blockbuster said no. Its former CEO says there were never serious talks.",
+        "shot": "banker_laugh"
+      },
+      {
+        "text": "Ten years later, in ^2010, Blockbuster filed for bankruptcy.",
+        "shot": "banker_sad",
+        "card": {
+          "label": "BANKRUPT",
+          "value": "2010",
+          "color": "red"
+        }
+      },
+      {
+        "text": "Netflix kept growing. By 2021, it was worth about ^$231 billion.",
+        "shot": "fence_react",
+        "who": "hero",
+        "card": {
+          "label": "NETFLIX 2021",
+          "value": "$231 BILLION",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "That's about ^4,620 times the price Blockbuster passed on.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "joy",
+        "card": {
+          "label": "TIMES BIGGER",
+          "value": "4,620X",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "Lesson: today's tiny upstart can become tomorrow's giant. Never laugh off change.",
+        "shot": "cash",
+        "who": "hero"
+      },
+      {
+        "text": "and that's how, back in 2000,",
+        "shot": "end",
+        "cards": [
+          {
+            "label": "PASSED ON",
+            "value": "$50M",
+            "color": "red"
+          },
+          {
+            "label": "NETFLIX 2021",
+            "value": "$231B",
+            "color": "gold"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "Netflix value in March 2021 (~$231 billion, Newsweek) divided by the $50 million asking price in 2000",
+        "expr": "231e9/50e6",
+        "shown": "about 4,620 times"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "In 2000 Netflix's co-founders offered the company to Blockbuster for $50 million and Blockbuster declined; the ex-CEO denies serious talks",
+        "source": "https://www.newsweek.com/fact-check-did-blockbuster-turn-down-chance-buy-netflix-50-million-1575557",
+        "quote": "Both Netflix co-founders document that they offered the company to Blockbuster for $50 million in 2000. Blockbuster declined, though its CEO denies that any serious discussions took place."
+      },
+      {
+        "claim": "Hastings and Randolph met Blockbuster's CEO and top executives",
+        "source": "https://www.newsweek.com/fact-check-did-blockbuster-turn-down-chance-buy-netflix-50-million-1575557",
+        "quote": "Netflix's growth eventually landed Hastings and co-founder Marc Randolph at a table with former Blockbuster CEO John Antioco and other top executives."
+      },
+      {
+        "claim": "Netflix was a rent-by-mail service and was losing money",
+        "source": "https://www.newsweek.com/fact-check-did-blockbuster-turn-down-chance-buy-netflix-50-million-1575557",
+        "quote": "While Netflix was growing its subscriber base, it was losing more than it was making, and the co-founders were eager to sell"
+      },
+      {
+        "claim": "Blockbuster filed for bankruptcy protection on Sept. 23, 2010",
+        "source": "https://www.nbcnews.com/id/wbna39321630",
+        "quote": "Sept. 23, 2010 ... filed for bankruptcy protection and said it plans to keep stores and kiosks open as it reorganizes."
+      },
+      {
+        "claim": "Netflix was worth about $231 billion (Newsweek, March 2021)",
+        "source": "https://www.newsweek.com/fact-check-did-blockbuster-turn-down-chance-buy-netflix-50-million-1575557",
+        "quote": "Netflix is now worth about $231 billion."
+      }
+    ],
+    "description": "In 2000, Netflix's founders offered to sell the company to Blockbuster for $50 million. Blockbuster declined, filed for bankruptcy in 2010, and by 2021 Netflix was worth about $231 billion.",
+    "tags": [
+      "netflix",
+      "blockbuster",
+      "business history",
+      "missed opportunity",
+      "money story",
+      "investing",
+      "disruption",
+      "shorts"
+    ]
+  },
+  {
+    "id": "koch_forgotten_bitcoin",
+    "title": "$27 Of Forgotten Bitcoin Bought An Apartment 🏠",
+    "hero": "geek",
+    "other": "man",
+    "set": {
+      "sign": "BITCOIN DESK",
+      "counter": "WALLETS",
+      "poster": [
+        "!NEW",
+        "FLATS"
+      ],
+      "wall": "#2A3E5C"
+    },
+    "lines": [
+      {
+        "text": "A student spent about ^$27 on Bitcoin, then forgot all about it.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "neutral",
+        "card": {
+          "label": "HE SPENT",
+          "value": "$27",
+          "color": "red"
+        }
+      },
+      {
+        "text": "In 2009, Kristoffer Koch of Norway was writing a thesis on encryption.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "proud"
+      },
+      {
+        "text": "He paid 150 Norwegian kroner for ^5,000 bitcoins.",
+        "shot": "banker",
+        "mood": "neutral",
+        "card": {
+          "label": "HIS COINS",
+          "value": "5,000 BTC",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "Then he forgot about them for about four years.",
+        "shot": "counter",
+        "prop": "key"
+      },
+      {
+        "text": "In April 2013, news about Bitcoin jogged his memory, so he checked his wallet.",
+        "shot": "pan",
+        "prop": "paper:NEWS"
+      },
+      {
+        "text": "His ^5,000 coins were now worth about $886,000.",
+        "shot": "fence_react",
+        "who": "hero",
+        "card": {
+          "label": "IN 2013",
+          "value": "$886,000",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "He cashed in one-fifth, about ^20% of his coins.",
+        "shot": "counter_stack",
+        "who": "hero",
+        "card": {
+          "label": "CASHED IN",
+          "value": "20%",
+          "color": "green"
+        }
+      },
+      {
+        "text": "That was enough to buy an apartment in Toyen, a wealthy part of Oslo.",
+        "shot": "cash",
+        "who": "hero"
+      },
+      {
+        "text": "Lesson: small sums held long can grow, but only risk money you can afford to lose.",
+        "shot": "banker_laugh"
+      },
+      {
+        "text": "and that's what happened when, in 2009,",
+        "shot": "end",
+        "cards": [
+          {
+            "label": "HE SPENT",
+            "value": "$27",
+            "color": "red"
+          },
+          {
+            "label": "4 YEARS LATER",
+            "value": "$886K",
+            "color": "gold"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "one-fifth expressed as a percent",
+        "expr": "1/5*100",
+        "shown": "20%"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "In 2009 Koch invested 150 kroner ($26.60) in 5,000 bitcoins while writing a thesis on encryption, then forgot until April 2013",
+        "source": "https://www.theguardian.com/technology/2015/dec/09/bitcoin-forgotten-currency-norway-oslo-home",
+        "quote": "Kristoffer Koch invested 150 kroner ($26.60) in 5,000 bitcoins in 2009, after discovering them during the course of writing a thesis on encryption. He promptly forgot about them until widespread media coverage of the anonymous, decentralised, peer-to-peer digital currency in April 2013 jogged his memory."
+      },
+      {
+        "claim": "The 5,000 bitcoins were worth about $886,000",
+        "source": "https://www.theguardian.com/technology/2015/dec/09/bitcoin-forgotten-currency-norway-oslo-home",
+        "quote": "“It said I had 5,000 bitcoins in there. Measuring that in today’s rates it’s about NOK5m ($886,000),” Koch told NRK."
+      },
+      {
+        "claim": "He exchanged one fifth of the coins, enough to buy an apartment in Toyen, a wealthier area of Oslo",
+        "source": "https://www.theguardian.com/technology/2015/dec/09/bitcoin-forgotten-currency-norway-oslo-home",
+        "quote": "Koch exchanged one fifth of his 5,000 bitcoins, generating enough kroner to buy an apartment in Toyen, one of the Norwegian capital’s wealthier areas."
+      },
+      {
+        "claim": "$27 equivalent; he checked four years after investing",
+        "source": "https://www.pbs.org/newshour/nation/mans-forgotten-27-bitcoin-investment-yields-886000",
+        "quote": "invested 150 Norwegian krone, the equivalent of $27, into 5,000 bitcoins. ... Checking his account four years after his investment, he found his 5,000 bitcoins, due to the rise of market value, were now worth the equivalent of $886,000."
+      }
+    ],
+    "description": "In 2009 a Norwegian student writing an encryption thesis put about $27 into 5,000 Bitcoin and forgot about it. Four years later the coins were worth about $886,000, and one-fifth of them bought him an apartment in Oslo.",
+    "tags": [
+      "bitcoin",
+      "kristoffer koch",
+      "forgotten investment",
+      "crypto",
+      "money story",
+      "compound growth",
+      "investing",
+      "shorts"
+    ]
+  },
+  {
+    "id": "newton_south_sea",
+    "title": "Isaac Newton Lost £12,000 In A Stock Mania 📉",
+    "hero": "oldman",
+    "other": "man",
+    "set": {
+      "sign": "SOUTH SEA CO.",
+      "counter": "SHARES",
+      "poster": [
+        "!HOT",
+        "STOCK"
+      ],
+      "wall": "#4A3A1E"
+    },
+    "lines": [
+      {
+        "text": "One of history's greatest scientists lost about ^£12,000 in a stock mania.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "dizzy",
+        "card": {
+          "label": "NEWTON LOST",
+          "value": "£12,000+",
+          "color": "red"
+        }
+      },
+      {
+        "text": "In 1720, Isaac Newton bet big on the booming South Sea Company.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "proud"
+      },
+      {
+        "text": "At first he played it smart, and cashed in large early gains.",
+        "shot": "counter_stack",
+        "who": "hero"
+      },
+      {
+        "text": "But the mania kept roaring, and it pulled him back in.",
+        "shot": "pan",
+        "prop": "paper:STOCK"
+      },
+      {
+        "text": "He bought back in at about ^double the price he had sold for.",
+        "shot": "banker",
+        "mood": "sly",
+        "card": {
+          "label": "BUY-BACK PRICE",
+          "value": "2X",
+          "color": "red"
+        }
+      },
+      {
+        "text": "Then came the crash.",
+        "shot": "banker_sad"
+      },
+      {
+        "text": "Compared with doing nothing, a historian estimates he lost about ^£12,000, likely more.",
+        "shot": "fence_react",
+        "who": "other",
+        "card": {
+          "label": "HIS LOSS",
+          "value": "£12,000+",
+          "color": "red"
+        }
+      },
+      {
+        "text": "A popular story says he couldn't calculate the madness of people.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "sad"
+      },
+      {
+        "text": "Lesson: even a genius gets burned chasing a mania. Make a plan and stick to it.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "tired"
+      },
+      {
+        "text": "and that's how, back in 1720,",
+        "shot": "end",
+        "cards": [
+          {
+            "label": "NEWTON LOST",
+            "value": "£12,000+",
+            "color": "red"
+          },
+          {
+            "label": "BUY-BACK",
+            "value": "2X PRICE",
+            "color": "gold"
+          }
+        ]
+      }
+    ],
+    "math": [],
+    "facts": [
+      {
+        "claim": "Newton cashed in large early gains, staked his fortune on the South Sea Company of 1720 and lost heavily in the crash; the folk tale is almost certainly correct",
+        "source": "https://royalsocietypublishing.org/rsnr/article/73/1/29/48674/Newton-s-financial-misadventures-in-the-South-Sea",
+        "quote": "A very popular investment anecdote relates how Isaac Newton, after cashing in large early gains, staked his fortune on the success of the South Sea Company of 1720 and lost heavily in the ensuing crash. ... the folk tale about his making large gains but then being drawn back into that mania and suffering large losses is almost certainly correct."
+      },
+      {
+        "claim": "He went back in, repurchasing at about double the price",
+        "source": "https://royalsocietypublishing.org/rsnr/article/73/1/29/48674/Newton-s-financial-misadventures-in-the-South-Sea",
+        "quote": "a few weeks later he appears to have gone back into the market and spent all that money repurchasing that same security at about double the price."
+      },
+      {
+        "claim": "Loss of about £12,000, likely around £14,000, compared with doing nothing",
+        "source": "https://royalsocietypublishing.org/rsnr/article/73/1/29/48674/Newton-s-financial-misadventures-in-the-South-Sea",
+        "quote": "This indicates a loss of about £12 000, and likely somewhat more, around £14 000, compared with what he would have had if he had not done anything in 1720 and just let his securities sit."
+      },
+      {
+        "claim": "Popular story: he could not calculate the madness of people",
+        "source": "https://royalsocietypublishing.org/rsnr/article/73/1/29/48674/Newton-s-financial-misadventures-in-the-South-Sea",
+        "quote": "as one of the popular stories about him states, he could not ‘calculate … the madness of people’."
+      }
+    ],
+    "description": "Isaac Newton made early gains in the 1720 South Sea Bubble, then bought back in at about double the price before the crash. Historian Andrew Odlyzko estimates he ended up about £12,000 or more worse off than if he had done nothing.",
+    "tags": [
+      "isaac newton",
+      "south sea bubble",
+      "stock market",
+      "bubble",
+      "fomo",
+      "money history",
+      "investing",
+      "shorts"
+    ]
+  },
+  {
+    "id": "buffett_berkshire_blunder",
+    "title": "Buffett's $200 Billion Mistake Over 12.5 Cents 🧵",
+    "hero": "oldman",
+    "other": "oldman",
+    "set": {
+      "sign": "TEXTILE MILL",
+      "counter": "TENDERS",
+      "poster": [
+        "!SALE",
+        "SHARES"
+      ],
+      "wall": "#3A2E4A"
+    },
+    "lines": [
+      {
+        "text": "Warren Buffett calls it his ^$200 billion blunder.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "sad",
+        "card": {
+          "label": "HIS BLUNDER",
+          "value": "$200 BILLION",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "He'd been buying Berkshire Hathaway, a textile company going downhill for years.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "neutral"
+      },
+      {
+        "text": "In 1964, its boss, Seabury Stanton, asked what price Buffett would sell his shares at.",
+        "shot": "fence"
+      },
+      {
+        "text": "Buffett said ^$11.50 a share, and promised to sell at that price.",
+        "shot": "banker",
+        "mood": "neutral",
+        "card": {
+          "label": "AGREED PRICE",
+          "value": "$11.50",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "Then the official offer arrived: ^$11.375, an eighth of a point less.",
+        "shot": "banker_sad",
+        "card": {
+          "label": "THE OFFER",
+          "value": "$11.375",
+          "color": "red"
+        }
+      },
+      {
+        "text": "Just ^12.5 cents short, but it made Buffett mad.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "angry",
+        "card": {
+          "label": "THE GAP",
+          "value": "12.5¢",
+          "color": "red"
+        }
+      },
+      {
+        "text": "So he bought control of the company and fired Stanton.",
+        "shot": "counter_stack",
+        "who": "hero"
+      },
+      {
+        "text": "But textiles were dying. That money could have built an insurance business instead.",
+        "shot": "pan",
+        "prop": "stack"
+      },
+      {
+        "text": "Lesson: never let pride or anger make a money decision for you.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "tired"
+      },
+      {
+        "text": "Over just 12.5 cents, that's what",
+        "shot": "end",
+        "cards": [
+          {
+            "label": "THE GAP",
+            "value": "12.5¢",
+            "color": "red"
+          },
+          {
+            "label": "HIS BLUNDER",
+            "value": "$200B",
+            "color": "gold"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "promised $11.50 minus offered $11 3/8 (an eighth of a point)",
+        "expr": "11.5-11.375",
+        "shown": "12.5 cents"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Buffett calls his 1964 decision to buy the textile company a $200 billion blunder, sparked by an eighth of a point",
+        "source": "https://www.cnbc.com/2010/10/18/warren-buffett-buying-berkshire-hathaway-was-200-billion-blunder.html",
+        "quote": "He calls his 1964 decision to buy the textile company a $200 billion dollar blunder, sparked by a spiteful urge to retaliate against the CEO who tried to “chisel” Buffett out of an eighth of a point on a tender deal."
+      },
+      {
+        "claim": "Berkshire was a textile company going downhill for years; in 1964 Stanton asked his tender price",
+        "source": "https://www.cnbc.com/2010/10/18/warren-buffett-buying-berkshire-hathaway-was-200-billion-blunder.html",
+        "quote": "But it was a stock in a— in a textile company that had been going downhill for years. I’d buy the stock. And in 1964, we had quite a bit of stock. (Seabury) Stanton. And at what price will you tender your stock?’"
+      },
+      {
+        "claim": "Buffett said $11.50 and was asked to promise; the letter came at $11 3/8",
+        "source": "https://www.cnbc.com/2010/10/18/warren-buffett-buying-berkshire-hathaway-was-200-billion-blunder.html",
+        "quote": "And I said, ‘11.50.’ And he said, ‘Do you promise me that you’ll tender it 11.50?’ ... —11 and three-eighths. And if that letter had come through with 11 and a half, I would have tendered my stock."
+      },
+      {
+        "claim": "It made him mad; he bought control and fired Stanton",
+        "source": "https://www.cnbc.com/2010/10/18/warren-buffett-buying-berkshire-hathaway-was-200-billion-blunder.html",
+        "quote": "But this made me mad. So I went out and started buying the stock, and I bought control of the company, and fired Mr. Stanton."
+      },
+      {
+        "claim": "The money would have been better in insurance; the textile business was dying; $200 billion",
+        "source": "https://www.cnbc.com/2010/10/18/warren-buffett-buying-berkshire-hathaway-was-200-billion-blunder.html",
+        "quote": "if he had bought a good insurance company instead of dumping so much money into the dying textile business. ... This is $200 billion."
+      }
+    ],
+    "description": "In 1964, Warren Buffett agreed to sell his Berkshire Hathaway shares for $11.50, but the offer came in at $11 3/8. Angry, he bought control of the failing textile mill instead, a move he later called a $200 billion blunder.",
+    "tags": [
+      "warren buffett",
+      "berkshire hathaway",
+      "investing mistakes",
+      "money lesson",
+      "stock market",
+      "business history",
+      "emotions and money",
+      "shorts"
+    ]
+  },
+  {
+    "id": "ironkey_two_guesses",
+    "title": "2 Password Guesses Left For 7,002 Bitcoin 🔐",
+    "hero": "geek",
+    "other": "man",
+    "set": {
+      "sign": "CRYPTO VAULT",
+      "counter": "WALLETS",
+      "poster": [
+        "!LOCKED",
+        "KEYS"
+      ],
+      "wall": "#1E3A3A"
+    },
+    "lines": [
+      {
+        "text": "Just two password guesses stand between one man and ^7,002 Bitcoin.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "worried",
+        "card": {
+          "label": "LOCKED AWAY",
+          "value": "7,002 BTC",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "Over a decade earlier, programmer Stefan Thomas made a video explaining how Bitcoin works.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "happy"
+      },
+      {
+        "text": "As payment, he received ^7,002 bitcoins, worth a few dollars each back then.",
+        "shot": "banker",
+        "mood": "happy",
+        "card": {
+          "label": "HIS PAY",
+          "value": "7,002 BTC",
+          "color": "green"
+        }
+      },
+      {
+        "text": "He stored them in an IronKey digital wallet, locked with a password.",
+        "shot": "counter",
+        "prop": "key"
+      },
+      {
+        "text": "He wrote that password down on a piece of paper.",
+        "shot": "pan",
+        "prop": "paper:PASS"
+      },
+      {
+        "text": "Then he lost the paper.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "shock"
+      },
+      {
+        "text": "After ^10 failed tries, the wallet locks forever. He'd already used eight.",
+        "shot": "banker_sad",
+        "card": {
+          "label": "TRIES ALLOWED",
+          "value": "10",
+          "color": "red"
+        }
+      },
+      {
+        "text": "In January 2021, those coins were worth about ^$240 million.",
+        "shot": "fence_react",
+        "who": "other",
+        "card": {
+          "label": "JAN 2021",
+          "value": "$240M",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "Lesson: back up passwords somewhere safe. A lost key can cost a fortune.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "sad"
+      },
+      {
+        "text": "and that's how a lost scrap of paper means",
+        "shot": "end",
+        "cards": [
+          {
+            "label": "GUESSES LEFT",
+            "value": "2",
+            "color": "red"
+          },
+          {
+            "label": "JAN 2021",
+            "value": "$240M",
+            "color": "gold"
+          }
+        ]
+      }
+    ],
+    "math": [],
+    "facts": [
+      {
+        "claim": "After eight attempts he had two left; the password unlocks $240m of Bitcoin",
+        "source": "https://www.bbc.com/news/technology-55645408",
+        "quote": "after eight frantic attempts, we have just two left. That's the situation for programmer Stefan Thomas but the stakes are higher than most - the forgotten password will let him unlock a hard drive containing $240m (£175m) worth of Bitcoin."
+      },
+      {
+        "claim": "He was given 7,002 bitcoins for making a video explaining crypto more than a decade ago; then worth a few dollars each",
+        "source": "https://www.bbc.com/news/technology-55645408",
+        "quote": "was given 7,002 bitcoins as payment for making a video explaining how cryptocurrency works more than a decade ago. At the time, they were worth a few dollars each."
+      },
+      {
+        "claim": "Stored in an IronKey wallet; password written on paper he lost",
+        "source": "https://www.bbc.com/news/technology-55645408",
+        "quote": "He stored them in an IronKey digital wallet on a hard drive. And he wrote the password on a piece of paper he has lost."
+      },
+      {
+        "claim": "After 10 failed attempts the wallet becomes impossible to access",
+        "source": "https://www.bbc.com/news/technology-55645408",
+        "quote": "After 10 failed attempts, the password will encrypt itself, making the wallet impossible to access."
+      },
+      {
+        "claim": "The BBC article is dated January 2021",
+        "source": "https://www.bbc.com/news/technology-55645408",
+        "quote": "Man has two guesses to unlock bitcoin worth $240m (published 2021-01-13)"
+      }
+    ],
+    "description": "Programmer Stefan Thomas was paid 7,002 Bitcoin for a video explaining crypto, stored them on an IronKey and lost the paper with the password. In January 2021 he had two guesses left on coins worth about $240 million.",
+    "tags": [
+      "bitcoin",
+      "stefan thomas",
+      "ironkey",
+      "lost password",
+      "crypto",
+      "money story",
+      "security",
+      "shorts"
+    ]
+  },
+  {
+    "id": "whittaker_powerball",
+    "title": "He Won $315 Million And Wished He Hadn't 🎟️",
+    "hero": "oldman",
+    "other": "man",
+    "set": {
+      "sign": "LOTTERY OFFICE",
+      "counter": "CLAIMS",
+      "poster": [
+        "!JACKPOT",
+        "TODAY"
+      ],
+      "wall": "#5A1E2E"
+    },
+    "lines": [
+      {
+        "text": "A man won a record ^$315 million jackpot, then wished he'd torn up the ticket.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "sad",
+        "card": {
+          "label": "JACKPOT",
+          "value": "$315 MILLION",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "On Christmas night 2002, businessman Jack Whittaker hit the Powerball.",
+        "shot": "fence"
+      },
+      {
+        "text": "He was already a self-made millionaire, with construction businesses worth ^$17 million.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "proud",
+        "card": {
+          "label": "HIS BUSINESSES",
+          "value": "$17M",
+          "color": "green"
+        }
+      },
+      {
+        "text": "He took the lump sum: ^$113.4 million after taxes.",
+        "shot": "counter_stack",
+        "who": "hero",
+        "card": {
+          "label": "LUMP SUM",
+          "value": "$113.4M",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "A foundation in his name spent ^$23 million building two churches.",
+        "shot": "banker",
+        "mood": "happy",
+        "card": {
+          "label": "CHURCHES",
+          "value": "$23M",
+          "color": "green"
+        }
+      },
+      {
+        "text": "But requests for money never stopped, and he was sued again and again.",
+        "shot": "pan",
+        "prop": "letters"
+      },
+      {
+        "text": "Thieves once took a briefcase holding ^$245,000 from his car. It was later found.",
+        "shot": "banker_sad",
+        "card": {
+          "label": "STOLEN",
+          "value": "$245,000",
+          "color": "red"
+        }
+      },
+      {
+        "text": "He said he wanted to be remembered as someone who helped a lot of people.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "tired"
+      },
+      {
+        "text": "Lesson: a windfall without a plan and firm boundaries can bring more trouble than freedom.",
+        "shot": "cash",
+        "who": "hero"
+      },
+      {
+        "text": "and that's how, on Christmas 2002,",
+        "shot": "end",
+        "cards": [
+          {
+            "label": "JACKPOT",
+            "value": "$315M",
+            "color": "gold"
+          },
+          {
+            "label": "AFTER TAXES",
+            "value": "$113.4M",
+            "color": "green"
+          }
+        ]
+      }
+    ],
+    "math": [],
+    "facts": [
+      {
+        "claim": "Whittaker won a record $315 million Powerball jackpot on Christmas night 2002",
+        "source": "https://www.courthousenews.com/powerball-winner-who-regretted-it-dies-at-72/",
+        "quote": "Andrew “Jack” Whittaker Jr., whose life became rife with setbacks and tragedy after winning a record $315 million Powerball jackpot on Christmas night in 2002, has died."
+      },
+      {
+        "claim": "He took a lump sum of $113.4 million after taxes",
+        "source": "https://www.courthousenews.com/powerball-winner-who-regretted-it-dies-at-72/",
+        "quote": "He opted for a lump-sum payout of $113.4 million after taxes"
+      },
+      {
+        "claim": "He wished he had torn up the ticket",
+        "source": "https://www.courthousenews.com/powerball-winner-who-regretted-it-dies-at-72/",
+        "quote": "Several times he was quoted as saying he wished he had torn up the ticket."
+      },
+      {
+        "claim": "He was already a self-made millionaire with construction businesses worth $17 million",
+        "source": "https://www.courthousenews.com/powerball-winner-who-regretted-it-dies-at-72/",
+        "quote": "Whittaker was a self-made millionaire long before he won the lottery, having built construction businesses worth $17 million."
+      },
+      {
+        "claim": "A foundation in his name spent $23 million building two churches",
+        "source": "https://www.courthousenews.com/powerball-winner-who-regretted-it-dies-at-72/",
+        "quote": "A foundation started in Whittaker’s name spent $23 million building two churches in the years after his jackpot win"
+      },
+      {
+        "claim": "Constant requests for money; sued repeatedly",
+        "source": "https://www.courthousenews.com/powerball-winner-who-regretted-it-dies-at-72/",
+        "quote": "he quickly fell victim to scandals, lawsuits and personal setbacks as he endured constant requests for money ... sued repeatedly"
+      },
+      {
+        "claim": "Thieves stole a briefcase with $245,000 from his car; it was found with the money inside",
+        "source": "https://www.courthousenews.com/powerball-winner-who-regretted-it-dies-at-72/",
+        "quote": "thieves broke into his Lincoln Navigator and stole a briefcase stuffed with $245,000 and three $100,000 cashiers’ checks. That time, at least, he caught a break — the briefcase was found, with the money still inside."
+      },
+      {
+        "claim": "He wanted to be remembered as someone who helped a lot of people",
+        "source": "https://www.courthousenews.com/powerball-winner-who-regretted-it-dies-at-72/",
+        "quote": "I wanted to be remembered as someone who helped a lot of people."
+      }
+    ],
+    "description": "On Christmas night 2002, West Virginia businessman Jack Whittaker won a record $315 million Powerball jackpot and took $113.4 million after taxes. Despite major charitable giving, he faced constant requests for money, lawsuits and theft, and said he wished he had torn up the ticket.",
+    "tags": [
+      "lottery",
+      "powerball",
+      "jack whittaker",
+      "lottery curse",
+      "windfall",
+      "money story",
+      "personal finance",
+      "shorts"
+    ]
+  },
+  {
+    "id": "yahoo_rejects_microsoft",
+    "title": "Yahoo Said No To $44.6 Billion 💻",
+    "hero": "man",
+    "other": "man",
+    "set": {
+      "sign": "BOARD ROOM",
+      "counter": "OFFERS",
+      "poster": [
+        "!BID",
+        "REJECTED"
+      ],
+      "wall": "#3A1E5A"
+    },
+    "lines": [
+      {
+        "text": "Yahoo turned down ^$44.6 billion, then sold its core business for a tenth.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "smug",
+        "card": {
+          "label": "MICROSOFT BID",
+          "value": "$44.6B",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "On January 31, 2008, Microsoft offered to buy Yahoo for ^$31 a share.",
+        "shot": "fence",
+        "card": {
+          "label": "FIRST OFFER",
+          "value": "$31/SHARE",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "Yahoo kept saying no. Microsoft raised it to ^$33 a share, about $47.5 billion.",
+        "shot": "banker",
+        "mood": "happy",
+        "card": {
+          "label": "RAISED BID",
+          "value": "$47.5B",
+          "color": "green"
+        }
+      },
+      {
+        "text": "Yahoo's boss held out for ^$37 a share.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "proud",
+        "card": {
+          "label": "YAHOO WANTED",
+          "value": "$37/SHARE",
+          "color": "red"
+        }
+      },
+      {
+        "text": "In May 2008, Microsoft walked away.",
+        "shot": "pan",
+        "prop": "paper:BID"
+      },
+      {
+        "text": "Years later, Yahoo agreed to sell its core business to Verizon.",
+        "shot": "counter",
+        "prop": "paper:DEAL"
+      },
+      {
+        "text": "Then data breaches hitting over a billion accounts cut ^$350 million off the price.",
+        "shot": "banker_sad",
+        "card": {
+          "label": "PRICE CUT",
+          "value": "$350M",
+          "color": "red"
+        }
+      },
+      {
+        "text": "In 2017, Verizon completed the deal for ^$4.48 billion.",
+        "shot": "fence_react",
+        "who": "other",
+        "card": {
+          "label": "VERIZON PAID",
+          "value": "$4.48B",
+          "color": "red"
+        }
+      },
+      {
+        "text": "Lesson: a great offer today may be gone tomorrow. Know your walk-away number.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "sad"
+      },
+      {
+        "text": "and that's how, back in 2008,",
+        "shot": "end",
+        "cards": [
+          {
+            "label": "TURNED DOWN",
+            "value": "$44.6B",
+            "color": "gold"
+          },
+          {
+            "label": "SOLD FOR",
+            "value": "$4.48B",
+            "color": "red"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "Verizon's 2017 price for Yahoo's core business as a share of Microsoft's 2008 $44.6B offer",
+        "expr": "4.48/44.6",
+        "shown": "about a tenth"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Microsoft's original offer was $44.6 billion, or $31 per share; raised to $33 a share, $47.5 billion; Yahoo wanted $37",
+        "source": "https://www.cbc.ca/news/business/microsoft-withdraws-offer-to-buy-yahoo-1.718210",
+        "quote": "Microsoft Chief Executive Steve Ballmer said the software maker was willing to pay $47.5 billion US — or $33 US per share — for Yahoo. Yahoo wanted $37 US a share. ... Microsoft's original offer was $44.6 billion US, or $31 US per share."
+      },
+      {
+        "claim": "The bid began Jan. 31 (2008); Yahoo repeatedly rejected it; Yang insisted on $37; Microsoft withdrew (May 3, 2008)",
+        "source": "https://abcnews.com/Business/story?id=4781758&page=1",
+        "quote": "May 3, 2008 ... The software giant withdrew its offer just hours after it sweetened the bid to $33 per share, or about $47.5 billion ... Yang had insisted on $37 per share ... a whirlwind, three-month courtship that it initiated on Jan. 31 with a $31-per-share unsolicited bid ... Yahoo repeatedly rejected Microsoft's offer, saying it undervalued the company."
+      },
+      {
+        "claim": "Verizon completed its $4.48 billion acquisition of Yahoo's core business in June 2017, $350 million less after data breaches affecting over 1 billion accounts",
+        "source": "https://www.cnbc.com/2017/06/13/verizon-completes-yahoo-acquisition-marissa-mayer-resigns.html",
+        "quote": "Verizon says it has completed its $4.48 billion acquisition of Yahoo. ... Yahoo disclosed that it had discovered two data breaches in 2013 and 2014 affecting more than 1 billion user accounts. The two companies then agreed that the final acquisition price would be $350 million less than the original offer of about $4.8 billion."
+      }
+    ],
+    "description": "In 2008 Microsoft offered $44.6 billion for Yahoo and later raised it to about $47.5 billion, but Yahoo held out for more. In 2017 Verizon bought Yahoo's core internet business for $4.48 billion.",
+    "tags": [
+      "yahoo",
+      "microsoft",
+      "verizon",
+      "business history",
+      "missed opportunity",
+      "money story",
+      "negotiation",
+      "shorts"
+    ]
+  }
+]
