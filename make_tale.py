@@ -107,7 +107,7 @@ def check_tale(t: dict) -> list:
         p.append(f"{cards} cards (max 7)")
     for m in t.get("math") or []:
         try:
-            val = eval(m["expr"], {"__builtins__": {}}, {})        # plain arithmetic written by us
+            val = eval(m["expr"], {"__builtins__": {}}, {"round": round, "min": min, "max": max})        # plain arithmetic written by us
             m["_value"] = val
         except Exception as e:                                     # noqa: BLE001
             p.append(f"math {m.get('what')!r}: bad expr ({e})")
