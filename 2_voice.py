@@ -39,17 +39,22 @@ MAX_REF_SECONDS = 11.8                      # F5-TTS clips references longer tha
 REF_GAP = 0.30                              # pause inserted between spliced phrases
 
 # Pauses inserted between generated chunks (seconds)
-PAUSE_SENTENCE = 0.30
-PAUSE_CLAUSE = 0.15
+PAUSE_SENTENCE = 0.16
+PAUSE_CLAUSE = 0.08
 
 # Recording cleanup: cut rumble/hiss, denoise, even out level, normalise loudness
 CLEAN_CHAIN = ("highpass=f=80,lowpass=f=11000,afftdn=nr=12:nf=-45:tn=1,"
                "acompressor=threshold=-28dB:ratio=3:attack=5:release=150:makeup=6,"
                "loudnorm=I=-18:TP=-2:LRA=6")
-# Final narration polish: gentle de-hiss, compression, Shorts loudness
-MASTER_CHAIN = ("highpass=f=70,afftdn=nr=6:nf=-50,"
-                "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=200:makeup=2,"
-                "loudnorm=I=-14:TP=-1.5:LRA=7")
+# Final narration polish: broadcast EQ (cut mud, boost vocal clarity & air), compress, Shorts loudness
+MASTER_CHAIN = ("highpass=f=85,"
+                "equalizer=f=240:t=q:w=1.4:g=-3.0,"
+                "equalizer=f=3200:t=q:w=1.2:g=4.0,"
+                "highshelf=f=7500:g=3.0,"
+                "lowpass=f=13000,"
+                "afftdn=nr=6:nf=-50,"
+                "acompressor=threshold=-20dB:ratio=3:attack=5:release=140:makeup=2.5,"
+                "loudnorm=I=-14:TP=-1.5:LRA=6")
 
 # Exact transcript of config/my_voice.wav (as read by the user).
 REF_TRANSCRIPT = (
@@ -491,15 +496,15 @@ def synthesize_f5(script_text: str, output_audio: str, nfe_step: int, speed: flo
 
     if os.path.exists(tmp):
         os.remove(tmp)
-    lead = np.zeros(int(0.15 * out_sr), dtype=np.float32)
+    lead = np.zeros(int(0.04 * out_sr), dtype=np.float32)
     audio = np.concatenate([lead] + pieces + [lead])
     raw_wav = os.path.splitext(output_audio)[0] + "_raw.wav"
     sf.write(raw_wav, audio, out_sr, subtype="PCM_16")
     log(f"F5-TTS finished in {time.time() - t0:.0f}s")
 
-    # Light polish: de-hiss, even out level, Shorts loudness (-14 LUFS)
+    # Studio clarity polish: cut mud, boost presence & air, Shorts loudness (-14 LUFS)
     run_ffmpeg(["-i", raw_wav, "-af", MASTER_CHAIN,
-                "-ar", "44100", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "160k", output_audio])
+                "-ar", "44100", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "192k", output_audio])
     os.remove(raw_wav)
     return " ".join(c[0] for c in chunks)
 
@@ -648,7 +653,7 @@ def main():
     p.add_argument("--rate", default="+0%", help="Edge-TTS speech rate (fallback)")
     p.add_argument("--nfe-step", type=int, default=32,
                    help="F5-TTS denoising steps (16 = fast, 32 = best quality)")
-    p.add_argument("--speed", type=float, default=1.0, help="F5-TTS speaking speed")
+    p.add_argument("--speed", type=float, default=1.06, help="F5-TTS speaking speed")
     p.add_argument("--whisper-model", default="base", help="faster-whisper model size")
     args = p.parse_args()
 
