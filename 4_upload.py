@@ -1,13 +1,16 @@
 """
-4_upload.py - YouTube Shorts Pipeline: YouTube Data API v3 Unlisted Upload
-Uploads output/final_short.mp4 as an UNLISTED Short (privacyStatus="unlisted")
-using google-api-python-client with client_secrets.json OAuth credentials.
+4_upload.py - YouTube Shorts Pipeline: YouTube Data API v3 upload
+
+  --schedule      upload PRIVATE with a publish time (config/publish.json): YouTube makes it public by itself
+                  at that time unless someone sets it back to Private in YouTube Studio first (the approval window)
+  (default)       upload UNLISTED
 """
 
 import os
 import sys
 import json
 import argparse
+from datetime import datetime, timedelta, timezone
 from google.oauth2.credentials import Credentials
 from google_auth_oauthlib.flow import InstalledAppFlow
 from google.auth.transport.requests import Request
@@ -21,6 +24,20 @@ SCOPES = [
     "https://www.googleapis.com/auth/youtube.readonly",  # to confirm WHICH channel we're connected to
 ]
 CHANNEL_CONFIG = os.path.join("config", "channel.json")  # {"handle": "@TheMoneyMathTV"}
+PUBLISH_CONFIG = os.path.join("config", "publish.json")  # {"hour_utc": 23, "min_lead_hours": 6}
+
+
+def publish_time(now=None):
+    """The next publish slot at least min_lead_hours away (the window to stop it), as an RFC 3339 UTC string."""
+    cfg = {"hour_utc": 23, "minute_utc": 0, "min_lead_hours": 6}
+    if os.path.exists(PUBLISH_CONFIG):
+        with open(PUBLISH_CONFIG, encoding="utf-8") as f:
+            cfg.update(json.load(f))
+    now = now or datetime.now(timezone.utc)
+    slot = now.replace(hour=cfg["hour_utc"], minute=cfg["minute_utc"], second=0, microsecond=0)
+    while slot - now < timedelta(hours=cfg["min_lead_hours"]):
+        slot += timedelta(days=1)
+    return slot.strftime("%Y-%m-%dT%H:%M:%SZ")
 TOKEN_FILE = "token.json"
 CLIENT_SECRETS_FILE = "client_secrets.json"
 
@@ -106,15 +123,27 @@ def verify_channel(youtube) -> dict:
     return info
 
 
+def format_shorts_title(raw_title: str, max_len: int = 58) -> str:
+    """Fit a Shorts title cleanly within max_len without chopping words in half."""
+    title = " ".join((raw_title or "Wealth Math Short").split())
+    if "#Shorts" not in title and len(title) + len(" #Shorts") <= max_len:
+        return f"{title} #Shorts"
+    if len(title) <= max_len:
+        return title
+    cut = title[:max_len].rsplit(" ", 1)[0].rstrip(" ,;:-")
+    return cut or title[:max_len]
+
+
 def upload_video(
     video_path: str = "output/final_short.mp4",
     metadata_path: str = "output/metadata.json",
     client_secrets_path: str = CLIENT_SECRETS_FILE,
     token_path: str = TOKEN_FILE,
-    dry_run: bool = False
+    dry_run: bool = False,
+    schedule: bool = False
 ):
     """
-    Uploads video as an UNLISTED Short.
+    Uploads the video as an UNLISTED Short, or (schedule=True) PRIVATE with a publish time.
     """
     if not os.path.exists(video_path):
         raise FileNotFoundError(f"[4_upload] Error: Video file '{video_path}' not found. Run 3_render.py first!")
@@ -131,10 +160,7 @@ def upload_video(
     if "Shorts" not in clean_tags:
         clean_tags.insert(0, "Shorts")
 
-    title = meta.get("title", "Wealth Math Short")
-    # Ensure title contains #Shorts for YouTube algorithm identification
-    if "#Shorts" not in title and len(title) <= 50:
-        title = f"{title} #Shorts"
+    title = format_shorts_title(meta.get("title", "Wealth Math Short"), max_len=58)
 
     description = meta.get("description", "")
     if "#Shorts" not in description:
@@ -150,24 +176,27 @@ def upload_video(
 
     body = {
         "snippet": {
-            "title": title[:58],
+            "title": title,
             "description": description,
             "tags": clean_tags,
             "categoryId": "27"  # Education / Financial Intelligence
         },
         "status": {
-            "privacyStatus": "unlisted",  # STRICTLY UNLISTED
+            "privacyStatus": "private" if schedule else "unlisted",
             "selfDeclaredMadeForKids": False,
             "containsSyntheticMedia": synthetic
         }
     }
+    if schedule:
+        body["status"]["publishAt"] = publish_time()   # YouTube needs privacyStatus=private for a scheduled video
     print(f"[4_upload] Altered/synthetic content disclosure: {'YES (AI voice)' if synthetic else 'no'}")
 
     print("\n" + "="*60)
     print(" [4_upload] YOUTUBE UPLOAD METADATA")
     print("="*60)
     print(f"Title:          {body['snippet']['title']}")
-    print(f"Privacy:        {body['status']['privacyStatus'].upper()} (Strictly Unlisted)")
+    print(f"Privacy:        {body['status']['privacyStatus'].upper()}"
+          + (f" -> PUBLIC at {body['status']['publishAt']}" if schedule else ""))
     print(f"Category ID:    {body['snippet']['categoryId']}")
     print(f"Tags:           {', '.join(body['snippet']['tags'])}")
     print(f"Video File:     {video_path} ({os.path.getsize(video_path)/(1024*1024):.2f} MB)")
@@ -216,7 +245,12 @@ def upload_video(
 
     video_id = response.get("id")
     short_url = f"https://youtube.com/shorts/{video_id}"
-    print(f"\n[4_upload] SUCCESS! Video uploaded as UNLISTED:")
+    got = response.get("status", {})
+    if schedule and not got.get("publishAt"):
+        print("[4_upload] WARNING: YouTube did not keep the publish time (the API project may be limited to private "
+              "uploads until Google's API audit). The video is PRIVATE; publish it by hand in YouTube Studio.")
+    print(f"\n[4_upload] SUCCESS! Video uploaded as {str(got.get('privacyStatus', '?')).upper()}"
+          + (f", goes public {got['publishAt']}" if got.get("publishAt") else "") + ":")
     print(f"  Video ID: {video_id}")
     print(f"  Shorts URL: {short_url}")
     print(f"  Privacy: {response.get('status', {}).get('privacyStatus')}")
@@ -225,6 +259,7 @@ def upload_video(
         "id": video_id,
         "url": short_url,
         "status": response.get("status", {}).get("privacyStatus"),
+        "publish_at": response.get("status", {}).get("publishAt"),
         "channel": channel
     }
 
@@ -238,6 +273,7 @@ def main():
     parser.add_argument("--video-dir", type=str, default=None,
                         help="Upload a saved video folder, e.g. output/videos/2026-11-19_mortgage_cost")
     parser.add_argument("--dry-run", action="store_true", help="Validate and simulate upload without making live API call")
+    parser.add_argument("--schedule", action="store_true", help="Upload private + scheduled to go public (config/publish.json)")
     args = parser.parse_args()
 
     import video_library
@@ -253,7 +289,8 @@ def main():
         metadata_path=args.metadata,
         client_secrets_path=args.secrets,
         token_path=args.token,
-        dry_run=args.dry_run
+        dry_run=args.dry_run,
+        schedule=args.schedule
     )
     if not args.dry_run and isinstance(result, dict) and result.get("id"):
         video_library.record_upload(folder, result)

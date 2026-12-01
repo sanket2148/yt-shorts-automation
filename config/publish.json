@@ -1,0 +1,6 @@
+{
+  "_what": "Daily videos upload PRIVATE and YouTube makes them PUBLIC at this time (UTC). 23:00 UTC = 6 pm New York, 3 pm Los Angeles, 4:30 am India (next day). To stop one: YouTube Studio -> the video -> Visibility -> Private.",
+  "hour_utc": 23,
+  "minute_utc": 0,
+  "min_lead_hours": 6
+}

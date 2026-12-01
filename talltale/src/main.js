@@ -6,6 +6,7 @@ import { T, loadTiming } from './core/timing.js';
 import { buildCaptions, drawCaption, captionList } from './core/captions.js';
 import { makeEngine, RES, AA } from './core/engine.js';
 import { buildShots } from './shots.js';
+import { buildTale } from './tale.js';
 
 const cv = document.getElementById('cv'), GL = document.getElementById('gl');
 setCtx(cv.getContext('2d'));
@@ -32,7 +33,7 @@ function draw(t) {
     buildCaptions(script);
     GL.width = Math.round(1080 * RES); GL.height = Math.round(1920 * RES);
     const E = makeEngine(GL, { w: GL.width, h: GL.height, samples: AA });
-    const { shots, cues } = buildShots(E, script);
+    const { shots, cues } = (script.story && script.story.kind === 'tale' ? buildTale : buildShots)(E, script);
     shots.sort((a, b) => a.at - b.at);
     OP._shots = shots; OP.script = script;
     OP.duration = () => T.dur;

@@ -36,7 +36,11 @@ def build_line(raw: str) -> dict:
                 caps.append(w); i += 1
         plain.clear()
 
-    for tok in raw.split():
+    # "$8 million" is one number: keep it as one token (joined by a no-break space) so it's said "eight million dollars"
+    raw = re.sub(r"(\^?\$[\d.,]+)\s+(thousand|million|billion|trillion)\b", lambda m: m.group(1) + "\u00a0" + m.group(2), raw)
+    for tok in raw.split(" "):
+        if not tok.strip():
+            continue
         is_hit = tok.startswith("^")
         tok = tok.lstrip("^")
         said = voice.speakable_text(tok).split()
@@ -70,7 +74,7 @@ def main():
     lines = [build_line(l) for l in st["lines"]]
     script = {
         "title": meta["title"],
-        "voice": "f5-clone", "lead": 0.15, "outro": 0.9, "music": "bounce",
+        "voice": "f5-clone", "lead": 0.05, "outro": 0.12, "music": "bounce",
         "sources": meta.get("sources", []),
         "lines": [{"text": l["text"], "caps": l["caps"], **({"hit": l["hit"]} if l["hit"] else {})} for l in lines],
         "story": {k: v for k, v in st.items() if k != "lines"},

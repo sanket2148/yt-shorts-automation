@@ -10,6 +10,7 @@ Node 22+, Google Chrome, ffmpeg/ffprobe on PATH.
 Speed/quality knobs (env): TT_FPS (default 24), TT_QS (default '&res=0.6&aa=0&shadow=1024').
 """
 import argparse
+import json
 import os
 import shutil
 import subprocess
@@ -32,10 +33,20 @@ def run(cmd, env=None, check_text=None):
     return out
 
 
+def review(env):
+    """contact sheet (a frame every 0.5 s) + one full-size frame per line, 70% into the line (cards are up by then)"""
+    run([NODE, "tools/capture.mjs", "sheet", "review/all.jpg", "0.5"], env)
+    lines = json.load(open(os.path.join(PROJECT, "data", "lines.json"), encoding="utf-8"))["lines"]
+    times = ",".join(f"{l['start'] + 0.7 * (l['end'] - l['start']):.2f}" for l in lines)
+    run([NODE, "tools/capture.mjs", "frames", "review/frames", times], env)
+    print(f"[talltale] review images: {PROJECT}/review/")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--voice", default="output/voice.mp3")
     ap.add_argument("--sheet-only", action="store_true")
+    ap.add_argument("--review", action="store_true", help="also save a contact sheet + one full frame per line in talltale/review/")
     a = ap.parse_args()
 
     env = dict(os.environ, SOFTWARE_GL=os.environ.get("SOFTWARE_GL", "1"),
@@ -47,9 +58,9 @@ def main():
     run([sys.executable, "tools/words.py", ".", "--audio", os.path.abspath(a.voice)])
     # 2. boot the film in headless Chrome and draw every quarter second: any error stops here
     run([NODE, "tools/capture.mjs", "check"], env, check_text="CHECK FAILED")
+    if a.sheet_only or a.review:
+        review(env)
     if a.sheet_only:
-        run([NODE, "tools/capture.mjs", "sheet", "review/all.jpg", "0.5"], env)
-        print(f"[talltale] contact sheet: {PROJECT}/review/all.jpg")
         return
     # 3. sound: effects on their cues + music bed under the voice
     run([NODE, "tools/capture.mjs", "cues"], env)

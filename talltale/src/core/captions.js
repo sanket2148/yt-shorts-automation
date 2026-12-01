@@ -39,18 +39,21 @@ export function buildCaptions(script) {
 }
 export const captionList = () => caps.map((c) => ({ ...c, words: [{ txt: c.text }] }));
 
+const NUM_TOKEN = /(\$[\d,.]+[KMB]?|\d[\d,.]*%|\b\d+(?:,\d{3})*(?:\.\d+)?[KMB]?\b)/i;
+
 /** draw one caption text at x, y (also used by the style sheet) */
 export function captionText(text, x = 540, y = CAP.y, sc = 1) {
   const size = CAP.size;
+  const isNum = NUM_TOKEN.test(text);
   ctx.save(); ctx.font = `900 ${size}px Inter`; ctx.letterSpacing = '0px';
   const fit = Math.min(1, CAP.maxW / ctx.measureText(text).width);
   ctx.translate(x, y); ctx.scale(sc * fit, sc * fit); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
-  ctx.fillStyle = 'rgba(0,0,0,0.45)'; ctx.fillText(text, 3, 9);
-  ctx.lineWidth = 15; ctx.strokeStyle = '#0B0B10'; ctx.strokeText(text, 0, 0);
-  ctx.fillStyle = '#FFFFFF'; ctx.fillText(text, 0, 0);
+  ctx.fillStyle = 'rgba(0,0,0,0.48)'; ctx.fillText(text, 3, 9);
+  ctx.lineWidth = 16; ctx.strokeStyle = '#0B0B10'; ctx.strokeText(text, 0, 0);
+  ctx.fillStyle = isNum ? '#FFD84D' : '#FFFFFF'; ctx.fillText(text, 0, 0);
   ctx.restore();
 }
 export function drawCaption(t) {
   const c = caps.find((c) => t >= c.s && t < c.e); if (!c) return;
-  const lt = t - c.s; captionText(c.text, 540, CAP.y, lt < 0.1 ? lerp(0.86, 1, eob(seg(lt, 0, 0.1))) : 1);
+  const lt = t - c.s; captionText(c.text, 540, CAP.y, lt < 0.1 ? lerp(0.82, 1, eob(seg(lt, 0, 0.1))) : 1);
 }

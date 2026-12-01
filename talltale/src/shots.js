@@ -86,16 +86,17 @@ export function buildShots(E, script) {
   const only = (...who) => mdPeople.forEach((p) => (p.group.visible = who.includes(p)));
   const fence = () => { only(mdSam, mdJo); mdSam.at(4.3, 0, -1.6); mdJo.at(6.6, 0, -1.9); };
 
-  // ── 0 · intro: Sam and Jo side by side at the fence, both waving ──
+  // ── 0 · intro: hook card slams on at t=0.05 so scrollers stop immediately ──
   { const st = cut(0);
-    add({ id: 'B0', at: st, note: 'fence two-shot: Sam and Jo wave, camera arcs across them', draw(lt, d, t, blit) {
+    add({ id: 'B0', at: st, note: 'fence two-shot with instant hook card: ' + (O.hook ? O.hook.label : 'none'), draw(lt, d, t, blit) {
       const k = eio(clamp(lt / d)); fence();
-      mdSam.set({ mood: 'happy', armR: [140 + Math.sin(t * 9) * 12, -20], blink: blink(t) });
+      mdSam.set({ mood: O.hook ? 'worried' : 'happy', sweat: O.hook ? 1 : 0, armR: [O.hook ? 40 : 140 + Math.sin(t * 9) * 12, -20], blink: blink(t) });
       mdJo.set({ mood: 'happy', armL: [140 + Math.sin(t * 9 + 1) * 12, -20], blink: blink(t, 1) });
-      shoot(MD.scene, mdPeople, V3(4.7, 1.7, 6.6), V3(6.2, 1.7, 6.6), V3(5.45, 1.45, -1.7), null, k, { ...LOOKS.field, fov: 46 });
+      shoot(MD.scene, mdPeople, V3(4.9, 1.7, 6.2), V3(6.0, 1.65, 5.6), V3(5.45, 1.45, -1.7), null, k, { ...LOOKS.field, fov: 46 });
       blit();
+      if (O.hook) receipt(540, 420, O.hook, clamp((t - 0.05) / 0.18), -0.03, 1.0);
     } });
-    cue(st + 0.05, 'whoosh', { gain: 0.6 }); cue(st + 0.5, 'pop', { gain: 0.6 }); cue(st + 0.9, 'pop', { gain: 0.6 }); }
+    cue(st + 0.05, O.hook ? 'stamp' : 'whoosh', { gain: O.hook ? 0.85 : 0.6 }); cue(st + 0.5, 'pop', { gain: 0.6 }); cue(st + 0.9, 'pop', { gain: 0.6 }); }
 
   // ── 1 · Sam's choice: Sam at the counter, handing over his money ──
   { const st = cut(1), h = hit(1);

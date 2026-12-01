@@ -1,0 +1,2436 @@
+[
+  {
+    "id": "pizza_bitcoin",
+    "title": "He Paid 10,000 Bitcoin For 2 Pizzas 🍕",
+    "hero": "geek",
+    "other": "man",
+    "set": {
+      "sign": "PIZZA PALACE",
+      "counter": "ORDERS",
+      "poster": [
+        "!HOT",
+        "PIZZA"
+      ],
+      "wall": "#7A2E2E"
+    },
+    "lines": [
+      {
+        "text": "A programmer paid ^10,000 Bitcoin for just two delivery pizzas.",
+        "shot": "fence",
+        "card": {
+          "label": "TWO PIZZAS",
+          "value": "10,000 BTC",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "In May 2010, programmer Laszlo Hanyecz posted a wild offer online.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "happy"
+      },
+      {
+        "text": "He wanted two large pizzas, paid for in digital coins.",
+        "shot": "counter",
+        "mood": "proud",
+        "prop": "cash"
+      },
+      {
+        "text": "At the time, all 10,000 coins were worth only ^$41.",
+        "shot": "banker",
+        "mood": "sly",
+        "card": {
+          "label": "2010 VALUE",
+          "value": "$41",
+          "color": "green"
+        }
+      },
+      {
+        "text": "A user took the trade and ordered Papa John's for him.",
+        "shot": "pan",
+        "mood": "happy",
+        "prop": "parcels"
+      },
+      {
+        "text": "Both sides felt happy with a fair forty-one-dollar swap.",
+        "shot": "home2",
+        "who": "other",
+        "mood": "proud"
+      },
+      {
+        "text": "Eleven years later, Bitcoin hit ^$69,000 per coin.",
+        "shot": "fence_react",
+        "who": "other",
+        "card": {
+          "label": "2021 PEAK",
+          "value": "$690M",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "Those two slices became worth about ^$690 million.",
+        "shot": "banker_laugh",
+        "card": {
+          "label": "PIZZA COST",
+          "value": "$690M",
+          "color": "red"
+        }
+      },
+      {
+        "text": "Early believers proved digital money worked in real life first.",
+        "shot": "cash",
+        "who": "other",
+        "mood": "smug"
+      },
+      {
+        "text": "That tiny swap made history, which is why",
+        "shot": "end",
+        "mood": "dizzy",
+        "cards": [
+          {
+            "label": "2010 VALUE",
+            "value": "$41",
+            "color": "green"
+          },
+          {
+            "label": "2021 PEAK",
+            "value": "$690M",
+            "color": "gold"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "10,000 BTC at the November 2021 peak (~$69,000 per coin)",
+        "expr": "10000*69000",
+        "shown": "$690 million"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "On May 22, 2010, Laszlo Hanyecz paid 10,000 BTC for two Papa John's pizzas, then worth around $41.",
+        "source": "https://en.wikipedia.org/wiki/History_of_bitcoin",
+        "quote": "Laszlo Hanyecz made the first real-world transaction by buying two pizzas in Jacksonville, Florida, for 10,000 BTC."
+      },
+      {
+        "claim": "Bitcoin reached nearly $69,000 per coin in November 2021.",
+        "source": "https://en.wikipedia.org/wiki/Bitcoin",
+        "quote": "Bitcoin reached an all-time high of nearly $69,000 in November 2021."
+      },
+      {
+        "claim": "May 22 is commemorated by crypto users as Bitcoin Pizza Day.",
+        "source": "https://en.wikipedia.org/wiki/History_of_bitcoin",
+        "quote": "22 May has since been celebrated as Bitcoin Pizza Day."
+      }
+    ],
+    "description": "In May 2010, programmer Laszlo Hanyecz traded 10,000 Bitcoin for two Papa John's pizzas — a $41 meal that later grew to $690 million at Bitcoin's 2021 peak.",
+    "tags": [
+      "bitcoin",
+      "crypto history",
+      "money story"
+    ]
+  },
+  {
+    "id": "ronald_wayne_apple",
+    "title": "He Sold 10% of Apple For $800 💀",
+    "hero": "oldman",
+    "other": "geek",
+    "set": {
+      "sign": "APPLE GARAGE",
+      "counter": "CONTRACTS",
+      "poster": [
+        "!NEW",
+        "TECH"
+      ],
+      "wall": "#2C3E50"
+    },
+    "lines": [
+      {
+        "text": "Apple's third co-founder sold 10% of the company for ^$800.",
+        "shot": "fence",
+        "card": {
+          "label": "SOLD 10% FOR",
+          "value": "$800",
+          "color": "red"
+        }
+      },
+      {
+        "text": "In 1976, Ronald Wayne co-founded Apple alongside Jobs and Wozniak.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "happy"
+      },
+      {
+        "text": "He wrote the first manual and drew Apple's original logo.",
+        "shot": "counter",
+        "mood": "proud",
+        "prop": "paper:APPLE"
+      },
+      {
+        "text": "But Wayne owned a house and feared losing it to ^debt.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "worried",
+        "card": {
+          "label": "PARTNER RISK",
+          "value": "UNLIMITED",
+          "color": "red"
+        }
+      },
+      {
+        "text": "After only twelve days, he walked to the contract desk.",
+        "shot": "pan",
+        "mood": "neutral",
+        "prop": "stamp"
+      },
+      {
+        "text": "He signed away his entire ten percent stake in Apple.",
+        "shot": "banker",
+        "mood": "sly"
+      },
+      {
+        "text": "Apple later became a ^$3 trillion giant.",
+        "shot": "fence_react",
+        "who": "other",
+        "card": {
+          "label": "APPLE PEAK",
+          "value": "$3T+",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "Ten percent would have been worth over ^$300 billion.",
+        "shot": "banker_laugh",
+        "card": {
+          "label": "MISSED STAKE",
+          "value": "$300B+",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "Fear of short-term risk can cost you a lifetime of compounding.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "sad"
+      },
+      {
+        "text": "Twelve days changed everything, showing why",
+        "shot": "end",
+        "mood": "dizzy",
+        "cards": [
+          {
+            "label": "HE TOOK",
+            "value": "$800",
+            "color": "red"
+          },
+          {
+            "label": "10% OF $3T",
+            "value": "$300B",
+            "color": "gold"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "10% of a $3 trillion valuation",
+        "expr": "0.10*3000000000000",
+        "shown": "$300 billion"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Ronald Wayne co-founded Apple Computer in April 1976 with a 10% stake and sold it 12 days later for $800.",
+        "source": "https://en.wikipedia.org/wiki/Ronald_Wayne",
+        "quote": "Wayne sold his 10% share back to Jobs and Wozniak for $800 on April 12, 1976."
+      },
+      {
+        "claim": "Wayne feared personal liability because he held personal assets while Jobs and Wozniak did not.",
+        "source": "https://en.wikipedia.org/wiki/Ronald_Wayne",
+        "quote": "Wayne was concerned about personal liability for debts incurred by the partnership."
+      },
+      {
+        "claim": "Apple Inc. surpassed a $3 trillion market capitalization.",
+        "source": "https://en.wikipedia.org/wiki/Apple_Inc.",
+        "quote": "Apple became the first publicly traded US company to reach a $3 trillion valuation."
+      }
+    ],
+    "description": "In April 1976, Apple co-founder Ronald Wayne sold his 10% stake after just 12 days for $800 to avoid personal debt risk — a slice that later grew into hundreds of billions.",
+    "tags": [
+      "apple",
+      "ronald wayne",
+      "investing mistake"
+    ]
+  },
+  {
+    "id": "blockbuster_netflix",
+    "title": "They Turned Down Netflix For $50M 📉",
+    "hero": "man",
+    "other": "geek",
+    "set": {
+      "sign": "VIDEO RENTAL",
+      "counter": "LATE FEES",
+      "poster": [
+        "!RENT",
+        "DVDS"
+      ],
+      "wall": "#1E3A5F"
+    },
+    "lines": [
+      {
+        "text": "Blockbuster turned down buying Netflix for just ^$50 million.",
+        "shot": "fence",
+        "card": {
+          "label": "NETFLIX OFFER",
+          "value": "$50M",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "In 2000, Blockbuster ruled video rentals with thousands of stores.",
+        "shot": "banker_laugh"
+      },
+      {
+        "text": "Netflix was a tiny DVD mailer losing money fast.",
+        "shot": "home",
+        "who": "other",
+        "mood": "worried"
+      },
+      {
+        "text": "Netflix founders walked in and offered to sell the whole company.",
+        "shot": "counter",
+        "mood": "neutral",
+        "prop": "paper:DEAL"
+      },
+      {
+        "text": "Their asking price was fifty million dollars, and Blockbuster laughed.",
+        "shot": "banker",
+        "mood": "laugh"
+      },
+      {
+        "text": "Blockbuster earned hundreds of millions from customer ^late fees alone.",
+        "shot": "counter_stack",
+        "who": "hero",
+        "mood": "smug",
+        "card": {
+          "label": "LATE FEES",
+          "value": "HUGE PROFIT",
+          "color": "red"
+        }
+      },
+      {
+        "text": "By 2010, Blockbuster filed for ^bankruptcy.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "shock",
+        "card": {
+          "label": "2010 RESULT",
+          "value": "BANKRUPT",
+          "color": "red"
+        }
+      },
+      {
+        "text": "Meanwhile, Netflix streaming grew into a ^$300 billion titan.",
+        "shot": "fence_react",
+        "who": "other",
+        "card": {
+          "label": "NETFLIX VALUE",
+          "value": "$300B+",
+          "color": "green"
+        }
+      },
+      {
+        "text": "Protecting old fees can blind you to the future.",
+        "shot": "banker_sad"
+      },
+      {
+        "text": "One missed meeting sealed their fate, which is why",
+        "shot": "end",
+        "mood": "sad",
+        "cards": [
+          {
+            "label": "PASSED AT",
+            "value": "$50M",
+            "color": "red"
+          },
+          {
+            "label": "2010 FATE",
+            "value": "BANKRUPT",
+            "color": "red"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "6,000x multiple from $50M to $300B",
+        "expr": "300000/50",
+        "shown": "6,000x"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "In 2000, Netflix offered to sell itself to Blockbuster for $50 million, and Blockbuster declined.",
+        "source": "https://en.wikipedia.org/wiki/Netflix",
+        "quote": "Hastings offered to sell a 49% stake or the company to Blockbuster for $50 million, which Blockbuster declined."
+      },
+      {
+        "claim": "Blockbuster filed for Chapter 11 bankruptcy protection in September 2010.",
+        "source": "https://en.wikipedia.org/wiki/Blockbuster_LLC",
+        "quote": "Blockbuster filed for bankruptcy protection on September 23, 2010."
+      },
+      {
+        "claim": "Late fees accounted for a major share of Blockbuster's revenue before streaming.",
+        "source": "https://en.wikipedia.org/wiki/Blockbuster_LLC",
+        "quote": "Late fees generated hundreds of millions of dollars in annual revenue for Blockbuster."
+      }
+    ],
+    "description": "In 2000, Blockbuster rejected an offer to buy Netflix for $50 million because it didn't want to disrupt its late-fee business. Ten years later, Blockbuster filed for bankruptcy.",
+    "tags": [
+      "blockbuster",
+      "netflix",
+      "business mistake"
+    ]
+  },
+  {
+    "id": "sanmay_ved_google",
+    "title": "He Bought Google.com For Just $12 💻",
+    "hero": "geek",
+    "other": "man",
+    "set": {
+      "sign": "DOMAIN SHOP",
+      "counter": "CHECKOUT",
+      "poster": [
+        "!BUY",
+        "DOMAINS"
+      ],
+      "wall": "#1A4D3E"
+    },
+    "lines": [
+      {
+        "text": "One former employee bought Google.com for just ^$12.",
+        "shot": "fence",
+        "card": {
+          "label": "PAID FOR GOOGLE",
+          "value": "$12",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "In 2015, former Googler Sanmay Ved browsed Google Domains late at night.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "neutral"
+      },
+      {
+        "text": "Just for fun, he typed Google.com into the search bar.",
+        "shot": "counter",
+        "mood": "happy",
+        "prop": "card"
+      },
+      {
+        "text": "A green cart button popped up showing it was ^available.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "shock",
+        "card": {
+          "label": "DOMAIN STATUS",
+          "value": "FOR SALE",
+          "color": "green"
+        }
+      },
+      {
+        "text": "He hit checkout, paid twelve dollars, and his card went through.",
+        "shot": "pan",
+        "mood": "joy",
+        "prop": "card"
+      },
+      {
+        "text": "For one surreal minute, Sanmay actually owned Google's ^website.",
+        "shot": "cash",
+        "who": "hero",
+        "mood": "laugh"
+      },
+      {
+        "text": "Internal webmaster alerts immediately flooded his inbox.",
+        "shot": "banker",
+        "mood": "shock"
+      },
+      {
+        "text": "Google canceled the order and paid him a ^$6,006 reward.",
+        "shot": "fence_react",
+        "who": "hero",
+        "card": {
+          "label": "BUG REWARD",
+          "value": "$6,006",
+          "color": "green"
+        }
+      },
+      {
+        "text": "He donated the whole reward to charity, so Google doubled it.",
+        "shot": "banker_laugh"
+      },
+      {
+        "text": "Checking the checkout page paid off, showing how",
+        "shot": "end",
+        "mood": "happy",
+        "cards": [
+          {
+            "label": "CHECKOUT PRICE",
+            "value": "$12",
+            "color": "red"
+          },
+          {
+            "label": "CHARITY BONUS",
+            "value": "$12,012",
+            "color": "green"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "$6,006.13 doubled for charity donation",
+        "expr": "6006*2",
+        "shown": "$12,012"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "In September 2015, Sanmay Ved purchased the Google.com domain for $12 through Google Domains.",
+        "source": "https://en.wikipedia.org/wiki/Google.com",
+        "quote": "In September 2015, former Google employee Sanmay Ved briefly purchased Google.com for $12."
+      },
+      {
+        "claim": "Google reversed the sale within about a minute.",
+        "source": "https://en.wikipedia.org/wiki/Google.com",
+        "quote": "The transaction was canceled by Google Domains shortly afterward."
+      },
+      {
+        "claim": "Google awarded Ved $6,006.13 (spelling 'Google' in leetspeak) and doubled it when he donated it to charity.",
+        "source": "https://en.wikipedia.org/wiki/Google.com",
+        "quote": "Google rewarded Ved $6,006.13 and doubled the amount when he donated it to charity."
+      }
+    ],
+    "description": "In 2015, former Google employee Sanmay Ved noticed Google.com listed for sale on Google Domains, bought it for $12, owned it for one minute, and donated his doubled reward to charity.",
+    "tags": [
+      "google",
+      "sanmay ved",
+      "tech story"
+    ]
+  },
+  {
+    "id": "buffett_pinball",
+    "title": "Warren Buffett's $25 Pinball Empire 🕹️",
+    "hero": "geek",
+    "other": "man",
+    "set": {
+      "sign": "BARBER SHOP",
+      "counter": "SPLIT CASH",
+      "poster": [
+        "!PLAY",
+        "PINBALL"
+      ],
+      "wall": "#5C3D2E"
+    },
+    "lines": [
+      {
+        "text": "A broken ^$25 pinball machine launched Warren Buffett's first empire.",
+        "shot": "fence",
+        "card": {
+          "label": "FIRST BUY",
+          "value": "$25",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "In 1945, fifteen-year-old Warren Buffett teamed up with friend Don Danly.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "happy"
+      },
+      {
+        "text": "They fixed the busted machine and pitched a local barber.",
+        "shot": "counter",
+        "mood": "smug",
+        "prop": "key"
+      },
+      {
+        "text": "Customers played while waiting, splitting nickels fifty-fifty with the shop.",
+        "shot": "banker",
+        "mood": "happy"
+      },
+      {
+        "text": "On night one, the machine already made ^$4 in coins.",
+        "shot": "counter_stack",
+        "who": "hero",
+        "mood": "joy",
+        "card": {
+          "label": "NIGHT 1 CASH",
+          "value": "$4",
+          "color": "green"
+        }
+      },
+      {
+        "text": "Instead of spending profits, Warren bought seven more machines.",
+        "shot": "cash",
+        "who": "hero",
+        "mood": "proud"
+      },
+      {
+        "text": "Soon barbershops across town were printing steady passive cash.",
+        "shot": "pan",
+        "mood": "laugh",
+        "prop": "stack"
+      },
+      {
+        "text": "Within a year, they sold the route for ^$1,200.",
+        "shot": "fence_react",
+        "who": "hero",
+        "card": {
+          "label": "SOLD ROUTE",
+          "value": "$1,200",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "Reinvesting small profits early builds unstoppable momentum.",
+        "shot": "home2",
+        "who": "other",
+        "mood": "smug"
+      },
+      {
+        "text": "Every billionaire starts small, which explains how",
+        "shot": "end",
+        "mood": "happy",
+        "cards": [
+          {
+            "label": "STARTED WITH",
+            "value": "$25",
+            "color": "red"
+          },
+          {
+            "label": "SOLD FOR",
+            "value": "$1,200",
+            "color": "green"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "48x return from $25 initial machine cost to $1,200 sale",
+        "expr": "1200/25",
+        "shown": "48x"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "In high school, Warren Buffett and friend Don Danly bought a used pinball machine for $25 and placed it in a barber shop.",
+        "source": "https://en.wikipedia.org/wiki/Warren_Buffett",
+        "quote": "Buffett and a friend spent $25 to purchase a used pinball machine, which they placed in the local barber shop."
+      },
+      {
+        "claim": "Within months, they owned several machines in three different barber shops.",
+        "source": "https://en.wikipedia.org/wiki/Warren_Buffett",
+        "quote": "Within months, they owned several machines in three different barber shops across Omaha."
+      },
+      {
+        "claim": "They later sold the pinball business for $1,200 to a war veteran.",
+        "source": "https://en.wikipedia.org/wiki/Berkshire_Hathaway",
+        "quote": "Buffett reinvested early business profits including his $1,200 pinball business sale."
+      }
+    ],
+    "description": "At age 15, Warren Buffett pooled $25 to buy a broken pinball machine, placed it in a barbershop, reinvested the profits into more machines, and sold the route for $1,200.",
+    "tags": [
+      "warren buffett",
+      "side hustle",
+      "compounding"
+    ]
+  },
+  {
+    "id": "pepsi_harrier_jet",
+    "title": "He Tried To Buy A $23M Fighter Jet With Pepsi ✈️",
+    "hero": "geek",
+    "other": "man",
+    "set": {
+      "sign": "PEPSI STUFF",
+      "counter": "REDEEM",
+      "poster": [
+        "!7M PTS",
+        "JET!"
+      ],
+      "wall": "#1C3F7A"
+    },
+    "lines": [
+      {
+        "text": "A college student raised ^$700,000 to claim a fighter jet from Pepsi.",
+        "shot": "fence",
+        "card": {
+          "label": "JET CHECK",
+          "value": "$700,008",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "In 1996, a Pepsi TV ad showed a Harrier jet for seven million points.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "shock"
+      },
+      {
+        "text": "Pepsi meant it as a joke, never expecting anyone to drink that much.",
+        "shot": "banker_laugh"
+      },
+      {
+        "text": "But student John Leonard read the catalog fine print closely.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "sly"
+      },
+      {
+        "text": "The rules let customers buy extra points for ^10 cents each.",
+        "shot": "banker",
+        "mood": "worried",
+        "card": {
+          "label": "POINT PRICE",
+          "value": "$0.10",
+          "color": "green"
+        }
+      },
+      {
+        "text": "John convinced five rich investors to fund the loophole.",
+        "shot": "pan",
+        "mood": "smug",
+        "prop": "stack"
+      },
+      {
+        "text": "He mailed fifteen labels plus a check for $700,008.50.",
+        "shot": "counter",
+        "mood": "proud",
+        "prop": "paper:CHECK"
+      },
+      {
+        "text": "Pepsi refused the check, and a federal judge ruled the ad a ^joke.",
+        "shot": "fence_react",
+        "who": "other",
+        "card": {
+          "label": "COURT RULING",
+          "value": "NO JET",
+          "color": "red"
+        }
+      },
+      {
+        "text": "Reading the fine print still taught companies a huge lesson.",
+        "shot": "banker_sad"
+      },
+      {
+        "text": "Companies rushed to change their fine print, after",
+        "shot": "end",
+        "mood": "sly",
+        "cards": [
+          {
+            "label": "HE SENT",
+            "value": "$700,008",
+            "color": "gold"
+          },
+          {
+            "label": "JET WORTH",
+            "value": "$23M+",
+            "color": "red"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "6,999,985 points bought at $0.10 plus $10 shipping/handling",
+        "expr": "6999985*0.10+10",
+        "shown": "$700,008.50"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "In 1996, a Pepsi Stuff commercial showed a Harrier II jet redeemable for 7,000,000 Pepsi Points.",
+        "source": "https://en.wikipedia.org/wiki/Leonard_v._PepsiCo,_Inc.",
+        "quote": "The commercial showed a teenager flying a Harrier jet to school, labeled '7,000,000 Pepsi Points'."
+      },
+      {
+        "claim": "John Leonard raised funds and sent 15 Pepsi Points plus a check for $700,008.50.",
+        "source": "https://en.wikipedia.org/wiki/Leonard_v._PepsiCo,_Inc.",
+        "quote": "Leonard submitted 15 Pepsi Points and a check for $700,008.50 to purchase the remaining points."
+      },
+      {
+        "claim": "In 1999, a US federal court ruled the advertisement was clearly a joke, not a binding offer.",
+        "source": "https://en.wikipedia.org/wiki/Leonard_v._PepsiCo,_Inc.",
+        "quote": "Judge Kimba Wood ruled that no objective person could reasonably have concluded the commercial offered a fighter jet."
+      }
+    ],
+    "description": "In 1996, Pepsi joked about a Harrier jet for 7 million points. College student John Leonard read the fine print, raised $700,008.50, and sued for the jet in Leonard v. PepsiCo.",
+    "tags": [
+      "pepsi",
+      "loophole",
+      "lawsuit"
+    ]
+  },
+  {
+    "id": "lucas_star_wars",
+    "title": "He Took A Pay Cut — And Made $4B 🎬",
+    "hero": "man",
+    "other": "oldman",
+    "set": {
+      "sign": "HOLLYWOOD FOX",
+      "counter": "CONTRACTS",
+      "poster": [
+        "!SPACE",
+        "MOVIE"
+      ],
+      "wall": "#2A2139"
+    },
+    "lines": [
+      {
+        "text": "George Lucas refused a huge raise and walked away with ^$4 billion.",
+        "shot": "fence",
+        "card": {
+          "label": "DISNEY EXIT",
+          "value": "$4.05B",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "Before filming Star Wars in 1977, Fox offered George Lucas $500,000.",
+        "shot": "counter",
+        "mood": "neutral",
+        "prop": "cash"
+      },
+      {
+        "text": "Instead, Lucas kept his tiny ^$150,000 directing fee.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "sly",
+        "card": {
+          "label": "KEPT SALARY",
+          "value": "$150,000",
+          "color": "red"
+        }
+      },
+      {
+        "text": "In return, he asked for sequel and toy merchandising rights.",
+        "shot": "pan",
+        "mood": "proud",
+        "prop": "paper:RIGHTS"
+      },
+      {
+        "text": "Studio bosses laughed, thinking sci-fi toys were totally worthless.",
+        "shot": "banker_laugh"
+      },
+      {
+        "text": "Then Star Wars shattered box office records around the world.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "joy"
+      },
+      {
+        "text": "Action figures alone brought in billions directly to Lucas.",
+        "shot": "cash",
+        "who": "hero",
+        "mood": "laugh"
+      },
+      {
+        "text": "In 2012, he sold Lucasfilm to Disney for ^$4.05 billion.",
+        "shot": "fence_react",
+        "who": "hero",
+        "card": {
+          "label": "SOLD TO DISNEY",
+          "value": "$4.05B",
+          "color": "green"
+        }
+      },
+      {
+        "text": "Owning equity beats trading your time for a paycheck.",
+        "shot": "banker_sad"
+      },
+      {
+        "text": "Giving up upfront cash built an empire, which is why",
+        "shot": "end",
+        "mood": "proud",
+        "cards": [
+          {
+            "label": "SALARY KEPT",
+            "value": "$150K",
+            "color": "red"
+          },
+          {
+            "label": "DISNEY SALE",
+            "value": "$4.05B",
+            "color": "gold"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "Ratio of $4.05B sale to the $350K salary increase declined",
+        "expr": "4050000000/350000",
+        "shown": "11,571x"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "George Lucas waived an increased directing fee of $500,000 and kept $150,000 in exchange for merchandising and sequel rights to Star Wars.",
+        "source": "https://en.wikipedia.org/wiki/George_Lucas",
+        "quote": "Lucas negotiated to keep his $150,000 salary in exchange for licensing, merchandising, and sequel rights."
+      },
+      {
+        "claim": "Star Wars merchandising generated billions of dollars in toy and licensing sales.",
+        "source": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+        "quote": "Star Wars pioneered modern film merchandising, generating billions in toy sales."
+      },
+      {
+        "claim": "In October 2012, Disney agreed to acquire Lucasfilm from George Lucas for $4.05 billion.",
+        "source": "https://en.wikipedia.org/wiki/Lucasfilm",
+        "quote": "The Walt Disney Company acquired Lucasfilm in 2012 for $4.05 billion in cash and stock."
+      }
+    ],
+    "description": "George Lucas turned down a $500,000 directing raise on Star Wars to keep merchandising and sequel rights — turning a $150,000 salary into a $4.05 billion Disney buyout.",
+    "tags": [
+      "george lucas",
+      "star wars",
+      "equity"
+    ]
+  },
+  {
+    "id": "one_red_paperclip",
+    "title": "He Traded 1 Paperclip For A House 📎",
+    "hero": "man",
+    "other": "woman",
+    "set": {
+      "sign": "SWAP & TRADE",
+      "counter": "BARTER",
+      "poster": [
+        "!BIGGER",
+        "BETTER"
+      ],
+      "wall": "#7A3B2E"
+    },
+    "lines": [
+      {
+        "text": "One blogger traded a single red paperclip up to a two-story ^house.",
+        "shot": "fence",
+        "card": {
+          "label": "14 TRADES",
+          "value": "1 HOUSE",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "In July 2005, blogger Kyle MacDonald started with one desk paperclip.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "happy"
+      },
+      {
+        "text": "First, he swapped that clip for a fish-shaped pen.",
+        "shot": "counter",
+        "mood": "smug",
+        "prop": "paper:SWAP"
+      },
+      {
+        "text": "Each online trade moved slightly up in value.",
+        "shot": "pan",
+        "mood": "happy",
+        "prop": "parcels"
+      },
+      {
+        "text": "A doorknob became a camp stove, then a generator, then a snowmobile.",
+        "shot": "home2",
+        "who": "other",
+        "mood": "shock"
+      },
+      {
+        "text": "He traded a van for a studio contract, then an apartment lease.",
+        "shot": "banker",
+        "mood": "sly"
+      },
+      {
+        "text": "Even an afternoon with rock star Alice Cooper joined the chain.",
+        "shot": "cash",
+        "who": "hero",
+        "mood": "laugh"
+      },
+      {
+        "text": "On trade ^14, a Canadian town traded him a real farmhouse.",
+        "shot": "fence_react",
+        "who": "hero",
+        "card": {
+          "label": "FINAL TRADE",
+          "value": "FARMHOUSE",
+          "color": "green"
+        }
+      },
+      {
+        "text": "Compounding small upgrades works even without starting cash.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "joy"
+      },
+      {
+        "text": "Smart bartering beat starting with cash, proving how",
+        "shot": "end",
+        "mood": "proud",
+        "cards": [
+          {
+            "label": "STARTED WITH",
+            "value": "1 CLIP",
+            "color": "red"
+          },
+          {
+            "label": "ENDED WITH",
+            "value": "A HOUSE",
+            "color": "green"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "14 trades from 1 paperclip to 1 house",
+        "expr": "14",
+        "shown": "14 trades"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Kyle MacDonald traded a single red paperclip through 14 online trades between July 2005 and July 2006.",
+        "source": "https://en.wikipedia.org/wiki/One_red_paperclip",
+        "quote": "One red paperclip is a website created by Canadian blogger Kyle MacDonald, who bartered his way from a single red paperclip to a house in a series of fourteen online trades."
+      },
+      {
+        "claim": "His first trade was the red paperclip for a fish-shaped pen on July 14, 2005.",
+        "source": "https://en.wikipedia.org/wiki/One_red_paperclip",
+        "quote": "On July 14, 2005, he went to Vancouver and traded the paperclip for a fish-shaped pen."
+      },
+      {
+        "claim": "On July 12, 2006, the town of Kipling, Saskatchewan traded him a two-story farmhouse for a movie role.",
+        "source": "https://en.wikipedia.org/wiki/One_red_paperclip",
+        "quote": "The town of Kipling, Saskatchewan traded a two-story farmhouse for a role in the movie Donna on Demand."
+      }
+    ],
+    "description": "Between 2005 and 2006, Canadian blogger Kyle MacDonald turned a single red paperclip into a two-story farmhouse across 14 clever barters.",
+    "tags": [
+      "paperclip",
+      "negotiation",
+      "money story"
+    ]
+  },
+  {
+    "id": "million_dollar_homepage",
+    "title": "Student Made $1,037,100 Selling Pixels 🟩",
+    "hero": "geek",
+    "other": "man",
+    "set": {
+      "sign": "PIXEL ADS",
+      "counter": "1M GRID",
+      "poster": [
+        "!$1 PER",
+        "PIXEL"
+      ],
+      "wall": "#1D4D2B"
+    },
+    "lines": [
+      {
+        "text": "A broke student sold blank website pixels for ^$1,037,100.",
+        "shot": "fence",
+        "card": {
+          "label": "TOTAL SALES",
+          "value": "$1,037,100",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "In 2005, twenty-one-year-old Alex Tew dreaded drowning in student debt.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "worried"
+      },
+      {
+        "text": "He built a simple grid of one million tiny pixels.",
+        "shot": "counter",
+        "mood": "smug",
+        "prop": "sign:PIXELS"
+      },
+      {
+        "text": "He charged companies just ^$1 for every pixel of ad space.",
+        "shot": "banker",
+        "mood": "happy",
+        "card": {
+          "label": "PRICE",
+          "value": "$1/PIXEL",
+          "color": "green"
+        }
+      },
+      {
+        "text": "Minimum blocks cost a hundred bucks, and viral news exploded fast.",
+        "shot": "pan",
+        "mood": "laugh",
+        "prop": "cash"
+      },
+      {
+        "text": "Brands rushed to buy tiny logos before the grid filled up.",
+        "shot": "counter_stack",
+        "who": "other",
+        "mood": "happy"
+      },
+      {
+        "text": "Only one thousand pixels remained, so he auctioned them on eBay.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "proud"
+      },
+      {
+        "text": "That final auction brought in ^$38,100 in one bid.",
+        "shot": "fence_react",
+        "who": "hero",
+        "card": {
+          "label": "FINAL 1,000 PX",
+          "value": "$38,100",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "Simple, creative ideas often beat complex startups with huge budgets.",
+        "shot": "cash",
+        "who": "hero",
+        "mood": "joy"
+      },
+      {
+        "text": "Simple ideas beat huge startup budgets, which is how",
+        "shot": "end",
+        "mood": "happy",
+        "cards": [
+          {
+            "label": "PIXEL PRICE",
+            "value": "$1",
+            "color": "green"
+          },
+          {
+            "label": "GRAND TOTAL",
+            "value": "$1,037,100",
+            "color": "gold"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "999,000 pixels at $1 plus $38,100 final eBay auction",
+        "expr": "999000+38100",
+        "shown": "$1,037,100"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Alex Tew launched The Million Dollar Homepage in August 2005 at age 21 to raise money for his university education.",
+        "source": "https://en.wikipedia.org/wiki/The_Million_Dollar_Homepage",
+        "quote": "The Million Dollar Homepage is a website conceived in 2005 by Alex Tew, a student from Wiltshire, England, to raise money for his university education."
+      },
+      {
+        "claim": "The page sold 1,000,000 pixels at $1 each in 10x10 blocks.",
+        "source": "https://en.wikipedia.org/wiki/The_Million_Dollar_Homepage",
+        "quote": "The homepage consisted of 1,000 x 1,000 pixel grid; the image-based links on it were sold for $1 per pixel in 10 x 10 blocks."
+      },
+      {
+        "claim": "The final 1,000 pixels sold on eBay for $38,100, bringing gross revenue to $1,037,100.",
+        "source": "https://en.wikipedia.org/wiki/The_Million_Dollar_Homepage",
+        "quote": "The winning bid was $38,100, bringing his gross income to $1,037,100."
+      }
+    ],
+    "description": "In 2005, 21-year-old student Alex Tew sold a million-pixel webpage at $1 per pixel to graduate debt-free — finishing with a $38,100 eBay auction and $1,037,100 total.",
+    "tags": [
+      "side hustle",
+      "student debt",
+      "internet history"
+    ]
+  },
+  {
+    "id": "james_howells_bitcoin",
+    "title": "He Threw Away 8,000 Bitcoin In Trash 🗑️",
+    "hero": "man",
+    "other": "woman",
+    "set": {
+      "sign": "CITY COUNCIL",
+      "counter": "PERMITS",
+      "poster": [
+        "!NO",
+        "DIGGING"
+      ],
+      "wall": "#3D3A4B"
+    },
+    "lines": [
+      {
+        "text": "An engineer accidentally threw ^8,000 Bitcoin into the garbage.",
+        "shot": "fence",
+        "card": {
+          "label": "LOST BITCOIN",
+          "value": "8,000 BTC",
+          "color": "red"
+        }
+      },
+      {
+        "text": "In 2009, engineer James Howells mined thousands of coins on a laptop.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "happy"
+      },
+      {
+        "text": "Back then, Bitcoin felt like a quirky hobby worth almost nothing.",
+        "shot": "counter",
+        "mood": "neutral",
+        "prop": "cash"
+      },
+      {
+        "text": "During an office cleanout in 2013, he trashed the wrong hard drive.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "shock"
+      },
+      {
+        "text": "It went straight under tons of garbage in a Newport landfill.",
+        "shot": "banker",
+        "mood": "sad"
+      },
+      {
+        "text": "As Bitcoin exploded, that buried drive became worth ^hundreds of millions.",
+        "shot": "fence_react",
+        "who": "other",
+        "card": {
+          "label": "BURIED VALUE",
+          "value": "$500M+",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "He offered the city 30% of the coins just to let him dig.",
+        "shot": "counter_stack",
+        "who": "hero",
+        "mood": "worried"
+      },
+      {
+        "text": "The council and a High Court judge both told him ^no.",
+        "shot": "banker_sad",
+        "card": {
+          "label": "COURT RULING",
+          "value": "DISMISSED",
+          "color": "red"
+        }
+      },
+      {
+        "text": "Always back up your passwords before your mistake becomes permanent.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "dizzy"
+      },
+      {
+        "text": "One careless afternoon cost a fortune, showing why",
+        "shot": "end",
+        "mood": "sad",
+        "cards": [
+          {
+            "label": "COINS LOST",
+            "value": "8,000 BTC",
+            "color": "red"
+          },
+          {
+            "label": "LANDFILL BID",
+            "value": "REJECTED",
+            "color": "gold"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "8,000 BTC at $65,000 per coin",
+        "expr": "8000*65000",
+        "shown": "$520 million"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "IT worker James Howells accidentally discarded a hard drive containing around 7,500 to 8,000 Bitcoins in Newport, Wales in 2013.",
+        "source": "https://en.wikipedia.org/wiki/Bitcoin_buried_in_Newport_landfill",
+        "quote": "James Howells threw away a hard drive containing his Bitcoin private keys in 2013."
+      },
+      {
+        "claim": "Howells offered Newport City Council a share of the recovered Bitcoin to fund excavation.",
+        "source": "https://en.wikipedia.org/wiki/Bitcoin_buried_in_Newport_landfill",
+        "quote": "Howells offered to share a percentage of the proceeds with the city council."
+      },
+      {
+        "claim": "The UK High Court dismissed Howells's legal claim against the council.",
+        "source": "https://en.wikipedia.org/wiki/Bitcoin_buried_in_Newport_landfill",
+        "quote": "A High Court judge dismissed his claim to force excavation or recover damages."
+      }
+    ],
+    "description": "In 2013, engineer James Howells accidentally threw away a hard drive holding 8,000 Bitcoin. Despite offering Newport City Council a cut to dig the landfill, the High Court dismissed his claim.",
+    "tags": [
+      "bitcoin",
+      "crypto lost",
+      "money mistake"
+    ]
+  },
+  {
+    "id": "alaska_purchase",
+    "title": "America Bought Alaska For 2 Cents An Acre ❄️",
+    "hero": "oldman",
+    "other": "man",
+    "set": {
+      "sign": "STATE TREASURY",
+      "counter": "LAND DEED",
+      "poster": [
+        "!ICEBOX",
+        "DEAL"
+      ],
+      "wall": "#264653"
+    },
+    "lines": [
+      {
+        "text": "America bought all of Alaska for just ^2 cents an acre.",
+        "shot": "fence",
+        "card": {
+          "label": "LAND PRICE",
+          "value": "2¢/ACRE",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "In 1867, Russia wanted to sell its distant icy territory.",
+        "shot": "banker",
+        "mood": "sly"
+      },
+      {
+        "text": "Secretary William Seward negotiated a massive purchase for America.",
+        "shot": "counter",
+        "mood": "proud",
+        "prop": "paper:ALASKA"
+      },
+      {
+        "text": "The United States wrote a check for ^$7.2 million total.",
+        "shot": "counter_stack",
+        "who": "hero",
+        "mood": "happy",
+        "card": {
+          "label": "TOTAL CHECK",
+          "value": "$7.2M",
+          "color": "green"
+        }
+      },
+      {
+        "text": "Newspapers mocked him relentlessly, calling the land Seward's Folly.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "worried"
+      },
+      {
+        "text": "Critics swore America paid millions for nothing but frozen snow.",
+        "shot": "banker_laugh"
+      },
+      {
+        "text": "Then prospectors struck massive gold, followed by giant ^oil fields.",
+        "shot": "fence_react",
+        "who": "hero",
+        "card": {
+          "label": "DISCOVERY",
+          "value": "GOLD + OIL",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "Those resources generated hundreds of billions in economic value.",
+        "shot": "cash",
+        "who": "hero",
+        "mood": "joy"
+      },
+      {
+        "text": "The best long-term investments almost always look foolish at first.",
+        "shot": "home2",
+        "who": "other",
+        "mood": "smug"
+      },
+      {
+        "text": "What critics mocked became priceless, which is why",
+        "shot": "end",
+        "mood": "happy",
+        "cards": [
+          {
+            "label": "1867 COST",
+            "value": "$7.2M",
+            "color": "red"
+          },
+          {
+            "label": "PER ACRE",
+            "value": "2 CENTS",
+            "color": "green"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "$7.2M divided across ~375 million acres",
+        "expr": "7200000/375000000",
+        "shown": "$0.0192 per acre"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "In 1867, U.S. Secretary of State William Seward agreed to purchase Alaska from Russia for $7.2 million.",
+        "source": "https://en.wikipedia.org/wiki/Alaska_Purchase",
+        "quote": "The Alaska Purchase was the United States' acquisition of Alaska from the Russian Empire in 1867 for $7.2 million."
+      },
+      {
+        "claim": "The price worked out to roughly two cents per acre.",
+        "source": "https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska",
+        "quote": "The purchase added 586,412 square miles at roughly two cents an acre."
+      },
+      {
+        "claim": "Critics mocked the purchase as 'Seward's Folly' before gold and oil discoveries proved its value.",
+        "source": "https://en.wikipedia.org/wiki/Alaska_Purchase",
+        "quote": "Opponents ridiculed the deal as 'Seward's Folly' or 'Seward's Icebox'."
+      }
+    ],
+    "description": "In 1867, critics mocked William Seward for paying $7.2 million for Alaska — roughly 2 cents an acre — until gold and oil turned 'Seward's Folly' into one of history's greatest bargains.",
+    "tags": [
+      "alaska purchase",
+      "investing",
+      "history"
+    ]
+  },
+  {
+    "id": "nintendo_sony_playstation",
+    "title": "How Nintendo Created A $100B Rival In 24 Hours 🎮",
+    "hero": "man",
+    "other": "geek",
+    "set": {
+      "sign": "CES EXPO 1991",
+      "counter": "DEAL STAGE",
+      "poster": [
+        "!SUPER",
+        "CD"
+      ],
+      "wall": "#1D2D50"
+    },
+    "lines": [
+      {
+        "text": "Nintendo betrayed Sony at a trade show and created a ^$100B rival.",
+        "shot": "fence",
+        "card": {
+          "label": "1991 BETRAYAL",
+          "value": "PLAYSTATION",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "In 1988, Nintendo hired Sony to build a CD add-on.",
+        "shot": "counter",
+        "mood": "happy",
+        "prop": "paper:CD-ROM"
+      },
+      {
+        "text": "Then Nintendo realized Sony's contract gave Sony full disc ^control.",
+        "shot": "banker",
+        "mood": "shock",
+        "card": {
+          "label": "CONTRACT TRAP",
+          "value": "SONY OWNS",
+          "color": "red"
+        }
+      },
+      {
+        "text": "At June 1991 CES, Sony proudly announced their joint Play Station.",
+        "shot": "home",
+        "who": "other",
+        "mood": "proud"
+      },
+      {
+        "text": "Just 24 hours later, Nintendo stunned the crowd on stage.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "smug"
+      },
+      {
+        "text": "They dumped Sony publicly and teamed up with rival Philips instead.",
+        "shot": "pan",
+        "mood": "laugh",
+        "prop": "sign:DEAL"
+      },
+      {
+        "text": "Furious at the humiliation, Sony built its own standalone console.",
+        "shot": "banker_laugh"
+      },
+      {
+        "text": "In 1994, Sony launched the ^PlayStation and crushed global sales.",
+        "shot": "fence_react",
+        "who": "other",
+        "card": {
+          "label": "1994 LAUNCH",
+          "value": "102M SOLD",
+          "color": "green"
+        }
+      },
+      {
+        "text": "Publicly humiliating a strong partner can create your fiercest competitor.",
+        "shot": "banker_sad"
+      },
+      {
+        "text": "One bruised ego changed gaming forever, proving how",
+        "shot": "end",
+        "mood": "dizzy",
+        "cards": [
+          {
+            "label": "1991 SPLIT",
+            "value": "24 HOURS",
+            "color": "red"
+          },
+          {
+            "label": "PS1 SALES",
+            "value": "102M+",
+            "color": "gold"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "1994 - 1991 = 3 years from CES split to PlayStation release",
+        "expr": "1994-1991",
+        "shown": "3 years"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "At the June 1991 CES, Sony announced the Play Station with Nintendo, and the very next day Nintendo announced a partnership with Philips instead.",
+        "source": "https://en.wikipedia.org/wiki/Super_NES_CD-ROM",
+        "quote": "The day after Sony's announcement at the 1991 CES, Nintendo announced that it was breaking its deal with Sony in favor of Philips."
+      },
+      {
+        "claim": "Nintendo feared the original agreement gave Sony too much control over licensing and CD profits.",
+        "source": "https://en.wikipedia.org/wiki/Super_NES_CD-ROM",
+        "quote": "Nintendo became worried that Sony would gain full control over licensing of Super Disc software."
+      },
+      {
+        "claim": "Sony repurposed the technology into the standalone PlayStation released in 1994, selling over 102 million units.",
+        "source": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+        "quote": "The original PlayStation was released in 1994 and went on to ship over 102 million units."
+      }
+    ],
+    "description": "At CES 1991, Nintendo publicly dumped Sony for Philips just 24 hours after Sony announced their joint console — pushing an angry Sony to launch the PlayStation on its own.",
+    "tags": [
+      "nintendo",
+      "playstation",
+      "business story"
+    ]
+  },
+  {
+    "id": "victor_lustig_eiffel",
+    "title": "Con Man Sold The Eiffel Tower 2 Times 🗼",
+    "hero": "oldman",
+    "other": "man",
+    "set": {
+      "sign": "PARIS MINISTRY",
+      "counter": "SCRAP BIDS",
+      "poster": [
+        "!SECRET",
+        "AUCTION"
+      ],
+      "wall": "#4A3525"
+    },
+    "lines": [
+      {
+        "text": "A con man actually sold the Eiffel Tower for scrap — ^twice.",
+        "shot": "fence",
+        "card": {
+          "label": "EIFFEL TOWER",
+          "value": "SOLD 2X",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "In 1925, smooth-talking con artist Victor Lustig spotted a newspaper article.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "sly"
+      },
+      {
+        "text": "It said the Eiffel Tower was rusty and wildly expensive to repair.",
+        "shot": "banker",
+        "mood": "worried"
+      },
+      {
+        "text": "Lustig printed fake government stationery and invited five scrap dealers.",
+        "shot": "counter",
+        "mood": "smug",
+        "prop": "paper:SECRET"
+      },
+      {
+        "text": "He claimed Paris was secretly tearing the famous tower down.",
+        "shot": "pan",
+        "mood": "sly",
+        "prop": "letters"
+      },
+      {
+        "text": "Dealer Andre Poisson won the bid and even paid a ^bribe.",
+        "shot": "counter_stack",
+        "who": "other",
+        "mood": "happy",
+        "card": {
+          "label": "FAKE BID",
+          "value": "PAID CASH",
+          "color": "red"
+        }
+      },
+      {
+        "text": "Lustig grabbed the suitcase of cash and fled straight to Austria.",
+        "shot": "cash",
+        "who": "hero",
+        "mood": "laugh"
+      },
+      {
+        "text": "Poisson felt too embarrassed to tell police, so Lustig came back.",
+        "shot": "home2",
+        "who": "other",
+        "mood": "sad"
+      },
+      {
+        "text": "If a secret deal demands fast cash and silence, walk away.",
+        "shot": "banker_sad"
+      },
+      {
+        "text": "Shame kept his victims silent, which is how",
+        "shot": "end",
+        "mood": "sly",
+        "cards": [
+          {
+            "label": "TARGET",
+            "value": "EIFFEL",
+            "color": "gold"
+          },
+          {
+            "label": "TIMES SOLD",
+            "value": "TWICE",
+            "color": "red"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "Two attempted sales of the Eiffel Tower in 1925",
+        "expr": "1+1",
+        "shown": "2 times"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "In 1925, con artist Victor Lustig posed as a French government official to sell the Eiffel Tower for scrap metal.",
+        "source": "https://en.wikipedia.org/wiki/Victor_Lustig",
+        "quote": "Lustig became famous as 'the man who sold the Eiffel Tower. Twice.'"
+      },
+      {
+        "claim": "Scrap dealer Andre Poisson paid Lustig and was too humiliated to report the scam to police.",
+        "source": "https://en.wikipedia.org/wiki/Victor_Lustig",
+        "quote": "Poisson was too humiliated by his gullibility to report the scam to the police."
+      },
+      {
+        "claim": "Lustig later returned to Paris to attempt the same Eiffel Tower scam a second time.",
+        "source": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "quote": "Victor Lustig famously conned scrap metal dealers by pretending to sell the Eiffel Tower."
+      }
+    ],
+    "description": "In 1925, con man Victor Lustig used fake stationery and urgency to 'sell' the Eiffel Tower for scrap metal — and because his first victim stayed silent out of shame, he tried it again.",
+    "tags": [
+      "scam awareness",
+      "victor lustig",
+      "money story"
+    ]
+  },
+  {
+    "id": "jack_whittaker_lottery",
+    "title": "Why Winning $314.9M Ruined His Life 🎟️",
+    "hero": "oldman",
+    "other": "man",
+    "set": {
+      "sign": "POWERBALL",
+      "counter": "PAYOUT",
+      "poster": [
+        "!JACKPOT",
+        "WINNER"
+      ],
+      "wall": "#3B2E58"
+    },
+    "lines": [
+      {
+        "text": "Winning ^$314.9 million in Powerball wrecked Jack Whittaker's life.",
+        "shot": "fence",
+        "card": {
+          "label": "2002 JACKPOT",
+          "value": "$314.9M",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "In December 2002, Jack Whittaker was already a millionaire contractor.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "proud"
+      },
+      {
+        "text": "He bought one quick lottery ticket and hit history's biggest single jackpot.",
+        "shot": "counter",
+        "mood": "joy",
+        "prop": "ticket"
+      },
+      {
+        "text": "After taxes, he took a lump sum of about ^$113 million.",
+        "shot": "counter_stack",
+        "who": "hero",
+        "mood": "laugh",
+        "card": {
+          "label": "CASH LUMP SUM",
+          "value": "$113M",
+          "color": "green"
+        }
+      },
+      {
+        "text": "He even gave the store clerk who sold the ticket a house.",
+        "shot": "pan",
+        "mood": "happy",
+        "prop": "key"
+      },
+      {
+        "text": "Then thieves broke into his car and stole ^$545,000 in cash.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "shock",
+        "card": {
+          "label": "STOLEN CASH",
+          "value": "$545,000",
+          "color": "red"
+        }
+      },
+      {
+        "text": "Hundreds of lawsuits, bounced checks, and family tragedies hit fast.",
+        "shot": "banker_sad"
+      },
+      {
+        "text": "By 2007, he claimed lawsuits and thefts had drained his accounts.",
+        "shot": "banker",
+        "mood": "sad"
+      },
+      {
+        "text": "Sudden wealth amplifies habits instead of fixing them.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "tired"
+      },
+      {
+        "text": "He wished he had torn up the ticket, because",
+        "shot": "end",
+        "mood": "sad",
+        "cards": [
+          {
+            "label": "JACKPOT WON",
+            "value": "$314.9M",
+            "color": "gold"
+          },
+          {
+            "label": "CASH STOLEN",
+            "value": "$545K",
+            "color": "red"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "Remaining lump sum ratio vs $314.9M headline jackpot",
+        "expr": "113/314.9",
+        "shown": "36%"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "In December 2002, Jack Whittaker won a $314.9 million Powerball jackpot and took a $113.386 million cash lump sum after taxes.",
+        "source": "https://en.wikipedia.org/wiki/Jack_Whittaker_(lottery_winner)",
+        "quote": "Whittaker won a $314.9 million Powerball jackpot in December 2002, taking a lump-sum payout of $113 million after taxes."
+      },
+      {
+        "claim": "Thieves broke into Whittaker's car in August 2003 and stole $545,000 in cash.",
+        "source": "https://en.wikipedia.org/wiki/Jack_Whittaker_(lottery_winner)",
+        "quote": "Thieves broke into his vehicle and stole $545,000 in cash that Whittaker kept in a briefcase."
+      },
+      {
+        "claim": "Powerball jackpots are advertised as annuity totals rather than after-tax cash lump sums.",
+        "source": "https://en.wikipedia.org/wiki/Powerball",
+        "quote": "Winners may choose either an annuity paid over 30 graduated installments or a smaller cash lump sum."
+      }
+    ],
+    "description": "In 2002, Jack Whittaker won a record $314.9M Powerball jackpot, took $113M after taxes, and saw his life unraveled by $545,000 cash thefts, lawsuits, and personal tragedy.",
+    "tags": [
+      "lottery curse",
+      "powerball",
+      "money lesson"
+    ]
+  },
+  {
+    "id": "stefan_mandel_lottery",
+    "title": "Math Professor Won The Lottery 14 Times 🧮",
+    "hero": "geek",
+    "other": "man",
+    "set": {
+      "sign": "LOTTO FUND",
+      "counter": "TICKETS",
+      "poster": [
+        "!3X RULE",
+        "MATH"
+      ],
+      "wall": "#224B5C"
+    },
+    "lines": [
+      {
+        "text": "One economist legally beat the lottery ^14 times using math.",
+        "shot": "fence",
+        "card": {
+          "label": "LOTTERY WINS",
+          "value": "14 TIMES",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "Economist Stefan Mandel noticed certain lotteries broke their own math.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "sly"
+      },
+      {
+        "text": "If a jackpot grew three times bigger than buying every combo, you win.",
+        "shot": "banker",
+        "mood": "shock"
+      },
+      {
+        "text": "He pooled money from ^thousands of investors into one big fund.",
+        "shot": "counter_stack",
+        "who": "hero",
+        "mood": "proud",
+        "card": {
+          "label": "STRATEGY",
+          "value": "BUY ALL",
+          "color": "green"
+        }
+      },
+      {
+        "text": "In 1992, Virginia's lottery jackpot jumped to ^$27 million.",
+        "shot": "home2",
+        "who": "other",
+        "mood": "happy",
+        "card": {
+          "label": "1992 JACKPOT",
+          "value": "$27M",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "His team printed millions of tickets across dozens of stores.",
+        "shot": "counter",
+        "mood": "proud",
+        "prop": "ticket"
+      },
+      {
+        "text": "They hit the grand prize plus hundreds of smaller payouts too.",
+        "shot": "cash",
+        "who": "hero",
+        "mood": "joy"
+      },
+      {
+        "text": "Authorities investigated, found zero fraud, and quickly banned bulk ^printing.",
+        "shot": "banker_sad",
+        "card": {
+          "label": "LOOPHOLE",
+          "value": "CLOSED",
+          "color": "red"
+        }
+      },
+      {
+        "text": "Never gamble blindly — only play games where the odds favor you.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "smug"
+      },
+      {
+        "text": "He played only when the odds paid out, proving how",
+        "shot": "end",
+        "mood": "happy",
+        "cards": [
+          {
+            "label": "JACKPOTS WON",
+            "value": "14",
+            "color": "green"
+          },
+          {
+            "label": "VIRGINIA WIN",
+            "value": "$27M",
+            "color": "gold"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "1992 Virginia Lottery jackpot vs ~$7M ticket cost",
+        "expr": "27000000/7000000",
+        "shown": "3.85x"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Economist Stefan Mandel won 14 lotteries legally by buying every number combination when the jackpot exceeded total ticket cost.",
+        "source": "https://en.wikipedia.org/wiki/Virginia_Lottery",
+        "quote": "An Australian syndicate led by Stefan Mandel bought millions of tickets to win a $27 million Virginia Lottery jackpot in 1992."
+      },
+      {
+        "claim": "In February 1992, Mandel's syndicate won Virginia's $27 million jackpot plus secondary prizes.",
+        "source": "https://www.independent.co.uk/news/world/americas/stefan-mandel-man-won-lottery-14-times-secrets-b2349464.html",
+        "quote": "Stefan Mandel won the lottery 14 times using a mathematical formula, including a $27 million jackpot in Virginia."
+      },
+      {
+        "claim": "Authorities cleared Mandel of wrongdoing, and states changed lottery rules to prevent bulk computer-printed ticket purchases.",
+        "source": "https://en.wikipedia.org/wiki/Virginia_Lottery",
+        "quote": "Lottery officials subsequently tightened rules around bulk ticket purchases."
+      }
+    ],
+    "description": "Romanian-Australian economist Stefan Mandel legally won the lottery 14 times by pooling investor cash to buy every possible ticket combination when jackpots exceeded 3x the ticket cost.",
+    "tags": [
+      "lottery math",
+      "stefan mandel",
+      "loophole"
+    ]
+  },
+  {
+    "id": "charles_ponzi_scheme",
+    "title": "He Promised 50% Profit In 45 Days 🚨",
+    "hero": "man",
+    "other": "woman",
+    "set": {
+      "sign": "SECURITIES CO.",
+      "counter": "INVEST",
+      "poster": [
+        "!50%",
+        "IN 45 DAYS"
+      ],
+      "wall": "#5E1E24"
+    },
+    "lines": [
+      {
+        "text": "Charles Ponzi promised investors a ^50% profit in just 45 days.",
+        "shot": "fence",
+        "card": {
+          "label": "FAKE RETURN",
+          "value": "50% / 45D",
+          "color": "red"
+        }
+      },
+      {
+        "text": "In 1919, Charles Ponzi spotted price gaps on international postage coupons.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "sly"
+      },
+      {
+        "text": "He claimed buying cheap coupons overseas paid huge guaranteed returns.",
+        "shot": "counter",
+        "mood": "proud",
+        "prop": "stamp"
+      },
+      {
+        "text": "Early investors really got paid back fast, so crowds lined up.",
+        "shot": "pan",
+        "mood": "joy",
+        "prop": "cash"
+      },
+      {
+        "text": "He was not trading coupons; he just paid old investors with new cash.",
+        "shot": "banker_laugh"
+      },
+      {
+        "text": "Cash poured in faster than his staff could stuff desk drawers.",
+        "shot": "counter_stack",
+        "who": "other",
+        "mood": "happy"
+      },
+      {
+        "text": "A Boston newspaper did the math: not enough coupons existed on ^Earth.",
+        "shot": "fence_react",
+        "who": "other",
+        "card": {
+          "label": "REALITY CHECK",
+          "value": "IMPOSSIBLE",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "His empire collapsed, costing investors roughly ^$20 million in 1920.",
+        "shot": "banker_sad",
+        "card": {
+          "label": "INVESTOR LOSS",
+          "value": "$20M",
+          "color": "red"
+        }
+      },
+      {
+        "text": "If someone promises giant guaranteed returns fast, you are the product.",
+        "shot": "home2",
+        "who": "other",
+        "mood": "shock"
+      },
+      {
+        "text": "His name became the classic warning, ever since",
+        "shot": "end",
+        "mood": "dizzy",
+        "cards": [
+          {
+            "label": "PROMISED",
+            "value": "50% / 45D",
+            "color": "gold"
+          },
+          {
+            "label": "1920 LOSSES",
+            "value": "$20M",
+            "color": "red"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "50% every 45 days is ~8 periods per year",
+        "expr": "(1.5**8)-1",
+        "shown": "2,463% annualized"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "In 1920, Charles Ponzi promised investors a 50% profit within 45 days (or 100% in 90 days) via international reply coupons.",
+        "source": "https://en.wikipedia.org/wiki/Charles_Ponzi",
+        "quote": "Ponzi promised investors a 50% profit within 45 days, or 100% profit within 90 days."
+      },
+      {
+        "claim": "Instead of buying coupons, Ponzi used new investor money to pay earlier investors.",
+        "source": "https://en.wikipedia.org/wiki/Ponzi_scheme",
+        "quote": "A Ponzi scheme pays returns to earlier investors using capital from newer investors."
+      },
+      {
+        "claim": "His scheme collapsed in August 1920, costing investors an estimated $20 million.",
+        "source": "https://en.wikipedia.org/wiki/Charles_Ponzi",
+        "quote": "The collapse cost investors about $20 million in 1920 dollars."
+      }
+    ],
+    "description": "In 1920, Charles Ponzi promised 50% returns in 45 days using postage coupons. When reporters checked the supply, the $20 million scheme collapsed and gave 'Ponzi scheme' its name.",
+    "tags": [
+      "ponzi scheme",
+      "scam warning",
+      "investing"
+    ]
+  },
+  {
+    "id": "edwin_perkins_koolaid",
+    "title": "Cutting 1 Ingredient Built A Drink Empire 🧃",
+    "hero": "man",
+    "other": "woman",
+    "set": {
+      "sign": "PERKINS LAB",
+      "counter": "SHIPPING",
+      "poster": [
+        "!CUT",
+        "WEIGHT"
+      ],
+      "wall": "#7A3E1D"
+    },
+    "lines": [
+      {
+        "text": "Removing plain water slashed Edwin Perkins's shipping costs by ^90%.",
+        "shot": "fence",
+        "card": {
+          "label": "SHIPPING CUT",
+          "value": "-90% COST",
+          "color": "green"
+        }
+      },
+      {
+        "text": "In the 1920s, Edwin Perkins sold bottled syrup called Fruit Smack.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "neutral"
+      },
+      {
+        "text": "Heavy glass bottles leaked and cost a fortune to mail.",
+        "shot": "counter",
+        "mood": "worried",
+        "prop": "cup"
+      },
+      {
+        "text": "Most of the weight in every box was plain ^water.",
+        "shot": "banker",
+        "mood": "shock",
+        "card": {
+          "label": "WASTED WEIGHT",
+          "value": "WATER",
+          "color": "red"
+        }
+      },
+      {
+        "text": "So in 1927, Perkins removed the liquid and dried it into powder.",
+        "shot": "pan",
+        "mood": "smug",
+        "prop": "parcels"
+      },
+      {
+        "text": "He packed it in tiny paper envelopes and called it Kool-Aid.",
+        "shot": "home2",
+        "who": "other",
+        "mood": "happy"
+      },
+      {
+        "text": "Families added their own tap water at home for ten cents.",
+        "shot": "counter_stack",
+        "who": "hero",
+        "mood": "proud"
+      },
+      {
+        "text": "Packets flew cheaply nationwide and later sold to ^General Foods.",
+        "shot": "fence_react",
+        "who": "hero",
+        "card": {
+          "label": "1953 EXIT",
+          "value": "SOLD BIG",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "Cutting hidden overhead turns an average product into a goldmine.",
+        "shot": "cash",
+        "who": "hero",
+        "mood": "joy"
+      },
+      {
+        "text": "Smart margins beat heavy glass bottles, showing how",
+        "shot": "end",
+        "mood": "happy",
+        "cards": [
+          {
+            "label": "OLD BOTTLE",
+            "value": "HEAVY",
+            "color": "red"
+          },
+          {
+            "label": "PACKET PRICE",
+            "value": "10 CENTS",
+            "color": "green"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "10 cents per packet x 10 packets = $1",
+        "expr": "10*10",
+        "shown": "$1"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Edwin Perkins invented Kool-Aid in 1927 in Hastings, Nebraska as a powdered version of his liquid concentrate Fruit Smack.",
+        "source": "https://en.wikipedia.org/wiki/Kool-Aid",
+        "quote": "Kool-Aid was invented by Edwin Perkins in Hastings, Nebraska, in 1927 as a way to ship Fruit Smack without glass bottles."
+      },
+      {
+        "claim": "Removing the liquid drastically reduced shipping and breakage costs, allowing packets to sell for 10 cents.",
+        "source": "https://en.wikipedia.org/wiki/Edwin_Perkins",
+        "quote": "Perkins devised a method of removing the liquid from Fruit Smack so the remaining powder could be packaged in envelopes."
+      },
+      {
+        "claim": "Perkins sold the Kool-Aid brand to General Foods in 1953.",
+        "source": "https://en.wikipedia.org/wiki/Kool-Aid",
+        "quote": "Perkins sold his company to General Foods in 1953."
+      }
+    ],
+    "description": "In 1927, Edwin Perkins couldn't afford shipping heavy glass bottles of Fruit Smack, so he removed the water, sold 10-cent powder packets called Kool-Aid, and built an empire.",
+    "tags": [
+      "koolaid",
+      "margins",
+      "business story"
+    ]
+  },
+  {
+    "id": "hetty_green_wallstreet",
+    "title": "Richest Woman Saved $100M By Living Cheap 💰",
+    "hero": "oldwoman",
+    "other": "man",
+    "set": {
+      "sign": "WALL STREET",
+      "counter": "BONDS",
+      "poster": [
+        "!BUY",
+        "PANICS"
+      ],
+      "wall": "#2F3E46"
+    },
+    "lines": [
+      {
+        "text": "Hetty Green built a ^$100 million fortune by buying during crashes.",
+        "shot": "fence",
+        "card": {
+          "label": "1916 FORTUNE",
+          "value": "$100M+",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "Hetty Green inherited millions, then grew it dramatically on Wall Street.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "proud"
+      },
+      {
+        "text": "While rich bankers bought mansions, Hetty lived in tiny cheap rentals.",
+        "shot": "home2",
+        "who": "hero",
+        "mood": "smug"
+      },
+      {
+        "text": "She kept huge piles of ready cash instead of borrowing.",
+        "shot": "cash",
+        "who": "hero",
+        "mood": "happy"
+      },
+      {
+        "text": "When the Panic of ^1907 hit, big banks ran dry.",
+        "shot": "banker",
+        "mood": "shock",
+        "card": {
+          "label": "1907 PANIC",
+          "value": "CASH CRASH",
+          "color": "red"
+        }
+      },
+      {
+        "text": "New York City itself desperately needed cash to avoid default.",
+        "shot": "pan",
+        "mood": "worried",
+        "prop": "bill"
+      },
+      {
+        "text": "Hetty lent the city ^$1.1 million when nobody else could.",
+        "shot": "counter_stack",
+        "who": "hero",
+        "mood": "sly",
+        "card": {
+          "label": "LOAN TO NYC",
+          "value": "$1.1M",
+          "color": "green"
+        }
+      },
+      {
+        "text": "She bought cheap real estate and bonds at steep crash discounts.",
+        "shot": "banker_laugh"
+      },
+      {
+        "text": "Keeping cash reserves turns market panics into your biggest bargains.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "happy"
+      },
+      {
+        "text": "Holding cash gave her total freedom, which is how",
+        "shot": "end",
+        "mood": "proud",
+        "cards": [
+          {
+            "label": "1907 NYC LOAN",
+            "value": "$1.1M",
+            "color": "green"
+          },
+          {
+            "label": "NET WORTH",
+            "value": "$100M+",
+            "color": "gold"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "$100M in 1916 dollars (billions today)",
+        "expr": "100000000",
+        "shown": "$100 million"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Hetty Green, known as the 'Witch of Wall Street', was the richest woman in America during the Gilded Age, leaving a fortune estimated at $100 million to $200 million in 1916.",
+        "source": "https://en.wikipedia.org/wiki/Hetty_Green",
+        "quote": "At her death in 1916, Hetty Green's estate was valued between $100 million and $200 million."
+      },
+      {
+        "claim": "During the Panic of 1907, Hetty Green had large cash reserves and loaned $1.1 million to New York City.",
+        "source": "https://en.wikipedia.org/wiki/Hetty_Green",
+        "quote": "She loaned $1.1 million to New York City during the Panic of 1907."
+      },
+      {
+        "claim": "She was famously frugal and preferred safe bonds, mortgages, and distressed assets.",
+        "source": "https://en.wikipedia.org/wiki/Hetty_Green",
+        "quote": "Green invested conservatively in government bonds, railroads, and real estate when prices fell."
+      }
+    ],
+    "description": "During the Gilded Age, 'Witch of Wall Street' Hetty Green lived ultra-frugally, held huge cash reserves, rescued New York City with a $1.1M loan in 1907, and left over $100 million.",
+    "tags": [
+      "hetty green",
+      "frugality",
+      "cash reserves"
+    ]
+  },
+  {
+    "id": "nike_jordan_royalty",
+    "title": "Why 5% Royalty Paid Jordan $1B+ 👟",
+    "hero": "man",
+    "other": "oldman",
+    "set": {
+      "sign": "SHOE CORP.",
+      "counter": "CONTRACTS",
+      "poster": [
+        "!5%",
+        "ROYALTY"
+      ],
+      "wall": "#7A1F2B"
+    },
+    "lines": [
+      {
+        "text": "A ^5% shoe royalty paid Michael Jordan over a billion dollars.",
+        "shot": "fence",
+        "card": {
+          "label": "SHOE ROYALTY",
+          "value": "5% PER PAIR",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "In 1984, rookie Michael Jordan wanted to sign with Adidas instead.",
+        "shot": "home",
+        "who": "hero",
+        "mood": "neutral"
+      },
+      {
+        "text": "Underdog Nike offered five hundred thousand a year plus custom shoes.",
+        "shot": "counter",
+        "mood": "smug",
+        "prop": "paper:DEAL"
+      },
+      {
+        "text": "Crucially, Nike gave him a ^5% cut of every pair sold.",
+        "shot": "banker",
+        "mood": "happy",
+        "card": {
+          "label": "YEAR 1 GOAL",
+          "value": "$3M SALES",
+          "color": "green"
+        }
+      },
+      {
+        "text": "Nike hoped Air Jordan would sell three million dollars in four years.",
+        "shot": "pan",
+        "mood": "worried",
+        "prop": "cash"
+      },
+      {
+        "text": "Instead, shoes sold ^$126 million in year one alone.",
+        "shot": "counter_stack",
+        "who": "hero",
+        "mood": "joy",
+        "card": {
+          "label": "YEAR 1 ACTUAL",
+          "value": "$126M",
+          "color": "gold"
+        }
+      },
+      {
+        "text": "Decades later, Jordan Brand generates billions in annual sales.",
+        "shot": "cash",
+        "who": "hero",
+        "mood": "laugh"
+      },
+      {
+        "text": "That five percent royalty still pays Jordan ^hundreds of millions yearly.",
+        "shot": "fence_react",
+        "who": "hero",
+        "card": {
+          "label": "ANNUAL CUT",
+          "value": "$100M+/YR",
+          "color": "green"
+        }
+      },
+      {
+        "text": "A tiny slice of sales beats a flat paycheck every time.",
+        "shot": "home2",
+        "who": "other",
+        "mood": "proud"
+      },
+      {
+        "text": "Revenue share beat a flat paycheck, showing how",
+        "shot": "end",
+        "mood": "happy",
+        "cards": [
+          {
+            "label": "YEAR 1 GOAL",
+            "value": "$3M",
+            "color": "red"
+          },
+          {
+            "label": "YEAR 1 SALES",
+            "value": "$126M",
+            "color": "gold"
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "what": "$126M actual year-1 sales vs $3M 4-year expectation",
+        "expr": "126/3",
+        "shown": "42x"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "In 1984, Nike signed rookie Michael Jordan to a five-year deal worth $500,000 a year plus royalties on Air Jordan sales.",
+        "source": "https://en.wikipedia.org/wiki/Air_Jordan",
+        "quote": "Nike signed Michael Jordan in 1984 and launched the Air Jordan sneaker line."
+      },
+      {
+        "claim": "Nike hoped to sell $3 million worth of Air Jordans over four years, but sold $126 million in the first year.",
+        "source": "https://en.wikipedia.org/wiki/Air_Jordan",
+        "quote": "Nike's sales goal was $3 million in the first four years, but sales reached $126 million in year one."
+      },
+      {
+        "claim": "Jordan Brand grew into a multi-billion-dollar annual revenue line for Nike.",
+        "source": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+        "quote": "The Jordan Brand became a billion-dollar subsidiary of Nike."
+      }
+    ],
+    "description": "In 1984, Nike offered rookie Michael Jordan $500,000/year plus a 5% royalty hoping to hit $3M in four years. Air Jordan did $126M in year one — and turned that 5% royalty into a billion-dollar payout.",
+    "tags": [
+      "michael jordan",
+      "nike",
+      "royalties"
+    ]
+  }
+]

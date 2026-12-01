@@ -1,12 +1,13 @@
 name: Daily Finance Short
 
-# Every day: pick an unused topic -> Sam vs Jo story -> clone the voice -> Tall Tale 3D render -> upload UNLISTED to @TheMoneyMathTV
-# -> save the used topic back to data/cloud_history.json -> tell Zapier (which emails the link).
+# Every day: a true money story or a Sam vs Jo math story (they take turns) -> clone the voice -> Tall Tale 3D render
+# -> upload PRIVATE to @TheMoneyMathTV, scheduled to go PUBLIC at config/publish.json's time (stop it in Studio before then)
+# -> tell Zapier (which emails the link + publish time) -> save the used topic back to data/cloud_history.json.
 # The repo is public, so this log is public: nothing below prints a secret or the voice file.
 
 on:
   schedule:
-    - cron: '0 6 * * *'          # 06:00 UTC = 11:30 IST
+    - cron: '17 1 * * *'         # 01:17 UTC = 06:47 IST (an odd minute: GitHub delays top-of-the-hour runs a lot)
   workflow_dispatch: {}
   push:                          # also runs when run_now.txt changes (start a run with a git push)
     branches: [main]
@@ -34,10 +35,20 @@ jobs:
 
       - name: Test or real run
         id: mode
-        # a push whose run_now.txt says "test" renders the video but does NOT upload or use up the topic
+        # a push whose run_now.txt starts with "test" renders but does NOT upload or use up the topic. Extra words:
+        #   fast        quick voice (Edge) + review images only, no video (~15 min)
+        #   tale:<id>   that true story          math        a Sam vs Jo math video
+        # review images (contact sheet + one frame per line) are pushed to the "review" branch
         run: |
-          if [ "${{ github.event_name }}" = "push" ] && grep -qi test run_now.txt; then echo "test=1" >> "$GITHUB_OUTPUT"; echo "TEST RUN: no upload";
-          else echo "test=0" >> "$GITHUB_OUTPUT"; fi
+          T=0; K=auto; ID=; F=0
+          if [ "${{ github.event_name }}" = "push" ] && head -1 run_now.txt | grep -qi '^test'; then
+            T=1; L=$(head -1 run_now.txt)
+            echo "$L" | grep -qw fast && F=1
+            echo "$L" | grep -qw math && K=math
+            ID=$(echo "$L" | grep -o 'tale:[a-z0-9_]*' | cut -d: -f2); [ -n "$ID" ] && K=tale
+            echo "TEST RUN: no upload ($L)"
+          fi
+          echo "test=$T" >> "$GITHUB_OUTPUT"; echo "fast=$F" >> "$GITHUB_OUTPUT"; echo "kind=$K" >> "$GITHUB_OUTPUT"; echo "id=$ID" >> "$GITHUB_OUTPUT"
 
       - name: System packages (ffmpeg, Arial-compatible fonts)
         run: |
@@ -78,29 +89,50 @@ jobs:
           rm -f /tmp/voice_pass
           echo "secrets written, voice clip decrypted ($(stat -c%s config/my_voice_ref.wav) bytes)"
 
-      - name: 1 - Pick topic + exact math
+      - name: 1 - Pick today's video (true story and Sam vs Jo math take turns)
         id: research
+        env:
+          KIND: ${{ steps.mode.outputs.kind }}
+          TALE: ${{ steps.mode.outputs.id }}
+          TEST: ${{ steps.mode.outputs.test }}
         run: |
           set +e
-          python 1_research.py --require-new
-          code=$?
+          if [ "$KIND" = auto ]; then
+            KIND=$(python -c "import json,os;h=json.load(open(os.environ['HISTORY_PATH'])) if os.path.exists(os.environ['HISTORY_PATH']) else [];print('math' if h and str(h[-1].get('topic_key','')).startswith('tale:') else 'tale')")
+          fi
+          ARGS=""; [ -n "$TALE" ] && ARGS="--id $TALE"; [ "$TEST" = 1 ] && ARGS="$ARGS --no-history"
+          code=3
+          if [ "$KIND" = tale ]; then python make_tale.py $ARGS; code=$?; fi
+          if [ $code -eq 3 ] && [ -z "$TALE" ]; then
+            python 1_research.py --require-new; code=$?
+            if [ $code -eq 0 ]; then python make_story.py || code=1; fi
+            if [ $code -eq 3 ] && [ "$KIND" = math ]; then python make_tale.py $ARGS; code=$?; fi
+          fi
           echo "code=$code" >> "$GITHUB_OUTPUT"
           if [ $code -ne 0 ] && [ $code -ne 3 ]; then exit $code; fi
 
-      - name: 1b - Sam vs Jo story
-        if: steps.research.outputs.code == '0'
-        run: python make_story.py
-
       - name: 2 - Cloned voice (F5-TTS)
         if: steps.research.outputs.code == '0'
-        run: python 2_voice.py --engine f5
+        run: python 2_voice.py --engine ${{ steps.mode.outputs.fast == '1' && 'edge' || 'f5' }}
 
       - name: 3 - Render Tall Tale 3D
         if: steps.research.outputs.code == '0'
         id: render
         run: |
-          python render_talltale.py
+          if [ "${{ steps.mode.outputs.fast }}" = 1 ]; then python render_talltale.py --sheet-only; exit; fi
+          python render_talltale.py ${{ steps.mode.outputs.test == '1' && '--review' || '' }}
           echo "folder=$(cat output/latest_video.txt)" >> "$GITHUB_OUTPUT"
+
+      - name: Test run - push review images to the "review" branch
+        if: always() && steps.mode.outputs.test == '1' && steps.research.outputs.code == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          D=$(mktemp -d); mkdir -p "$D/frames"
+          cp talltale/review/all.jpg "$D/" 2>/dev/null; cp talltale/review/frames/*.jpg "$D/frames/" 2>/dev/null
+          cp talltale/script.json talltale/data/lines.json "$D/" 2>/dev/null
+          echo "run ${{ github.run_id }} $(head -1 run_now.txt)" > "$D/README.txt"
+          cd "$D" && git init -q -b review && git add -A &&             git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "review images, run ${{ github.run_id }}" &&             git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" review
 
       - name: Keep the video + contact sheet (downloadable from the run page for 7 days)
         if: always() && steps.research.outputs.code == '0'
@@ -113,9 +145,45 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
 
-      - name: 4 - Upload (unlisted, channel-checked)
+      - name: 4 - Upload (private, scheduled to go public; channel-checked)
         if: steps.research.outputs.code == '0' && steps.mode.outputs.test != '1'
-        run: python 4_upload.py --video-dir "${{ steps.render.outputs.folder }}"
+        run: python 4_upload.py --schedule --video-dir "${{ steps.render.outputs.folder }}"
+
+      - name: Tell Zapier (uploaded + when it goes public)
+        id: zap
+        if: steps.research.outputs.code == '0' && steps.mode.outputs.test != '1'
+        continue-on-error: true
+        env:
+          ZAPIER_URL: ${{ secrets.ZAPIER_WEBHOOK_URL }}
+          FOLDER: ${{ steps.render.outputs.folder }}
+        run: |
+          python - <<'EOF'
+          import json, os, urllib.request, urllib.error
+          from datetime import datetime, timedelta, timezone
+          up = json.load(open(os.path.join(os.environ["FOLDER"], "upload.json"), encoding="utf-8"))
+          meta = json.load(open(os.path.join(os.environ["FOLDER"], "metadata.json"), encoding="utf-8"))
+          when = up.get("publish_at")
+          ist = (datetime.strptime(when, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc) + timedelta(hours=5, minutes=30)).strftime("%d %b %I:%M %p IST") if when else None
+          note = (f"Goes PUBLIC automatically on {ist}. To stop it: YouTube Studio > this video > Visibility > Private." if when
+                  else "Uploaded as " + str(up.get("status")) + ". Set it to Public in YouTube Studio when you're happy with it.")
+          body = {"status": "uploaded", "title": meta.get("title"), "url": up.get("url"), "privacy": up.get("status"),
+                  "public_at": ist, "studio": f"https://studio.youtube.com/video/{up.get('id')}/edit",
+                  "channel": (up.get("channel") or {}).get("handle"), "note": note}
+          url = (os.environ.get("ZAPIER_URL") or "").strip()
+          try:
+              if not url.startswith("https://hooks.zapier.com/"):
+                  raise ValueError("ZAPIER_WEBHOOK_URL secret is empty or not a hooks.zapier.com address")
+              req = urllib.request.Request(url, json.dumps(body).encode(), {"Content-Type": "application/json"})
+              result = f"zapier HTTP {urllib.request.urlopen(req, timeout=30).status}"
+          except urllib.error.HTTPError as e:
+              result = f"zapier HTTP {e.code}: {e.read()[:200].decode('utf-8', 'replace')}"
+          except Exception as e:
+              result = f"zapier {type(e).__name__}: {str(e)[:200]}"
+          print(result)
+          h = json.load(open(os.environ["HISTORY_PATH"], encoding="utf-8"))
+          h[-1]["note"] = f"uploaded {up.get('id')} ({up.get('status')}, public at {when}); {result}"
+          json.dump(h, open(os.environ["HISTORY_PATH"], "w", encoding="utf-8"), indent=2, ensure_ascii=False)
+          EOF
 
       - name: Save used topic
         if: steps.research.outputs.code == '0' && steps.mode.outputs.test != '1'
@@ -125,23 +193,6 @@ jobs:
           git add data/cloud_history.json
           git commit -m "Used topic: $(python -c "import json;print(json.load(open('data/cloud_history.json'))[-1]['theme_id'])")"
           git pull --rebase --autostash --quiet && git push --quiet
-
-      - name: Tell Zapier (success)
-        if: steps.research.outputs.code == '0' && steps.mode.outputs.test != '1'
-        env:
-          ZAPIER_URL: ${{ secrets.ZAPIER_WEBHOOK_URL }}
-          FOLDER: ${{ steps.render.outputs.folder }}
-        run: |
-          python - <<'EOF'
-          import json, os, urllib.request
-          up = json.load(open(os.path.join(os.environ["FOLDER"], "upload.json"), encoding="utf-8"))
-          meta = json.load(open(os.path.join(os.environ["FOLDER"], "metadata.json"), encoding="utf-8"))
-          body = {"status": "uploaded", "title": meta.get("title"), "url": up.get("url"),
-                  "privacy": up.get("status"), "channel": (up.get("channel") or {}).get("handle"),
-                  "note": "Unlisted. Review it, then set it to Public in YouTube Studio."}
-          req = urllib.request.Request(os.environ["ZAPIER_URL"], json.dumps(body).encode(), {"Content-Type": "application/json"})
-          print("Zapier:", urllib.request.urlopen(req, timeout=30).status)
-          EOF
 
       - name: Tell Zapier (no new topics)
         if: steps.research.outputs.code == '3'
