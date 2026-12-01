@@ -7,7 +7,7 @@ Tales live in data/tales/tales.json (format: talltale/TALES.md). Writes:
   data/cloud_history.json   (HISTORY_PATH) the used tale, so it never repeats
 
   python make_tale.py                 next unused tale (exit 3 when all are used)
-  python make_tale.py --id <tale_id>  a specific tale
+  python make_tale.py --id <tale_id>  a specific tale (test runs; it doesn't have to be verified yet)
   python make_tale.py --check         validate every tale, write nothing
 """
 import argparse
@@ -157,9 +157,10 @@ def main():
             sys.exit("[make_tale] tale has problems:\n" + "\n".join(x for x in problems if x.startswith(tale["id"] + ":")))
     else:
         done = used_ids(history)
-        fresh = [t for t in tales if t["id"] not in done and t["id"] not in bad]
+        # daily runs only use tales whose facts were re-checked against their sources ("verified": true)
+        fresh = [t for t in tales if t["id"] not in done and t["id"] not in bad and t.get("verified") is True]
         if not fresh:
-            print("[make_tale] STOP: every tale is used")
+            print("[make_tale] STOP: no unused, verified tale left")
             sys.exit(3)
         tale = fresh[0]
 

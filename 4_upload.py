@@ -27,6 +27,13 @@ CHANNEL_CONFIG = os.path.join("config", "channel.json")  # {"handle": "@TheMoney
 PUBLISH_CONFIG = os.path.join("config", "publish.json")  # {"hour_utc": 23, "min_lead_hours": 6}
 
 
+def publish_enabled() -> bool:
+    if os.path.exists(PUBLISH_CONFIG):
+        with open(PUBLISH_CONFIG, encoding="utf-8") as f:
+            return bool(json.load(f).get("enabled", True))
+    return True
+
+
 def publish_time(now=None):
     """The next publish slot at least min_lead_hours away (the window to stop it), as an RFC 3339 UTC string."""
     cfg = {"hour_utc": 23, "minute_utc": 0, "min_lead_hours": 6}
@@ -187,6 +194,10 @@ def upload_video(
             "containsSyntheticMedia": synthetic
         }
     }
+    if schedule and not publish_enabled():
+        print("[4_upload] config/publish.json has \"enabled\": false, so this one goes up UNLISTED instead of scheduled.")
+        schedule = False
+        body["status"]["privacyStatus"] = "unlisted"
     if schedule:
         body["status"]["publishAt"] = publish_time()   # YouTube needs privacyStatus=private for a scheduled video
     print(f"[4_upload] Altered/synthetic content disclosure: {'YES (AI voice)' if synthetic else 'no'}")

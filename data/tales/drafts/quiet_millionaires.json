@@ -1,0 +1,1428 @@
+[
+ {
+  "id": "ronald_read_janitor",
+  "title": "A Janitor Secretly Built an $8 Million Fortune 🧹",
+  "hero": "oldman",
+  "other": "woman",
+  "set": {
+   "sign": "TOWN BANK",
+   "counter": "TELLER",
+   "poster": [
+    "!SAVE",
+    "MORE"
+   ],
+   "wall": "#2E4A3A"
+  },
+  "lines": [
+   {
+    "text": "About ^$8 million, built in secret by a gas station attendant and janitor.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "proud",
+    "card": {
+     "label": "SECRET FORTUNE",
+     "value": "$8 MILLION",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "Ronald Read pumped gas, then worked as a janitor at JCPenney in Vermont.",
+    "shot": "fence"
+   },
+   {
+    "text": "Friends say he held his coat together with safety pins.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "neutral"
+   },
+   {
+    "text": "He drove a second-hand Toyota and parked far away to save coins.",
+    "shot": "pan",
+    "prop": "key"
+   },
+   {
+    "text": "But quietly, he picked solid stocks and held them for the long haul.",
+    "shot": "counter",
+    "prop": "paper:STOCKS"
+   },
+   {
+    "text": "When he died in 2014 at age 92, he owned at least ^95 stocks.",
+    "shot": "banker",
+    "mood": "shock",
+    "card": {
+     "label": "STOCKS OWNED",
+     "value": "95",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "Then his will was read, and his town got the surprise of a lifetime.",
+    "shot": "fence_react",
+    "who": "other"
+   },
+   {
+    "text": "He left ^$4.8 million to the hospital and $1.2 million to the library.",
+    "shot": "banker_laugh",
+    "card": {
+     "label": "TO THE HOSPITAL",
+     "value": "$4.8 MILLION",
+     "color": "green"
+    }
+   },
+   {
+    "text": "Small paychecks, steady investing and decades of patience can beat a big salary.",
+    "shot": "cash",
+    "who": "hero"
+   },
+   {
+    "text": "and that's how a frugal Vermont man left behind",
+    "shot": "end",
+    "cards": [
+     {
+      "label": "HIS JOBS",
+      "value": "GAS + JANITOR",
+      "color": "red"
+     },
+     {
+      "label": "HIS FORTUNE",
+      "value": "$8 MILLION",
+      "color": "gold"
+     }
+    ]
+   }
+  ],
+  "math": [],
+  "facts": [
+   {
+    "claim": "Ronald Read, a Vermont janitor and gas station attendant, amassed about $8 million",
+    "source": "https://www.cnbc.com/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html",
+    "quote": "quietly amassed an $8 million fortune, thanks to smart spending and investing habits"
+   },
+   {
+    "claim": "He worked at a gas station and later as a janitor at JCPenney",
+    "source": "https://www.cnbc.com/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html",
+    "quote": "Vermont-based janitor and gas station attendant"
+   },
+   {
+    "claim": "He held his coat together with safety pins and drove a second-hand Toyota",
+    "source": "https://www.cnbc.com/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html",
+    "quote": "safety pins to hold his coat together ... second-hand Toyota Yaris"
+   },
+   {
+    "claim": "He parked far away to save coins",
+    "source": "https://www.nbcnews.com/news/us-news/vermont-ex-janitor-bequeaths-secret-millions-library-hospital-n301396",
+    "quote": "so he could save the coins"
+   },
+   {
+    "claim": "He held stocks for the long haul",
+    "source": "https://www.cnbc.com/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html",
+    "quote": "was also a good stock picker and had the control to hold onto stocks for the long haul"
+   },
+   {
+    "claim": "He died at 92 in June 2014 owning at least 95 stocks",
+    "source": "https://www.cnbc.com/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html",
+    "quote": "died at age 92 in June 2014 ... owned at least 95 stocks at the time of his death"
+   },
+   {
+    "claim": "He left $4.8 million to the hospital and $1.2 million to the library",
+    "source": "https://www.nbcnews.com/news/us-news/vermont-ex-janitor-bequeaths-secret-millions-library-hospital-n301396",
+    "quote": "Read left $1.2 million to the library, founded in 1886, and $4.8 million to the hospital, founded in 1904."
+   }
+  ],
+  "description": "Ronald Read pumped gas and swept floors in Brattleboro, Vermont, and nobody knew he was a multimillionaire. Decades of frugal living and patient stock investing built a fortune of about $8 million, most of which he left to his local hospital and library.",
+  "tags": [
+   "ronald read",
+   "secret millionaire",
+   "janitor millionaire",
+   "money story",
+   "investing",
+   "compound interest",
+   "frugal living",
+   "dividend stocks"
+  ]
+ },
+ {
+  "id": "grace_groner_180",
+  "title": "She Turned $180 of Stock Into $7 Million 📈",
+  "hero": "oldwoman",
+  "other": "woman",
+  "set": {
+   "sign": "LAKE BANK",
+   "counter": "SHARES",
+   "poster": [
+    "!HOLD",
+    "FOREVER"
+   ],
+   "wall": "#3A2E4A"
+  },
+  "lines": [
+   {
+    "text": "^$180 of stock, bought in 1935, became about $7 million.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "proud",
+    "card": {
+     "label": "BOUGHT IN 1935",
+     "value": "$180",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "Grace Groner worked as a secretary at Abbott Laboratories for ^43 years.",
+    "shot": "fence",
+    "card": {
+     "label": "YEARS AT ABBOTT",
+     "value": "43",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "She lived in a one-bedroom house in Lake Forest, Illinois.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "happy"
+   },
+   {
+    "text": "She shopped at rummage sales and walked instead of buying a car.",
+    "shot": "pan",
+    "prop": "purse"
+   },
+   {
+    "text": "Her wealth came from one small stock purchase she made in 1935.",
+    "shot": "counter",
+    "prop": "paper:ABBOTT"
+   },
+   {
+    "text": "She never cashed out. She kept reinvesting what it earned, year after year.",
+    "shot": "banker",
+    "mood": "worried"
+   },
+   {
+    "text": "She died in 2010 at age ^100, and her will surprised everyone.",
+    "shot": "fence_react",
+    "who": "other",
+    "card": {
+     "label": "HER AGE",
+     "value": "100",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "She left about ^$7 million to Lake Forest College, her old school.",
+    "shot": "banker_laugh",
+    "card": {
+     "label": "TO HER COLLEGE",
+     "value": "$7 MILLION",
+     "color": "green"
+    }
+   },
+   {
+    "text": "Time did the heavy lifting: one small buy, never sold, grew for 75 years.",
+    "shot": "cash",
+    "who": "hero"
+   },
+   {
+    "text": "and that's how a quiet secretary turned",
+    "shot": "end",
+    "cards": [
+     {
+      "label": "SHE PAID",
+      "value": "$180",
+      "color": "red"
+     },
+     {
+      "label": "SHE LEFT",
+      "value": "$7 MILLION",
+      "color": "gold"
+     }
+    ]
+   }
+  ],
+  "math": [
+   {
+    "what": "Years from her 1935 purchase to her death in 2010",
+    "expr": "2010-1935",
+    "shown": "75 years"
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Her wealth came from a $180 stock purchase in 1935",
+    "source": "https://www.nbcnews.com/news/amp/wbna35729174",
+    "quote": "The source of her wealth, it turns out, emanates from $180 stock purchase she made in 1935."
+   },
+   {
+    "claim": "She was a secretary at Abbott Laboratories for 43 years",
+    "source": "https://www.nbcnews.com/news/amp/wbna35729174",
+    "quote": "worked for Abbott Laboratories as a secretary for 43 years"
+   },
+   {
+    "claim": "She lived in a one-bedroom house in Lake Forest",
+    "source": "https://www.nbcnews.com/news/amp/wbna35729174",
+    "quote": "She lived in a one-bedroom house in Lake Forest."
+   },
+   {
+    "claim": "She shopped at rummage sales and walked instead of buying a car",
+    "source": "https://www.nbcnews.com/news/amp/wbna35729174",
+    "quote": "She shopped for clothes at rummage sales and walked places instead of buying a car."
+   },
+   {
+    "claim": "She reinvested her earnings",
+    "source": "https://www.nbcnews.com/news/amp/wbna35729174",
+    "quote": "She consistently reinvested her earnings and grew the purchase into a $7 million fortune."
+   },
+   {
+    "claim": "She died in January 2010 at age 100 and left about $7 million to Lake Forest College",
+    "source": "https://www.philanthropy.com/news/former-secretary-leaves-7-million-to-her-illinois-alma-mater/",
+    "quote": "approximately $7-million bequest ... She died in January at age 100."
+   },
+   {
+    "claim": "Lake Forest College was her alma mater",
+    "source": "https://www.nbcnews.com/news/amp/wbna35729174",
+    "quote": "left $7 million to Lake Forest College, her alma mater"
+   }
+  ],
+  "description": "In 1935, Abbott Laboratories secretary Grace Groner spent $180 on company stock and never sold. She lived simply in a one-bedroom house, and when she died at 100 she left about $7 million to Lake Forest College.",
+  "tags": [
+   "grace groner",
+   "abbott stock",
+   "buy and hold",
+   "compound interest",
+   "secret millionaire",
+   "money story",
+   "investing",
+   "dividends"
+  ]
+ },
+ {
+  "id": "sylvia_bloom_secretary",
+  "title": "A Secretary Quietly Gave Away $8.2 Million 🗽",
+  "hero": "oldwoman",
+  "other": "man",
+  "set": {
+   "sign": "CITY BANK",
+   "counter": "ORDERS",
+   "poster": [
+    "!COPY",
+    "THE BOSS"
+   ],
+   "wall": "#2E3A4A"
+  },
+  "lines": [
+   {
+    "text": "^$8.2 million, quietly saved by a legal secretary who rode the subway.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "neutral",
+    "card": {
+     "label": "GIVEN AWAY",
+     "value": "$8.2 MILLION",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "Sylvia Bloom joined the New York law firm Cleary Gottlieb in 1947.",
+    "shot": "fence"
+   },
+   {
+    "text": "She worked there ^67 years, still taking the subway to work at 96.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "tired",
+    "card": {
+     "label": "YEARS WORKING",
+     "value": "67",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "When her bosses bought a stock, she placed the order for them.",
+    "shot": "counter",
+    "prop": "paper:ORDER"
+   },
+   {
+    "text": "Then she bought the same stock for herself, just in a smaller amount.",
+    "shot": "pan",
+    "prop": "paper:STOCK"
+   },
+   {
+    "text": "On a secretary's salary, those small buys kept growing for decades.",
+    "shot": "banker",
+    "mood": "shock"
+   },
+   {
+    "text": "She died in 2016, and her will revealed the hidden fortune.",
+    "shot": "fence_react",
+    "who": "other"
+   },
+   {
+    "text": "Henry Street Settlement alone got ^$6.24 million for scholarships.",
+    "shot": "banker_laugh",
+    "card": {
+     "label": "HENRY STREET",
+     "value": "$6.24 MILLION",
+     "color": "green"
+    }
+   },
+   {
+    "text": "You don't need a big salary: small, steady buys plus decades can build millions.",
+    "shot": "cash",
+    "who": "hero"
+   },
+   {
+    "text": "and that's how students got",
+    "shot": "end",
+    "cards": [
+     {
+      "label": "YEARS WORKED",
+      "value": "67",
+      "color": "gold"
+     },
+     {
+      "label": "GIVEN AWAY",
+      "value": "$8.2M",
+      "color": "green"
+     }
+    ]
+   }
+  ],
+  "math": [],
+  "facts": [
+   {
+    "claim": "Sylvia Bloom's donations total $8.2 million, to be used for scholarships",
+    "source": "https://forward.com/news/400551/sylvia-bloom-henry-street-settlement-hunter-college-millions-donated/",
+    "quote": "Her donations, which altogether total $8.2 million, are intended to be used to finance scholarships."
+   },
+   {
+    "claim": "She joined Cleary Gottlieb in 1947",
+    "source": "https://www.cbsnews.com/newyork/news/legal-secretary-amasses-9-million-fortune-gives-most-of-it-to-students/",
+    "quote": "In 1947, she joined the firm of Cleary Gottlieb Steen & Hamilton."
+   },
+   {
+    "claim": "She was a legal secretary for 67 years",
+    "source": "https://forward.com/news/400551/sylvia-bloom-henry-street-settlement-hunter-college-millions-donated/",
+    "quote": "She was a legal secretary for 67 years."
+   },
+   {
+    "claim": "She took the subway to work, including at 96",
+    "source": "https://www.cbsnews.com/newyork/news/legal-secretary-amasses-9-million-fortune-gives-most-of-it-to-students/",
+    "quote": "trudging out of the subway toward work in the middle of a fierce snowstorm when she was 96"
+   },
+   {
+    "claim": "She placed stock orders for her bosses, then bought the same stock in smaller amounts",
+    "source": "https://forward.com/news/400551/sylvia-bloom-henry-street-settlement-hunter-college-millions-donated/",
+    "quote": "and then buy the same stock for herself, but in a smaller amount because she was on a secretary's salary."
+   },
+   {
+    "claim": "She died in 2016",
+    "source": "https://www.cbsnews.com/newyork/news/legal-secretary-amasses-9-million-fortune-gives-most-of-it-to-students/",
+    "quote": "died not long after, in 2016"
+   },
+   {
+    "claim": "Henry Street Settlement received $6.24 million",
+    "source": "https://forward.com/news/400551/sylvia-bloom-henry-street-settlement-hunter-college-millions-donated/",
+    "quote": "Henry Street Settlement, at which Bloom's niece and estate executor Jane Lockshin is treasurer of the board, received $6.24 million."
+   }
+  ],
+  "description": "Sylvia Bloom spent 67 years as a legal secretary in New York and rode the subway to work into her 90s. By copying her bosses' stock picks in small amounts, she built a fortune and left $8.2 million for scholarships.",
+  "tags": [
+   "sylvia bloom",
+   "secret millionaire",
+   "legal secretary",
+   "stock investing",
+   "compound interest",
+   "money story",
+   "philanthropy",
+   "scholarships"
+  ]
+ },
+ {
+  "id": "anne_scheiber_5000",
+  "title": "She Turned $5,000 Into $22 Million 💼",
+  "hero": "oldwoman",
+  "other": "woman",
+  "set": {
+   "sign": "STOCK BANK",
+   "counter": "PORTFOLIO",
+   "poster": [
+    "!BUY",
+    "QUALITY"
+   ],
+   "wall": "#4A3A2E"
+  },
+  "lines": [
+   {
+    "text": "^$5,000 into $22 million, built by a tax auditor who never earned much.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "proud",
+    "card": {
+     "label": "NEST EGG",
+     "value": "$5,000",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "Anne Scheiber worked as an auditor at the Internal Revenue Service.",
+    "shot": "fence"
+   },
+   {
+    "text": "Her highest yearly salary was just ^$3,150.",
+    "shot": "banker_sad",
+    "card": {
+     "label": "TOP SALARY",
+     "value": "$3,150",
+     "color": "red"
+    }
+   },
+   {
+    "text": "She wrote that her career was held back because she was Jewish and a woman.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "sad"
+   },
+   {
+    "text": "She lived in a rent-stabilized apartment and kept buying stocks.",
+    "shot": "counter",
+    "prop": "paper:STOCKS"
+   },
+   {
+    "text": "Over about 50 years, her portfolio grew to ^140 different holdings.",
+    "shot": "banker",
+    "mood": "shock",
+    "card": {
+     "label": "HOLDINGS",
+     "value": "140",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "She died in 1995, at age 101.",
+    "shot": "pan",
+    "prop": "letters"
+   },
+   {
+    "text": "Her will left a surprise ^$22 million to Yeshiva University, to help women students.",
+    "shot": "fence_react",
+    "who": "other",
+    "card": {
+     "label": "HER GIFT",
+     "value": "$22 MILLION",
+     "color": "green"
+    }
+   },
+   {
+    "text": "Small salary, big result: buy good companies, keep them, and let decades work.",
+    "shot": "cash",
+    "who": "hero"
+   },
+   {
+    "text": "and that's how one quiet woman turned",
+    "shot": "end",
+    "cards": [
+     {
+      "label": "STARTED WITH",
+      "value": "$5,000",
+      "color": "red"
+     },
+     {
+      "label": "LEFT BEHIND",
+      "value": "$22 MILLION",
+      "color": "gold"
+     }
+    ]
+   }
+  ],
+  "math": [],
+  "facts": [
+   {
+    "claim": "Anne Scheiber spent 50 years building a fortune from a $5,000 nest egg",
+    "source": "https://jweekly.com/1995/12/08/22-million-gift-to-yeshiva-u-sparks-big-fund-raising-effort/",
+    "quote": "spent 50 years quietly amassing a fortune built from a $5,000 nest egg"
+   },
+   {
+    "claim": "She was an IRS auditor whose career was stymied because she was Jewish and a woman",
+    "source": "https://jweekly.com/1995/12/08/22-million-gift-to-yeshiva-u-sparks-big-fund-raising-effort/",
+    "quote": "her career as an auditor at the Internal Revenue Service had been stymied because she was Jewish and a woman"
+   },
+   {
+    "claim": "Her highest salary was $3,150",
+    "source": "https://jweekly.com/1995/12/08/22-million-gift-to-yeshiva-u-sparks-big-fund-raising-effort/",
+    "quote": "Her highest annual salary: $3,150."
+   },
+   {
+    "claim": "She lived in a rent-stabilized apartment",
+    "source": "https://jweekly.com/1995/12/08/22-million-gift-to-yeshiva-u-sparks-big-fund-raising-effort/",
+    "quote": "lived in a rent-stabilized apartment"
+   },
+   {
+    "claim": "Her portfolio held 140 securities",
+    "source": "https://jweekly.com/1995/12/08/22-million-gift-to-yeshiva-u-sparks-big-fund-raising-effort/",
+    "quote": "diversified stock portfolio of 140 securities"
+   },
+   {
+    "claim": "She died in January 1995 at 101 (article dated Dec 1995)",
+    "source": "https://jweekly.com/1995/12/08/22-million-gift-to-yeshiva-u-sparks-big-fund-raising-effort/",
+    "quote": "died last January at 101"
+   },
+   {
+    "claim": "She left a surprise $22 million bequest to Yeshiva University, for scholarships and loans for women students (Stern College and the medical school)",
+    "source": "https://jweekly.com/1995/12/08/22-million-gift-to-yeshiva-u-sparks-big-fund-raising-effort/",
+    "quote": "surprise bequest of $22 million"
+   }
+  ],
+  "description": "Anne Scheiber was an IRS auditor whose top salary was $3,150 a year. Over about 50 years she turned a $5,000 nest egg into a stock portfolio worth about $22 million, which she left to Yeshiva University to help women students.",
+  "tags": [
+   "anne scheiber",
+   "secret millionaire",
+   "buy and hold",
+   "compound interest",
+   "stock market",
+   "money story",
+   "investing",
+   "patience"
+  ]
+ },
+ {
+  "id": "theodore_johnson_ups",
+  "title": "Never Earned Over $14,000, Built $70 Million 📦",
+  "hero": "oldman",
+  "other": "man",
+  "set": {
+   "sign": "PARCEL BANK",
+   "counter": "SHARES",
+   "poster": [
+    "!BUY",
+    "YEARLY"
+   ],
+   "wall": "#4A3A1E"
+  },
+  "lines": [
+   {
+    "text": "About ^$70 million, from a man whose pay never topped $14,000 a year.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "proud",
+    "card": {
+     "label": "HIS FORTUNE",
+     "value": "$70 MILLION",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "Theodore Johnson worked at UPS and rose to vice president.",
+    "shot": "fence"
+   },
+   {
+    "text": "Even so, he said he never made more than ^$14,000 a year.",
+    "shot": "banker_sad",
+    "card": {
+     "label": "TOP SALARY",
+     "value": "$14,000",
+     "color": "red"
+    }
+   },
+   {
+    "text": "He retired from UPS in 1952.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "happy"
+   },
+   {
+    "text": "His secret: every single year, he bought more of his company's stock.",
+    "shot": "counter",
+    "prop": "paper:SHARES"
+   },
+   {
+    "text": "Those yearly buys piled up quietly for decades.",
+    "shot": "pan",
+    "prop": "stack"
+   },
+   {
+    "text": "By 1991, at age ^90, his fortune was estimated at $70 million.",
+    "shot": "banker",
+    "mood": "shock",
+    "card": {
+     "label": "HIS AGE",
+     "value": "90",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "He set aside ^$36 million of it for college scholarships.",
+    "shot": "fence_react",
+    "who": "other",
+    "card": {
+     "label": "FOR STUDENTS",
+     "value": "$36 MILLION",
+     "color": "green"
+    }
+   },
+   {
+    "text": "Buying a little every year can matter more than the size of your paycheck.",
+    "shot": "cash",
+    "who": "hero"
+   },
+   {
+    "text": "and that's how a modest salary turned into",
+    "shot": "end",
+    "cards": [
+     {
+      "label": "TOP SALARY",
+      "value": "$14,000",
+      "color": "red"
+     },
+     {
+      "label": "HIS FORTUNE",
+      "value": "$70 MILLION",
+      "color": "gold"
+     }
+    ]
+   }
+  ],
+  "math": [],
+  "facts": [
+   {
+    "claim": "Theodore Johnson never made more than $14,000 a year as a UPS vice president and retired in 1952",
+    "source": "https://www.edweek.org/education/retired-executive-donates-36-million-for-scholarships/1991/10",
+    "quote": "never made more than $14,000 a year as a vice president at U.P.S., from which he retired in 1952."
+   },
+   {
+    "claim": "His personal fortune was estimated at $70 million",
+    "source": "https://www.edweek.org/education/retired-executive-donates-36-million-for-scholarships/1991/10",
+    "quote": "his estimated $70-million personal fortune"
+   },
+   {
+    "claim": "He was 90 years old in 1991",
+    "source": "https://www.edweek.org/education/retired-executive-donates-36-million-for-scholarships/1991/10",
+    "quote": "The 90-year-old Mr. Johnson"
+   },
+   {
+    "claim": "He made his fortune through annual investment in company stock",
+    "source": "https://www.edweek.org/education/retired-executive-donates-36-million-for-scholarships/1991/10",
+    "quote": "He said he made his fortune through annual investment in company stock."
+   },
+   {
+    "claim": "He gave $36 million for scholarships",
+    "source": "https://www.edweek.org/education/retired-executive-donates-36-million-for-scholarships/1991/10",
+    "quote": "All $36 million of it."
+   }
+  ],
+  "description": "Theodore Johnson rose to vice president at UPS but said he never earned more than $14,000 a year. By buying company stock every year, he built a fortune estimated at $70 million and set aside $36 million for college scholarships.",
+  "tags": [
+   "theodore johnson",
+   "ups",
+   "employee stock",
+   "secret millionaire",
+   "compound interest",
+   "money story",
+   "investing",
+   "scholarships"
+  ]
+ },
+ {
+  "id": "oseola_mccarty_washerwoman",
+  "title": "A Washerwoman Saved $150,000 and Gave It Away 🧺",
+  "hero": "oldwoman",
+  "other": "woman",
+  "set": {
+   "sign": "SAVINGS BANK",
+   "counter": "DEPOSITS",
+   "poster": [
+    "!SAVE",
+    "DAILY"
+   ],
+   "wall": "#1E3A4A"
+  },
+  "lines": [
+   {
+    "text": "^$150,000, saved one small laundry payment at a time by a washerwoman.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "proud",
+    "card": {
+     "label": "SHE SAVED",
+     "value": "$150,000",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "Oseola McCarty left school in sixth grade to care for her sick aunt.",
+    "shot": "fence"
+   },
+   {
+    "text": "In Hattiesburg, Mississippi, she washed and ironed other people's clothes.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "tired"
+   },
+   {
+    "text": "She did it for 75 years, until arthritis forced her to stop.",
+    "shot": "pan",
+    "prop": "parcels"
+   },
+   {
+    "text": "Paid mostly in dollar bills and change, she put almost every dollar in the bank.",
+    "shot": "counter",
+    "prop": "cash"
+   },
+   {
+    "text": "Over the decades, those bills grew to more than ^$150,000.",
+    "shot": "banker",
+    "mood": "shock",
+    "card": {
+     "label": "LIFE SAVINGS",
+     "value": "$150,000+",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "In ^1995, she gave $150,000 to the University of Southern Mississippi.",
+    "shot": "fence_react",
+    "who": "other",
+    "card": {
+     "label": "THE GIFT",
+     "value": "1995",
+     "color": "green"
+    }
+   },
+   {
+    "text": "Her scholarship fund has since grown to ^$1 million.",
+    "shot": "banker_laugh",
+    "card": {
+     "label": "FUND IN 2025",
+     "value": "$1 MILLION",
+     "color": "green"
+    }
+   },
+   {
+    "text": "Tiny amounts, saved without fail for decades, can change other people's lives.",
+    "shot": "cash",
+    "who": "hero"
+   },
+   {
+    "text": "and that's how a washerwoman gave students",
+    "shot": "end",
+    "cards": [
+     {
+      "label": "YEARS WORKING",
+      "value": "75",
+      "color": "gold"
+     },
+     {
+      "label": "HER GIFT",
+      "value": "$150,000",
+      "color": "green"
+     }
+    ]
+   }
+  ],
+  "math": [],
+  "facts": [
+   {
+    "claim": "Oseola McCarty, a washerwoman from Hattiesburg, donated $150,000 to Southern Miss in 1995",
+    "source": "https://www.usm.edu/news/2025/release/oseola-mccarty.php",
+    "quote": "selflessly donated $150,000—the majority of life savings—to provide scholarships for students at Southern Miss."
+   },
+   {
+    "claim": "She left school in sixth grade to care for her ill aunt",
+    "source": "https://www.usm.edu/news/2025/release/oseola-mccarty.php",
+    "quote": "she left school in the sixth grade to care for her ill aunt and never made it back to the classroom."
+   },
+   {
+    "claim": "She took in laundry and ironing for 75 years until arthritis forced her to stop",
+    "source": "https://www.usm.edu/news/2025/release/oseola-mccarty.php",
+    "quote": "For 75 years, McCarty took in laundry and ironing work until arthritis forced her to stop."
+   },
+   {
+    "claim": "Her pay was mostly dollar bills and change and grew to more than $150,000",
+    "source": "https://www.spokesman.com/stories/1995/aug/13/savings-from-life-of-toil-donated-to-university",
+    "quote": "Over the decades, her pay - mostly dollar bills and change - grew to more than $150,000."
+   },
+   {
+    "claim": "Almost every dollar went into the bank",
+    "source": "https://www.spokesman.com/stories/1995/aug/13/savings-from-life-of-toil-donated-to-university",
+    "quote": "almost every dollar went into the bank"
+   },
+   {
+    "claim": "The scholarship endowment reached $1 million (2025)",
+    "source": "https://www.usm.edu/news/2025/release/oseola-mccarty.php",
+    "quote": "the scholarship endowment that she began with her transformative gift has reached $1 million corpus"
+   }
+  ],
+  "description": "Oseola McCarty washed and ironed clothes in Hattiesburg, Mississippi, for 75 years and banked almost every dollar. In 1995 she gave $150,000 to the University of Southern Mississippi for scholarships, a fund that has since reached $1 million.",
+  "tags": [
+   "oseola mccarty",
+   "saving money",
+   "washerwoman",
+   "philanthropy",
+   "scholarships",
+   "money story",
+   "compound interest",
+   "southern miss"
+  ]
+ },
+ {
+  "id": "ben_franklin_200_years",
+  "title": "Ben Franklin's 200-Year Money Experiment 🪁",
+  "hero": "oldman",
+  "other": "man",
+  "set": {
+   "sign": "FRANKLIN FUND",
+   "counter": "LOANS",
+   "poster": [
+    "!WAIT",
+    "200 YEARS"
+   ],
+   "wall": "#3A2A1E"
+  },
+  "lines": [
+   {
+    "text": "About ^$4.5 million, grown from one gift Ben Franklin left Boston.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "proud",
+    "card": {
+     "label": "BOSTON FUND",
+     "value": "$4.5 MILLION",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "In 1789, Franklin added a note to his will: ^1,000 pounds for Boston.",
+    "shot": "fence",
+    "card": {
+     "label": "HIS GIFT",
+     "value": "£1,000",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "The rule: lend it to young married craftsmen under age 25.",
+    "shot": "counter",
+    "prop": "paper:LOAN"
+   },
+   {
+    "text": "Their interest would keep the pot growing for 100 years.",
+    "shot": "banker",
+    "mood": "smug"
+   },
+   {
+    "text": "He even did the math: after 200 years, over ^4 million pounds.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "happy",
+    "card": {
+     "label": "HIS FORECAST",
+     "value": "£4 MILLION",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "After 100 years, part of it built a trade school in Boston.",
+    "shot": "pan",
+    "prop": "book:SCHOOL"
+   },
+   {
+    "text": "Real life fell short of his forecast, but the rest kept growing.",
+    "shot": "banker_sad"
+   },
+   {
+    "text": "By 1990, 200 years after his death, Boston's fund was about ^$4.5 million.",
+    "shot": "fence_react",
+    "who": "hero",
+    "card": {
+     "label": "BY 1990",
+     "value": "$4.5 MILLION",
+     "color": "green"
+    }
+   },
+   {
+    "text": "Patience is the secret: Franklin planned 200 years ahead and let interest work.",
+    "shot": "cash",
+    "who": "hero"
+   },
+   {
+    "text": "and that's how one old will gave Boston",
+    "shot": "end",
+    "cards": [
+     {
+      "label": "1790 GIFT",
+      "value": "£1,000",
+      "color": "red"
+     },
+     {
+      "label": "1990 VALUE",
+      "value": "$4.5M",
+      "color": "gold"
+     }
+    ]
+   }
+  ],
+  "math": [],
+  "facts": [
+   {
+    "claim": "Franklin's 1789 codicil left one thousand pounds to the inhabitants of Boston",
+    "source": "https://www.cityofboston.gov/images_documents/Guide%20to%20the%20Franklin%20Fund%20records_tcm3-20691.pdf",
+    "quote": "The Franklin Fund is the proceeds of a bequest of one thousand pounds \"to the inhabitants of the Town of Boston in Massachusetts\" made by Benjamin Franklin, in a codicil to his will dated June 23, 1789."
+   },
+   {
+    "claim": "Loans were to go to young married craftsmen under 25",
+    "source": "https://www.cityofboston.gov/images_documents/Guide%20to%20the%20Franklin%20Fund%20records_tcm3-20691.pdf",
+    "quote": "who were to make loans on certain conditions to \"young married artificers, under the Age of twenty-five years.\""
+   },
+   {
+    "claim": "Money was let out on interest for a first and second hundred years; Franklin forecast over 4 million pounds after 200 years",
+    "source": "https://www.cityofboston.gov/images_documents/Guide%20to%20the%20Franklin%20Fund%20records_tcm3-20691.pdf",
+    "quote": "At the end of this second Term, if no unfortunate accident has prevented the operation the sum will be Four millions and Sixty-one thousand Pounds Sterling"
+   },
+   {
+    "claim": "After the first 100 years, money was paid out to build the Franklin Institute of Boston, a technical school",
+    "source": "https://www.cityofboston.gov/images_documents/Guide%20to%20the%20Franklin%20Fund%20records_tcm3-20691.pdf",
+    "quote": "$329,300.48 was paid to the City Treasurer, for \"the purchase of land and the erection thereon of the Franklin Institute of Boston\""
+   },
+   {
+    "claim": "Franklin died April 17, 1790; by the 200th anniversary Boston's fund was about $4.5 million",
+    "source": "https://www.edweek.org/education/benjamin-franklins-penny-saved-means-training-dollars-for-2-cities/1990/04",
+    "quote": "approximately $4.5 million in Boston and approximately $520,000 in Philadelphia"
+   }
+  ],
+  "description": "In 1789 Benjamin Franklin left 1,000 pounds to Boston, to be lent to young craftsmen and left to grow for 200 years. Part funded a trade school after 100 years, and by 1990 Boston's fund was worth about $4.5 million.",
+  "tags": [
+   "benjamin franklin",
+   "compound interest",
+   "franklin fund",
+   "money history",
+   "patience",
+   "money story",
+   "boston",
+   "investing"
+  ]
+ },
+ {
+  "id": "bobby_bonilla_day",
+  "title": "Why He Gets $1.19 Million Every July 1 ⚾",
+  "hero": "man",
+  "other": "man",
+  "set": {
+   "sign": "TEAM OFFICE",
+   "counter": "PAYROLL",
+   "poster": [
+    "!PAY",
+    "LATER"
+   ],
+   "wall": "#1E2A4A"
+  },
+  "lines": [
+   {
+    "text": "^$1.19 million, every July 1, paid to a player who retired years ago.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "smug",
+    "card": {
+     "label": "EVERY JULY 1",
+     "value": "$1.19 MILLION",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "Bobby Bonilla last played for the New York Mets in 1999.",
+    "shot": "fence"
+   },
+   {
+    "text": "The team still owed him ^$5.9 million on his contract.",
+    "shot": "banker",
+    "mood": "worried",
+    "card": {
+     "label": "STILL OWED",
+     "value": "$5.9 MILLION",
+     "color": "red"
+    }
+   },
+   {
+    "text": "In 2000, instead of paying now, they agreed to pay later.",
+    "shot": "counter",
+    "prop": "paper:DEAL"
+   },
+   {
+    "text": "Payments would start in 2011, with ^8% interest built in.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "sly",
+    "card": {
+     "label": "INTEREST",
+     "value": "8%",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "Then about $1.19 million a year, for 25 years.",
+    "shot": "banker_sad"
+   },
+   {
+    "text": "The owners had money with Bernie Madoff, whose account promised double-digit returns.",
+    "shot": "pan",
+    "prop": "paper:FUND"
+   },
+   {
+    "text": "The checks keep coming through ^2035, when Bonilla will be 72.",
+    "shot": "fence_react",
+    "who": "hero",
+    "card": {
+     "label": "LAST CHECK",
+     "value": "2035",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "Waiting at 8% turned $5.9 million into about ^$29.8 million in total payments.",
+    "shot": "banker_laugh",
+    "card": {
+     "label": "TOTAL PAYOUT",
+     "value": "$29.8 MILLION",
+     "color": "green"
+    }
+   },
+   {
+    "text": "and that's how a retired player still collects",
+    "shot": "end",
+    "cards": [
+     {
+      "label": "OWED IN 2000",
+      "value": "$5.9M",
+      "color": "red"
+     },
+     {
+      "label": "TOTAL PAID",
+      "value": "$29.8M",
+      "color": "gold"
+     }
+    ]
+   }
+  ],
+  "math": [
+   {
+    "what": "25 annual payments (2011-2035) of $1,193,248.20",
+    "expr": "25*1193248.20",
+    "shown": "$29.8 million"
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Bonilla receives $1,193,248.20 every July 1",
+    "source": "https://abc7ny.com/post/what-is-bobby-bonilla-day-mets-pay-119m-every-july-1/19427465/",
+    "quote": "Bobby Bonilla will receive a check for $1,193,248.20 from the New York Mets"
+   },
+   {
+    "claim": "He last played for the Mets in 1999 and in the majors in 2001",
+    "source": "https://abc7ny.com/post/what-is-bobby-bonilla-day-mets-pay-119m-every-july-1/19427465/",
+    "quote": "last played for the Mets in 1999 ... last played in the majors for the Cardinals in 2001"
+   },
+   {
+    "claim": "In 2000 the Mets agreed to buy out the remaining $5.9 million",
+    "source": "https://abc7ny.com/post/what-is-bobby-bonilla-day-mets-pay-119m-every-july-1/19427465/",
+    "quote": "In 2000, the Mets agreed to buy out the remaining $5.9 million on Bonilla's contract."
+   },
+   {
+    "claim": "25 annual payments starting July 1, 2011, with 8% interest",
+    "source": "https://abc7ny.com/post/what-is-bobby-bonilla-day-mets-pay-119m-every-july-1/19427465/",
+    "quote": "the Mets agreed to make annual payments of nearly $1.2 million for 25 years starting July 1, 2011"
+   },
+   {
+    "claim": "The deal included 8% interest",
+    "source": "https://www.cnbc.com/2020/07/01/mets-pay-annual-1-million-to-former-mlb-slugger-bobby-bonilla.html",
+    "quote": "which started in 2011 and included 8% interest"
+   },
+   {
+    "claim": "Mets ownership had money in a Madoff account promising double-digit returns",
+    "source": "https://abc7ny.com/post/what-is-bobby-bonilla-day-mets-pay-119m-every-july-1/19427465/",
+    "quote": "Mets ownership was invested in a Bernie Madoff account that promised double-digit returns"
+   },
+   {
+    "claim": "Paid through 2035, when he will be 72",
+    "source": "https://abc7ny.com/post/what-is-bobby-bonilla-day-mets-pay-119m-every-july-1/19427465/",
+    "quote": "but he will be paid through 2035 (when he'll be 72)."
+   }
+  ],
+  "description": "In 2000 the New York Mets owed Bobby Bonilla $5.9 million and chose to defer it at 8% interest. Since 2011 he has received $1,193,248.20 every July 1, and the payments run through 2035.",
+  "tags": [
+   "bobby bonilla",
+   "bobby bonilla day",
+   "mets",
+   "deferred contract",
+   "compound interest",
+   "money story",
+   "baseball",
+   "annuity"
+  ]
+ },
+ {
+  "id": "buffett_first_stock",
+  "title": "Buffett's $114.75 at Age 11 Could Be $606,811 💰",
+  "hero": "man",
+  "other": "man",
+  "set": {
+   "sign": "OMAHA BANK",
+   "counter": "STOCKS",
+   "poster": [
+    "!LOW",
+    "FEES"
+   ],
+   "wall": "#2A3A2A"
+  },
+  "lines": [
+   {
+    "text": "^$114.75, saved by an 11-year-old, could have become $606,811.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "happy",
+    "card": {
+     "label": "AGE 11 SAVINGS",
+     "value": "$114.75",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "In 1942, Warren Buffett was 11 and went all in.",
+    "shot": "fence"
+   },
+   {
+    "text": "He invested ^$114.75 he'd been saving since age six.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "proud",
+    "card": {
+     "label": "SAVED SINCE AGE 6",
+     "value": "$114.75",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "He bought three shares of Cities Service preferred stock.",
+    "shot": "counter",
+    "prop": "paper:STOCK"
+   },
+   {
+    "text": "In his 2018 letter, he ran the numbers on a simpler choice.",
+    "shot": "banker",
+    "mood": "neutral"
+   },
+   {
+    "text": "A no-fee S&P 500 index fund, with every dividend reinvested.",
+    "shot": "pan",
+    "prop": "paper:INDEX"
+   },
+   {
+    "text": "That $114.75 would have grown to ^$606,811 by January 2019.",
+    "shot": "fence_react",
+    "who": "hero",
+    "card": {
+     "label": "INDEX FUND",
+     "value": "$606,811",
+     "color": "green"
+    }
+   },
+   {
+    "text": "Put the same money in gold, and it'd be only about ^$4,200.",
+    "shot": "banker_sad",
+    "card": {
+     "label": "IN GOLD",
+     "value": "$4,200",
+     "color": "red"
+    }
+   },
+   {
+    "text": "And watch fees: in his math, just 1% a year cut the gain in half.",
+    "shot": "cash",
+    "who": "hero"
+   },
+   {
+    "text": "and that's how Buffett showed his first",
+    "shot": "end",
+    "cards": [
+     {
+      "label": "1942",
+      "value": "$114.75",
+      "color": "red"
+     },
+     {
+      "label": "2019",
+      "value": "$606,811",
+      "color": "gold"
+     }
+    ]
+   }
+  ],
+  "math": [],
+  "facts": [
+   {
+    "claim": "In 1942, at 11, Buffett invested $114.75 saved since age six in three shares of Cities Service preferred",
+    "source": "https://www.berkshirehathaway.com/letters/2018ltr.pdf",
+    "quote": "The year was 1942, I was 11, and I went all in, investing $114.75 I had begun accumulating at age six. What I bought was three shares of Cities Service preferred stock."
+   },
+   {
+    "claim": "In a no-fee S&P 500 index fund with dividends reinvested, it would be worth $606,811 on Jan 31, 2019",
+    "source": "https://www.berkshirehathaway.com/letters/2018ltr.pdf",
+    "quote": "If my $114.75 had been invested in a no-fee S&P 500 index fund, and all dividends had been reinvested, my stake would have grown to be worth (pre-taxes) $606,811 on January 31, 2019"
+   },
+   {
+    "claim": "In gold it would be worth about $4,200",
+    "source": "https://www.berkshirehathaway.com/letters/2018ltr.pdf",
+    "quote": "You would now have an asset worth about $4,200"
+   },
+   {
+    "claim": "A 1% annual fee would cut the gain in half (Buffett's example for a $1 million institutional investment over 77 years)",
+    "source": "https://www.berkshirehathaway.com/letters/2018ltr.pdf",
+    "quote": "If that hypothetical institution had paid only 1% of assets annually to various \"helpers,\" ... its gain would have been cut in half"
+   }
+  ],
+  "description": "In 1942, 11-year-old Warren Buffett put his $114.75 of savings into three shares of stock. In his 2018 shareholder letter he calculated that the same money in a no-fee S&P 500 index fund would have grown to $606,811 by 2019, versus about $4,200 in gold.",
+  "tags": [
+   "warren buffett",
+   "index fund",
+   "s&p 500",
+   "compound interest",
+   "investing fees",
+   "money story",
+   "berkshire hathaway",
+   "investing for beginners"
+  ]
+ },
+ {
+  "id": "jack_macdonald_sweater",
+  "title": "Holes in His Sweater, $187.6 Million to Charity 🧶",
+  "hero": "oldman",
+  "other": "woman",
+  "set": {
+   "sign": "SEATTLE BANK",
+   "counter": "TRUSTS",
+   "poster": [
+    "!LIVE",
+    "SMALL"
+   ],
+   "wall": "#1E3A3A"
+  },
+  "lines": [
+   {
+    "text": "^$187.6 million, from a man who wore sweaters with holes in the elbows.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "sly",
+    "card": {
+     "label": "HIS TRUST",
+     "value": "$187.6 MILLION",
+     "color": "gold"
+    }
+   },
+   {
+    "text": "Jack MacDonald spent three decades as a lawyer for the Veterans Administration in Seattle.",
+    "shot": "fence"
+   },
+   {
+    "text": "He clipped coupons and hunted for bargains.",
+    "shot": "pan",
+    "prop": "paper:COUPON"
+   },
+   {
+    "text": "His holey sweater helped hide the fact that he was very rich.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "smug"
+   },
+   {
+    "text": "For 60 years, he carefully grew the nest egg his parents left him.",
+    "shot": "counter",
+    "prop": "paper:STOCKS"
+   },
+   {
+    "text": "He put that inheritance and his lawyer's pay into the stock market.",
+    "shot": "banker",
+    "mood": "shock"
+   },
+   {
+    "text": "He died in September 2013, at age 98.",
+    "shot": "banker_sad"
+   },
+   {
+    "text": "Seattle Children's called it the largest gift in its history, ^$187.6 million shared three ways.",
+    "shot": "fence_react",
+    "who": "other",
+    "card": {
+     "label": "TO CHARITY",
+     "value": "$187.6 MILLION",
+     "color": "green"
+    }
+   },
+   {
+    "text": "Live below your means, invest the gap, and let decades of compounding work.",
+    "shot": "cash",
+    "who": "hero"
+   },
+   {
+    "text": "and that's how a coupon clipper gave charities",
+    "shot": "end",
+    "cards": [
+     {
+      "label": "HIS LOOK",
+      "value": "HOLEY SWEATER",
+      "color": "red"
+     },
+     {
+      "label": "HIS GIFT",
+      "value": "$187.6M",
+      "color": "gold"
+     }
+    ]
+   }
+  ],
+  "math": [],
+  "facts": [
+   {
+    "claim": "Jack MacDonald left a $187.6 million charitable trust",
+    "source": "https://www.law.washington.edu/macdonaldgift/",
+    "quote": "a $187.6 million charitable trust from the estate of Jack Rupert MacDonald"
+   },
+   {
+    "claim": "He worked three decades as a Veterans Administration attorney in Seattle",
+    "source": "https://www.law.washington.edu/macdonaldgift/",
+    "quote": "He worked for three decades as an attorney for the Veterans Administration in Seattle."
+   },
+   {
+    "claim": "He wore a sweater with a hole in the elbow to hide his fortune",
+    "source": "https://magazine.washington.edu/jack-r-macdonald-1915-2013",
+    "quote": "He often wore a sweater with a hole in the elbow so as not to give away the fact that he had amassed a tremendous fortune."
+   },
+   {
+    "claim": "He was a coupon clipper and bargain hunter",
+    "source": "https://mynorthwest.com/local/seattle-man-donates-secret-fortune-to-seattle-childrens-uw-law-school/24830",
+    "quote": "a coupon clipper and a bargain hunter"
+   },
+   {
+    "claim": "He spent 60 years caring for the nest egg he inherited and invested in the stock market",
+    "source": "https://mynorthwest.com/local/seattle-man-donates-secret-fortune-to-seattle-childrens-uw-law-school/24830",
+    "quote": "spent 60 years taking great care of the nest egg he inherited from his parents ... to invest in the stock market"
+   },
+   {
+    "claim": "He died in September 2013 at 98",
+    "source": "https://www.law.washington.edu/macdonaldgift/",
+    "quote": "passed away in September 2013 at the age of 98"
+   },
+   {
+    "claim": "Largest gift in Seattle Children's history; trust split among Seattle Children's, UW Law and the Salvation Army",
+    "source": "https://www.seattlechildrens.org/about/jack-r-macdonald/",
+    "quote": "MacDonald's was the single largest charitable gift in Seattle Children's history"
+   }
+  ],
+  "description": "Seattle lawyer Jack MacDonald clipped coupons and wore sweaters with holes in the elbows. For 60 years he quietly invested his inheritance and pay, and left a $187.6 million charitable trust when he died at 98.",
+  "tags": [
+   "jack macdonald",
+   "secret millionaire",
+   "frugal living",
+   "stock market",
+   "compound interest",
+   "money story",
+   "philanthropy",
+   "seattle"
+  ]
+ }
+]

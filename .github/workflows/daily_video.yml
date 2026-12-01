@@ -127,11 +127,25 @@ jobs:
         if: always() && steps.mode.outputs.test == '1' && steps.research.outputs.code == '0'
         env:
           GH_TOKEN: ${{ github.token }}
+          ZAPIER_URL: ${{ secrets.ZAPIER_WEBHOOK_URL }}
         run: |
           D=$(mktemp -d); mkdir -p "$D/frames"
+          # check the Zapier hook too (the result, never the URL, goes into the review notes)
+          Z=$(python -c "
+          import json, os, urllib.request, urllib.error
+          u = (os.environ.get('ZAPIER_URL') or '').strip()
+          try:
+              assert u.startswith('https://hooks.zapier.com/'), 'secret empty or not a hooks.zapier.com address'
+              r = urllib.request.urlopen(urllib.request.Request(u, json.dumps({'status': 'test', 'note': 'Test run: checking that this email step works. Nothing was uploaded.'}).encode(), {'Content-Type': 'application/json'}), timeout=30)
+              print('zapier HTTP', r.status, r.read()[:150].decode('utf-8', 'replace'))
+          except urllib.error.HTTPError as e:
+              print('zapier HTTP', e.code, e.read()[:150].decode('utf-8', 'replace'))
+          except Exception as e:
+              print('zapier', type(e).__name__, str(e)[:150])
+          ")
           cp talltale/review/all.jpg "$D/" 2>/dev/null; cp talltale/review/frames/*.jpg "$D/frames/" 2>/dev/null
           cp talltale/script.json talltale/data/lines.json "$D/" 2>/dev/null
-          echo "run ${{ github.run_id }} $(head -1 run_now.txt)" > "$D/README.txt"
+          { echo "run ${{ github.run_id }} $(head -1 run_now.txt)"; echo "$Z"; } > "$D/README.txt"
           cd "$D" && git init -q -b review && git add -A &&             git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "review images, run ${{ github.run_id }}" &&             git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" review
 
       - name: Keep the video + contact sheet (downloadable from the run page for 7 days)
