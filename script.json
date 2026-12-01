@@ -1,0 +1,154 @@
+{
+ "title": "Why He Gets $1.19 Million Every July 1 ⚾",
+ "voice": "f5-clone",
+ "lead": 0.05,
+ "outro": 0.12,
+ "music": "bounce",
+ "sources": [
+  "https://abc7ny.com/post/what-is-bobby-bonilla-day-mets-pay-119m-every-july-1/19427465/",
+  "https://abc7ny.com/post/what-is-bobby-bonilla-day-mets-pay-119m-every-july-1/19427465/",
+  "https://abc7ny.com/post/what-is-bobby-bonilla-day-mets-pay-119m-every-july-1/19427465/",
+  "https://abc7ny.com/post/what-is-bobby-bonilla-day-mets-pay-119m-every-july-1/19427465/",
+  "https://www.cnbc.com/2020/07/01/mets-pay-annual-1-million-to-former-mlb-slugger-bobby-bonilla.html",
+  "https://abc7ny.com/post/what-is-bobby-bonilla-day-mets-pay-119m-every-july-1/19427465/",
+  "https://abc7ny.com/post/what-is-bobby-bonilla-day-mets-pay-119m-every-july-1/19427465/"
+ ],
+ "lines": [
+  {
+   "text": "one point one nine million dollars, every July first, paid to a player who retired years ago.",
+   "caps": "one@$1.19 million, | every | July | first, | paid | to a | player | who | retired | years | ago.",
+   "hit": "one"
+  },
+  {
+   "text": "Bobby Bonilla last played for the New York Mets in nineteen ninety nine.",
+   "caps": "Bobby | Bonilla | last | played | for the | New | York | Mets | in | nineteen@1999."
+  },
+  {
+   "text": "The team still owed him five point nine million dollars on his contract.",
+   "caps": "The team | still | owed | him | five@$5.9 million | on his | contract.",
+   "hit": "five"
+  },
+  {
+   "text": "In two thousand, instead of paying now, they agreed to pay later.",
+   "caps": "In | two@2000, | instead | of paying | now, | they | agreed | to pay | later."
+  },
+  {
+   "text": "Payments would start in twenty eleven, with eight percent interest built in.",
+   "caps": "Payments | would | start | in | twenty@2011, | with | eight@8% | interest | built | in.",
+   "hit": "eight"
+  },
+  {
+   "text": "Then about one point one nine million dollars a year, for twenty five years.",
+   "caps": "Then | about | one@$1.19 million | a year, | for | twenty@25 | years."
+  },
+  {
+   "text": "The owners had money with Bernie Madoff, whose account promised double digit returns.",
+   "caps": "The owners | had | money | with | Bernie | Madoff, | whose | account | promised | double | digit | returns."
+  },
+  {
+   "text": "The checks keep coming through twenty thirty five, when Bonilla will be seventy two.",
+   "caps": "The checks | keep | coming | through | twenty@2035, | when | Bonilla | will | be | seventy@72.",
+   "hit": "twenty"
+  },
+  {
+   "text": "Waiting at eight percent turned five point nine million dollars into about twenty nine point eight million dollars in total payments.",
+   "caps": "Waiting | at | eight@8% | turned | five@$5.9 million | into | about | twenty@$29.8 million | in total | payments.",
+   "hit": "twenty"
+  },
+  {
+   "text": "and that's how a retired player still collects",
+   "caps": "and that's | how | a retired | player | still | collects"
+  }
+ ],
+ "story": {
+  "kind": "tale",
+  "hero": "man",
+  "other": "man",
+  "set": {
+   "sign": "TEAM OFFICE",
+   "counter": "PAYROLL",
+   "poster": [
+    "!PAY",
+    "LATER"
+   ],
+   "wall": "#1E2A4A"
+  },
+  "lines": [
+   {
+    "shot": "home",
+    "who": "hero",
+    "mood": "smug",
+    "card": {
+     "label": "EVERY JULY 1",
+     "value": "$1.19 MILLION",
+     "color": "gold"
+    }
+   },
+   {
+    "shot": "fence"
+   },
+   {
+    "shot": "banker",
+    "mood": "worried",
+    "card": {
+     "label": "STILL OWED",
+     "value": "$5.9 MILLION",
+     "color": "red"
+    }
+   },
+   {
+    "shot": "counter",
+    "prop": "paper:DEAL"
+   },
+   {
+    "shot": "home2",
+    "who": "hero",
+    "mood": "sly",
+    "card": {
+     "label": "INTEREST",
+     "value": "8%",
+     "color": "gold"
+    }
+   },
+   {
+    "shot": "banker_sad"
+   },
+   {
+    "shot": "pan",
+    "prop": "paper:FUND"
+   },
+   {
+    "shot": "fence_react",
+    "who": "hero",
+    "card": {
+     "label": "LAST CHECK",
+     "value": "2035",
+     "color": "gold"
+    }
+   },
+   {
+    "shot": "banker_laugh",
+    "card": {
+     "label": "TOTAL PAYOUT",
+     "value": "$29.8 MILLION",
+     "color": "green"
+    }
+   },
+   {
+    "shot": "end",
+    "cards": [
+     {
+      "label": "OWED IN 2000",
+      "value": "$5.9M",
+      "color": "red"
+     },
+     {
+      "label": "TOTAL PAID",
+      "value": "$29.8M",
+      "color": "gold"
+     }
+    ]
+   }
+  ]
+ }
+}
