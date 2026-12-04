@@ -48,5 +48,13 @@
     "hook_number": "10,000 BTC",
     "date": "2026-12-02T22:52:21.453976+00:00",
     "note": "uploaded UOlTBhWTBG0 (unlisted, public at None); zapier HTTP 404: please unsubscribe me!"
+  },
+  {
+    "theme_id": "student_loan_extra",
+    "topic_key": "student_loan_extra:apr=0.065,balance=30000,extra=100,years=10",
+    "title": "$100 Extra On Student Loans Saves $3,347 🎓",
+    "hook_number": "$3,347",
+    "date": "2026-12-04T02:06:17.663967+00:00",
+    "note": "uploaded n0EObmF3_yA (unlisted, public at None); zapier HTTP 404: please unsubscribe me!"
   }
 ]
