@@ -2,7 +2,7 @@ name: Daily Finance Short
 
 # Every day: a true money story or a Sam vs Jo math story (they take turns) -> clone the voice -> Tall Tale 3D render
 # -> upload PRIVATE to @TheMoneyMathTV, scheduled to go PUBLIC at config/publish.json's time (stop it in Studio before then)
-# -> tell Zapier (which emails the link + publish time) -> save the used topic back to data/cloud_history.json.
+# -> ping the owner's phone (ntfy: link + publish time, or which step failed) -> save the used topic to data/cloud_history.json.
 # The repo is public, so this log is public: nothing below prints a secret or the voice file.
 
 on:
@@ -89,6 +89,10 @@ jobs:
           rm -f /tmp/voice_pass
           echo "secrets written, voice clip decrypted ($(stat -c%s config/my_voice_ref.wav) bytes)"
 
+      - name: 0 - Check the YouTube login (fails in seconds, not after the render)
+        id: login
+        run: python check_login.py
+
       - name: 1 - Pick today's video (true story and Sam vs Jo math take turns)
         id: research
         env:
@@ -112,6 +116,7 @@ jobs:
           if [ $code -ne 0 ] && [ $code -ne 3 ]; then exit $code; fi
 
       - name: 2 - Cloned voice (F5-TTS)
+        id: voice
         if: steps.research.outputs.code == '0'
         run: python 2_voice.py --engine ${{ steps.mode.outputs.fast == '1' && 'edge' || 'f5' }}
 
@@ -127,22 +132,11 @@ jobs:
         if: always() && steps.mode.outputs.test == '1' && steps.research.outputs.code == '0'
         env:
           GH_TOKEN: ${{ github.token }}
-          ZAPIER_URL: ${{ secrets.ZAPIER_WEBHOOK_URL }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: |
           D=$(mktemp -d); mkdir -p "$D/frames"
-          # check the Zapier hook too (the result, never the URL, goes into the review notes)
-          Z=$(python -c "
-          import json, os, urllib.request, urllib.error
-          u = (os.environ.get('ZAPIER_URL') or '').strip()
-          try:
-              assert u.startswith('https://hooks.zapier.com/'), 'secret empty or not a hooks.zapier.com address'
-              r = urllib.request.urlopen(urllib.request.Request(u, json.dumps({'status': 'test', 'note': 'Test run: checking that this email step works. Nothing was uploaded.'}).encode(), {'Content-Type': 'application/json'}), timeout=30)
-              print('zapier HTTP', r.status, r.read()[:150].decode('utf-8', 'replace'))
-          except urllib.error.HTTPError as e:
-              print('zapier HTTP', e.code, e.read()[:150].decode('utf-8', 'replace'))
-          except Exception as e:
-              print('zapier', type(e).__name__, str(e)[:150])
-          ")
+          # test the phone alert too (the result, never the topic name, goes into the review notes)
+          Z=$(python notify.py --title "Test run finished" --tags mag                 --message "Review images are ready. Nothing was uploaded. $(head -1 run_now.txt)"                 --click "https://github.com/${{ github.repository }}/tree/review")
           cp talltale/review/all.jpg "$D/" 2>/dev/null; cp talltale/review/frames/*.jpg "$D/frames/" 2>/dev/null
           cp talltale/script.json talltale/data/lines.json "$D/" 2>/dev/null
           { echo "run ${{ github.run_id }} $(head -1 run_now.txt)"; echo "$Z"; } > "$D/README.txt"
@@ -160,39 +154,29 @@ jobs:
           if-no-files-found: ignore
 
       - name: 4 - Upload (private, scheduled to go public; channel-checked)
+        id: upload
         if: steps.research.outputs.code == '0' && steps.mode.outputs.test != '1'
         run: python 4_upload.py --schedule --video-dir "${{ steps.render.outputs.folder }}"
 
-      - name: Tell Zapier (uploaded + when it goes public)
+      - name: Tell the phone (uploaded + when it goes public)
         id: zap
         if: steps.research.outputs.code == '0' && steps.mode.outputs.test != '1'
         continue-on-error: true
         env:
-          ZAPIER_URL: ${{ secrets.ZAPIER_WEBHOOK_URL }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           FOLDER: ${{ steps.render.outputs.folder }}
         run: |
           python - <<'EOF'
-          import json, os, urllib.request, urllib.error
+          import json, os
           from datetime import datetime, timedelta, timezone
+          from notify import send
           up = json.load(open(os.path.join(os.environ["FOLDER"], "upload.json"), encoding="utf-8"))
           meta = json.load(open(os.path.join(os.environ["FOLDER"], "metadata.json"), encoding="utf-8"))
           when = up.get("publish_at")
           ist = (datetime.strptime(when, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc) + timedelta(hours=5, minutes=30)).strftime("%d %b %I:%M %p IST") if when else None
-          note = (f"Goes PUBLIC automatically on {ist}. To stop it: YouTube Studio > this video > Visibility > Private." if when
-                  else "Uploaded as " + str(up.get("status")) + ". Set it to Public in YouTube Studio when you're happy with it.")
-          body = {"status": "uploaded", "title": meta.get("title"), "url": up.get("url"), "privacy": up.get("status"),
-                  "public_at": ist, "studio": f"https://studio.youtube.com/video/{up.get('id')}/edit",
-                  "channel": (up.get("channel") or {}).get("handle"), "note": note}
-          url = (os.environ.get("ZAPIER_URL") or "").strip()
-          try:
-              if not url.startswith("https://hooks.zapier.com/"):
-                  raise ValueError("ZAPIER_WEBHOOK_URL secret is empty or not a hooks.zapier.com address")
-              req = urllib.request.Request(url, json.dumps(body).encode(), {"Content-Type": "application/json"})
-              result = f"zapier HTTP {urllib.request.urlopen(req, timeout=30).status}"
-          except urllib.error.HTTPError as e:
-              result = f"zapier HTTP {e.code}: {e.read()[:200].decode('utf-8', 'replace')}"
-          except Exception as e:
-              result = f"zapier {type(e).__name__}: {str(e)[:200]}"
+          note = (f"Goes PUBLIC by itself on {ist}. Watch it first; to stop it: Studio > Visibility > Private." if when
+                  else f"Uploaded as {up.get('status')}. Set it to Public in YouTube Studio when you're happy with it.")
+          result = send("New video uploaded", f"{meta.get('title')} - {note}", click=f"https://studio.youtube.com/video/{up.get('id')}/edit", tags="tada")
           print(result)
           h = json.load(open(os.environ["HISTORY_PATH"], encoding="utf-8"))
           h[-1]["note"] = f"uploaded {up.get('id')} ({up.get('status')}, public at {when}); {result}"
@@ -208,22 +192,25 @@ jobs:
           git commit -m "Used topic: $(python -c "import json;print(json.load(open('data/cloud_history.json'))[-1]['theme_id'])")"
           git pull --rebase --autostash --quiet && git push --quiet
 
-      - name: Tell Zapier (no new topics)
+      - name: Tell the phone (no new topics)
         if: steps.research.outputs.code == '3'
         env:
-          ZAPIER_URL: ${{ secrets.ZAPIER_WEBHOOK_URL }}
-        run: |
-          curl -sS -o /dev/null -w "Zapier: %{http_code}\n" -X POST -H "Content-Type: application/json" \
-            -d '{"status":"no_new_topics","note":"Every topic template is used. Add new themes before the next run. Nothing was uploaded."}' "$ZAPIER_URL"
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python notify.py --title "No video today" --priority high --tags warning --message "Every story and topic is used up. Add new ones before the next run. Nothing was uploaded."
 
-      - name: Tell Zapier (failed)
+      - name: Tell the phone (failed, and which step)
         if: failure()
         env:
-          ZAPIER_URL: ${{ secrets.ZAPIER_WEBHOOK_URL }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          curl -sS -o /dev/null -w "Zapier: %{http_code}\n" -X POST -H "Content-Type: application/json" \
-            -d "{\"status\":\"failed\",\"run\":\"$RUN_URL\",\"note\":\"Nothing new was published. Open the run log to see which step failed.\"}" "$ZAPIER_URL"
+          STEP="a setup step"
+          [ "${{ steps.login.outcome }}" = failure ] && STEP="the YouTube login (sign in again on the PC and update the YOUTUBE_TOKEN_JSON secret)"
+          [ "${{ steps.research.outcome }}" = failure ] && STEP="1 - picking the story"
+          [ "${{ steps.voice.outcome }}" = failure ] && STEP="2 - the voice"
+          [ "${{ steps.render.outcome }}" = failure ] && STEP="3 - the 3D render"
+          [ "${{ steps.upload.outcome }}" = failure ] && STEP="4 - the upload"
+          python notify.py --title "Daily video FAILED" --priority high --tags x --click "$RUN_URL"             --message "Failed at: $STEP. Nothing new was published. Tap to open the log."
 
       - name: Remove secrets and voice from the runner
         if: always()
