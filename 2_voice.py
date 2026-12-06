@@ -133,6 +133,17 @@ def speakable_text(script: str) -> str:
     script = re.sub(r"/(mo|month)\b", " a month", script)
     script = re.sub(r"/(yr|year)\b", " a year", script)
     script = _SCALED_MONEY_RE.sub(lambda m: f"{_num_words(m.group(1))} {m.group(2)} dollars", script)
+    # "£600 million" -> "six hundred million pounds", "£9" -> "nine pounds"
+    script = re.sub(r"£(\d[\d,]*(?:\.\d+)?)\s+(thousand|million|billion|trillion)\b",
+                    lambda m: f"{_num_words(m.group(1))} {m.group(2)} pounds", script, flags=re.I)
+    script = re.sub(r"£(\d[\d,]*)\b", lambda m: f"{_num_words(m.group(1))} pounds", script)
+    # "$700,008.50" -> "seven hundred thousand eight dollars and fifty cents"; "$0.10" -> "ten cents"
+    def cents(m):
+        d, c = int(m.group(1).replace(",", "")), int(m.group(2))
+        parts = ([f"{_num_words(m.group(1))} dollar{'s' if d != 1 else ''}"] if d else []) + \
+                ([f"{_num_words(str(c))} cent{'s' if c != 1 else ''}"] if c else [])
+        return " and ".join(parts) or "zero dollars"
+    script = re.sub(r"\$(\d[\d,]*)\.(\d\d)(?!\d)", cents, script)
     spoken = " ".join(speak_token(t) for t in script.split())
     # Hyphenated number words ("eighty-two") make F5 hesitate; speak them as plain words
     return re.sub(r"(?<=[a-z])-(?=[a-z])", " ", spoken)
@@ -653,7 +664,8 @@ def main():
     p.add_argument("--rate", default="+0%", help="Edge-TTS speech rate (fallback)")
     p.add_argument("--nfe-step", type=int, default=32,
                    help="F5-TTS denoising steps (16 = fast, 32 = best quality)")
-    p.add_argument("--speed", type=float, default=1.06, help="F5-TTS speaking speed")
+    p.add_argument("--speed", type=float, default=None,
+                   help="F5-TTS speaking speed (default: metadata.json 'voice_speed', else 1.06)")
     p.add_argument("--whisper-model", default="base", help="faster-whisper model size")
     args = p.parse_args()
 
@@ -661,7 +673,12 @@ def main():
         log(f"Error: '{args.input}' not found. Run 1_research.py first!")
         sys.exit(1)
     with open(args.input, "r", encoding="utf-8") as f:
-        script_text = (json.load(f).get("script") or "").strip()
+        meta = json.load(f)
+    script_text = (meta.get("script") or "").strip()
+    if args.speed is None:
+        args.speed = float(meta.get("voice_speed") or 1.06)
+    if args.rate == "+0%" and args.speed != 1.06:          # the Edge fallback speeds up the same amount
+        args.rate = f"{round((args.speed / 1.06 - 1) * 100):+d}%"
     if not script_text:
         log("Error: 'script' is missing or empty in metadata.json!")
         sys.exit(1)

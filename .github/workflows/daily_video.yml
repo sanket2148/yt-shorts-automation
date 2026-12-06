@@ -93,7 +93,7 @@ jobs:
         id: login
         run: python check_login.py
 
-      - name: 1 - Pick today's video (true story and Sam vs Jo math take turns)
+      - name: 1 - Pick today's video (2 true stories, then 1 Sam vs Jo math)
         id: research
         env:
           KIND: ${{ steps.mode.outputs.kind }}
@@ -102,7 +102,8 @@ jobs:
         run: |
           set +e
           if [ "$KIND" = auto ]; then
-            KIND=$(python -c "import json,os;h=json.load(open(os.environ['HISTORY_PATH'])) if os.path.exists(os.environ['HISTORY_PATH']) else [];print('math' if h and str(h[-1].get('topic_key','')).startswith('tale:') else 'tale')")
+            # 2 true stories, then 1 Sam vs Jo: math only when the last two videos were both tales
+            KIND=$(python -c "import json,os;h=json.load(open(os.environ['HISTORY_PATH'])) if os.path.exists(os.environ['HISTORY_PATH']) else [];t=[str(x.get('topic_key','')).startswith('tale:') for x in h[-2:]];print('math' if len(t)==2 and all(t) else 'tale')")
           fi
           ARGS=""; [ -n "$TALE" ] && ARGS="--id $TALE"; [ "$TEST" = 1 ] && ARGS="$ARGS --no-history"
           code=3

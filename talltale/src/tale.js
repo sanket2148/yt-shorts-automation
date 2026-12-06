@@ -68,9 +68,14 @@ export function buildTale(E, script) {
   const cut = (i) => (i === 0 ? 0 : L(i) - 0.06);
   const hit = (i) => { const w = script.lines[i] && script.lines[i].hit; if (w) { try { return Wd(w, i); } catch (e) { /* fall through */ } } return lerp(L(i), Le(i), 0.4); };
   const cam = camera(36);
+  // story format 2 (long six-beat tales): every line longer than ~2.4 s gets a hard punch-in half way through,
+  // so the picture changes about every 2 s. ZOOM is read by shoot(); cards are 2D and stay put.
+  const V2 = story.format === 2;
+  let ZOOM = 1;
   const LK = { room: { bloom: 0.3, aperture: 0.001, maxblur: 0.008 }, field: { bloom: 0.25, aperture: 0.001, maxblur: 0.007 } };
   const shoot = (scene, people, from, to, at, at2, k, look, focus) => {
-    if (cam.fov !== (look.fov || 36)) { cam.fov = look.fov || 36; cam.updateProjectionMatrix(); }
+    const fov = (look.fov || 36) * ZOOM;
+    if (cam.fov !== fov) { cam.fov = fov; cam.updateProjectionMatrix(); }
     cam.position.copy(mix(from, to, k)); cam.lookAt(at2 ? mix(at, at2, k) : at);
     people.forEach((p) => p.face(cam));
     E.render(scene, cam, { ...look, focus: focus ?? cam.position.distanceTo(at2 ? mix(at, at2, k) : at) });
@@ -201,8 +206,11 @@ export function buildTale(E, script) {
   B.forEach((b, i) => {
     const make = SHOT[b.shot]; if (!make) throw new Error(`tale line ${i}: unknown shot "${b.shot}"`);
     const st = cut(i), h = hit(i), s = make(i, b, st, h);
-    add({ id: 'T' + i, at: st, note: s.note + (b.card ? ' · card: ' + b.card.label : ''), draw: s.draw });
+    const len = Le(i) - L(i), punch = V2 && b.shot !== 'end' && len > 2.4 ? L(i) + len * 0.5 : null;
+    const draw = punch == null ? s.draw : (lt, d, t, blit) => { ZOOM = t >= punch ? 0.8 : 1; s.draw(lt, d, t, blit); ZOOM = 1; };
+    add({ id: 'T' + i, at: st, note: s.note + (b.card ? ' · card: ' + b.card.label : '') + (punch == null ? '' : ' · punch-in'), draw });
     s.sfx();
+    if (punch != null) cue(punch, 'whoosh', { gain: 0.35 });
   });
   return { shots: S, cues: CUES };
 }

@@ -1,0 +1,606 @@
+[
+ {
+  "id": "ronald_read_janitor",
+  "title": "Why a Janitor's Will Shocked His Whole Town 🧹",
+  "hero": "oldman",
+  "other": "woman",
+  "set": {
+   "sign": "TOWN BANK",
+   "counter": "TELLER",
+   "poster": [
+    "!SAVE",
+    "MORE"
+   ],
+   "wall": "#2E4A3A"
+  },
+  "lines": [
+   {
+    "beat": "hook",
+    "text": "When this Vermont janitor died at 92, his whole town learned his secret.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "sly"
+   },
+   {
+    "beat": "setup",
+    "text": "Ronald Read worked at a gas station, then as a janitor at JCPenney.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "neutral"
+   },
+   {
+    "beat": "mocker",
+    "text": "He held his coat together with safety pins. Nobody guessed he had money.",
+    "shot": "fence_react",
+    "who": "other"
+   },
+   {
+    "beat": "mocker",
+    "text": "He drove a second-hand Toyota and parked far away to save a few coins.",
+    "shot": "banker_laugh"
+   },
+   {
+    "beat": "twist",
+    "text": "But quietly, he was doing something nobody at work knew about.",
+    "shot": "counter",
+    "prop": "paper:STOCKS",
+    "mood": "sly"
+   },
+   {
+    "beat": "twist",
+    "text": "He was buying stocks in solid companies and holding them for the long haul.",
+    "shot": "banker",
+    "mood": "shock"
+   },
+   {
+    "beat": "twist",
+    "text": "Year after year, the pile grew, and he kept living like a man with nothing.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "smug"
+   },
+   {
+    "beat": "twist",
+    "text": "When he died in 2014, he owned at least ^95 different stocks.",
+    "shot": "counter_stack",
+    "who": "hero",
+    "card": {
+     "label": "STOCKS HE OWNED",
+     "value": "95+",
+     "color": "gold"
+    }
+   },
+   {
+    "beat": "twist",
+    "text": "Then his will was read, and his town got the surprise of a lifetime.",
+    "shot": "home2",
+    "who": "other",
+    "mood": "shock"
+   },
+   {
+    "beat": "twist",
+    "text": "He left ^$4.8 million to the local hospital.",
+    "shot": "fence_react",
+    "who": "other",
+    "card": {
+     "label": "TO THE HOSPITAL",
+     "value": "$4.8M",
+     "color": "green"
+    }
+   },
+   {
+    "beat": "twist",
+    "text": "And ^$1.2 million to the town library.",
+    "shot": "banker",
+    "mood": "worried",
+    "card": {
+     "label": "TO THE LIBRARY",
+     "value": "$1.2M",
+     "color": "green"
+    }
+   },
+   {
+    "beat": "yousee",
+    "text": "You see, he didn't need a big salary. He needed time and patience.",
+    "shot": "cash",
+    "who": "hero",
+    "mood": "proud"
+   },
+   {
+    "beat": "yousee",
+    "text": "Money left in good companies can keep growing, year after year, for decades.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "happy"
+   },
+   {
+    "beat": "yousee",
+    "text": "Every dollar he didn't spend on a new coat had decades to grow.",
+    "shot": "pan",
+    "prop": "cash"
+   },
+   {
+    "beat": "payoff",
+    "text": "In total, the man in the pinned coat had quietly built about ^$8 million.",
+    "shot": "end",
+    "mood": "proud",
+    "cards": [
+     {
+      "label": "GAVE AWAY",
+      "value": "$6M",
+      "color": "green"
+     },
+     {
+      "label": "HIS FORTUNE",
+      "value": "$8M",
+      "color": "gold"
+     }
+    ]
+   }
+  ],
+  "math": [
+   {
+    "what": "hospital $4.8M + library $1.2M",
+    "expr": "4.8+1.2",
+    "shown": "$6M"
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Ronald Read, a Vermont janitor and gas station attendant, amassed about $8 million",
+    "source": "https://www.cnbc.com/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html",
+    "quote": "quietly amassed an $8 million fortune, thanks to smart spending and investing habits"
+   },
+   {
+    "claim": "He worked at a gas station and later as a janitor at JCPenney",
+    "source": "https://www.cnbc.com/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html",
+    "quote": "Vermont-based janitor and gas station attendant"
+   },
+   {
+    "claim": "He held his coat together with safety pins and drove a second-hand Toyota",
+    "source": "https://www.cnbc.com/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html",
+    "quote": "safety pins to hold his coat together ... second-hand Toyota Yaris"
+   },
+   {
+    "claim": "He parked far away to save coins",
+    "source": "https://www.nbcnews.com/news/us-news/vermont-ex-janitor-bequeaths-secret-millions-library-hospital-n301396",
+    "quote": "so he could save the coins"
+   },
+   {
+    "claim": "He held stocks for the long haul",
+    "source": "https://www.cnbc.com/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html",
+    "quote": "was also a good stock picker and had the control to hold onto stocks for the long haul"
+   },
+   {
+    "claim": "He died at 92 in June 2014 owning at least 95 stocks",
+    "source": "https://www.cnbc.com/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html",
+    "quote": "died at age 92 in June 2014 ... owned at least 95 stocks at the time of his death"
+   },
+   {
+    "claim": "He left $4.8 million to the hospital and $1.2 million to the library",
+    "source": "https://www.nbcnews.com/news/us-news/vermont-ex-janitor-bequeaths-secret-millions-library-hospital-n301396",
+    "quote": "Read left $1.2 million to the library, founded in 1886, and $4.8 million to the hospital, founded in 1904."
+   }
+  ],
+  "description": "Ronald Read pumped gas and swept floors in Brattleboro, Vermont, and nobody knew he was a multimillionaire. Decades of frugal living and patient stock investing built a fortune of about $8 million, most of which he left to his local hospital and library.",
+  "tags": [
+   "ronald read",
+   "secret millionaire",
+   "janitor millionaire",
+   "money story",
+   "investing",
+   "compound interest",
+   "frugal living",
+   "dividend stocks"
+  ],
+  "verified": false,
+  "review_note": "Format-2 pilot (2026-12-07): facts/sources unchanged from the verified v1; awaiting render review.",
+  "format": 2
+ },
+ {
+  "id": "pepsi_harrier_jet",
+  "title": "Why Pepsi Got Sued Over a Fighter Jet ✈️",
+  "hero": "geek",
+  "other": "man",
+  "set": {
+   "sign": "PRIZE OFFICE",
+   "counter": "ORDERS",
+   "poster": [
+    "!7M",
+    "POINTS"
+   ],
+   "wall": "#1E3A6E"
+  },
+  "lines": [
+   {
+    "beat": "hook",
+    "text": "A man mailed Pepsi a real check, to buy a real fighter jet.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "sly"
+   },
+   {
+    "beat": "setup",
+    "text": "In 1996, a Pepsi ad showed a Harrier jet for ^7,000,000 Pepsi Points.",
+    "shot": "fence",
+    "card": {
+     "label": "HARRIER JET",
+     "value": "7M POINTS",
+     "color": "gold"
+    }
+   },
+   {
+    "beat": "mocker",
+    "text": "Pepsi meant the jet as a joke. Everyone was supposed to laugh.",
+    "shot": "banker_laugh"
+   },
+   {
+    "beat": "setup",
+    "text": "But the fine print said extra points cost just ^10 cents each.",
+    "shot": "banker",
+    "mood": "sly",
+    "card": {
+     "label": "EXTRA POINTS",
+     "value": "10 CENTS",
+     "color": "green"
+    }
+   },
+   {
+    "beat": "twist",
+    "text": "John Leonard did the math. A real Harrier costs roughly ^$23 million.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "shock",
+    "card": {
+     "label": "REAL JET",
+     "value": "$23M",
+     "color": "gold"
+    }
+   },
+   {
+    "beat": "twist",
+    "text": "With Pepsi Points, he could get one for about ^$700,000.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "joy",
+    "card": {
+     "label": "HIS PRICE",
+     "value": "$700,000",
+     "color": "green"
+    }
+   },
+   {
+    "beat": "twist",
+    "text": "Through acquaintances, he actually raised about $700,000.",
+    "shot": "pan",
+    "prop": "cash",
+    "mood": "happy"
+   },
+   {
+    "beat": "twist",
+    "text": "He mailed the order form, 15 real points, and a check for ^$700,008.50.",
+    "shot": "counter_stack",
+    "who": "hero",
+    "card": {
+     "label": "HIS CHECK",
+     "value": "$700,008.50",
+     "color": "red"
+    }
+   },
+   {
+    "beat": "twist",
+    "text": "Pepsi said no. The jet was fanciful, they wrote, and sent him free coupons.",
+    "shot": "banker_laugh"
+   },
+   {
+    "beat": "twist",
+    "text": "So the fight over the jet went to federal court.",
+    "shot": "fence_react",
+    "who": "other"
+   },
+   {
+    "beat": "twist",
+    "text": "In 1999, a federal judge decided the case.",
+    "shot": "counter",
+    "prop": "book:LAW",
+    "mood": "worried"
+   },
+   {
+    "beat": "yousee",
+    "text": "You see, an ad is usually not an offer you can just accept.",
+    "shot": "banker",
+    "mood": "smug"
+   },
+   {
+    "beat": "yousee",
+    "text": "The judge said no reasonable person would think Pepsi was really giving away a jet.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "sad"
+   },
+   {
+    "beat": "yousee",
+    "text": "When a deal looks too good to be true, read the fine print first.",
+    "shot": "cash",
+    "who": "other",
+    "mood": "sly"
+   },
+   {
+    "beat": "payoff",
+    "text": "The court called a ^$700,000 fighter jet a deal too good to be true.",
+    "shot": "end",
+    "mood": "dizzy",
+    "cards": [
+     {
+      "label": "HIS CHECK",
+      "value": "$700,008",
+      "color": "red"
+     },
+     {
+      "label": "REAL JET",
+      "value": "$23M",
+      "color": "gold"
+     }
+    ]
+   }
+  ],
+  "math": [
+   {
+    "what": "7,000,000 Pepsi Points at 10 cents each",
+    "expr": "7000000*0.10",
+    "shown": "$700,000"
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Leonard sent a check for $700,008.50 with an order form and 15 original Pepsi Points around March 27, 1996",
+    "source": "https://opencasebook.org/casebooks/5693-law-and-american-society-summer-2026/resources/4.4-leonard-v-pepsico-inc/",
+    "quote": "On or about March 27, 1996, plaintiff submitted an Order Form, fifteen original Pepsi Points, and a check for $700,008.50."
+   },
+   {
+    "claim": "The ad showed a Harrier fighter for 7,000,000 Pepsi Points",
+    "source": "https://opencasebook.org/casebooks/5693-law-and-american-society-summer-2026/resources/4.4-leonard-v-pepsico-inc/",
+    "quote": "\"HARRIER FIGHTER 7,000,000 PEPSI POINTS.\""
+   },
+   {
+    "claim": "Extra points could be bought for ten cents each",
+    "source": "https://opencasebook.org/casebooks/5693-law-and-american-society-summer-2026/resources/4.4-leonard-v-pepsico-inc/",
+    "quote": "additional Pepsi Points may be purchased for ten cents each"
+   },
+   {
+    "claim": "A Harrier costs roughly $23 million, and plaintiff knew it",
+    "source": "https://opencasebook.org/casebooks/5693-law-and-american-society-summer-2026/resources/4.4-leonard-v-pepsico-inc/",
+    "quote": "The cost of a Harrier Jet is roughly $23 million dollars, a fact of which plaintiff was aware"
+   },
+   {
+    "claim": "He raised about $700,000 through acquaintances",
+    "source": "https://opencasebook.org/casebooks/5693-law-and-american-society-summer-2026/resources/4.4-leonard-v-pepsico-inc/",
+    "quote": "Through acquaintances, plaintiff ultimately raised about $700,000."
+   },
+   {
+    "claim": "Pepsi replied the jet was fanciful and enclosed free coupons",
+    "source": "https://opencasebook.org/casebooks/5693-law-and-american-society-summer-2026/resources/4.4-leonard-v-pepsico-inc/",
+    "quote": "The Harrier jet in the Pepsi commercial is fanciful and is simply included to create a humorous and entertaining ad. ... enclosing some free product coupons for your use."
+   },
+   {
+    "claim": "The district court decision was dated August 5, 1999",
+    "source": "https://www.leagle.com/decision/199920488fsupp2d1161188",
+    "quote": "August 5, 1999."
+   },
+   {
+    "claim": "The federal court granted Pepsi summary judgment (affirmed on appeal)",
+    "source": "https://caselaw.findlaw.com/court/us-2nd-circuit/1082299.html",
+    "quote": "The United States District Court for the Southern District of New York (Wood, J.) agreed with Pepsico and granted its motion for summary judgment"
+   },
+   {
+    "claim": "The court called a $700,000 fighter plane a deal too good to be true",
+    "source": "https://opencasebook.org/casebooks/5693-law-and-american-society-summer-2026/resources/4.4-leonard-v-pepsico-inc/",
+    "quote": "he would conclude that purchasing a fighter plane for $700,000 is a deal too good to be true."
+   }
+  ],
+  "description": "A Pepsi ad jokingly priced a Harrier jet at 7,000,000 Pepsi Points, and the catalog let you buy points for 10 cents each. John Leonard sent a $700,008.50 check. A federal judge ruled the ad was not an offer.",
+  "tags": [
+   "pepsi",
+   "harrier jet",
+   "fine print",
+   "lawsuit",
+   "money story",
+   "contracts",
+   "true story",
+   "personal finance"
+  ],
+  "verified": false,
+  "review_note": "Format-2 pilot (2026-12-07): facts/sources unchanged from the verified v1; awaiting render review.",
+  "format": 2
+ },
+ {
+  "id": "landfill_bitcoin",
+  "title": "Why a Man Wants to Dig Up a Welsh Landfill 🗑️",
+  "hero": "man",
+  "other": "oldman",
+  "set": {
+   "sign": "CITY COUNCIL",
+   "counter": "WASTE",
+   "poster": [
+    "!NO",
+    "ENTRY"
+   ],
+   "wall": "#2E4A3A"
+  },
+  "lines": [
+   {
+    "beat": "hook",
+    "text": "Somewhere under a Welsh landfill is a hard drive worth a fortune.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "worried"
+   },
+   {
+    "beat": "setup",
+    "text": "In early 2009, James Howells mined ^8,000 Bitcoin at home in Newport.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "happy",
+    "card": {
+     "label": "HE MINED",
+     "value": "8,000 BTC",
+     "color": "gold"
+    }
+   },
+   {
+    "beat": "mocker",
+    "text": "In August 2013, the drive with his private key was dumped at the landfill by mistake.",
+    "shot": "banker_laugh"
+   },
+   {
+    "beat": "setup",
+    "text": "The key to every one of those coins was on that one small drive.",
+    "shot": "counter",
+    "prop": "key",
+    "mood": "worried"
+   },
+   {
+    "beat": "twist",
+    "text": "That autumn, Bitcoin soared. His coins were suddenly worth about ^£9 million.",
+    "shot": "banker",
+    "mood": "shock",
+    "card": {
+     "label": "BY NOV 2013",
+     "value": "£9 MILLION",
+     "color": "gold"
+    }
+   },
+   {
+    "beat": "twist",
+    "text": "In November 2013, he met the city council to ask about getting the drive back.",
+    "shot": "fence"
+   },
+   {
+    "beat": "twist",
+    "text": "He even offered the city ^10% of whatever he could recover.",
+    "shot": "counter_stack",
+    "who": "hero",
+    "card": {
+     "label": "HIS OFFER",
+     "value": "10%",
+     "color": "green"
+    }
+   },
+   {
+    "beat": "twist",
+    "text": "Years passed, and Bitcoin kept climbing.",
+    "shot": "pan",
+    "prop": "sign:BTC",
+    "mood": "happy"
+   },
+   {
+    "beat": "twist",
+    "text": "He told a court his coins were now worth over ^£600 million.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "shock",
+    "card": {
+     "label": "HE SAYS",
+     "value": "£600M+",
+     "color": "gold"
+    }
+   },
+   {
+    "beat": "twist",
+    "text": "In January 2025, a High Court judge ruled for the council.",
+    "shot": "banker_sad"
+   },
+   {
+    "beat": "twist",
+    "text": "The case ended without ever going to a full trial.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "sad"
+   },
+   {
+    "beat": "yousee",
+    "text": "You see, a Bitcoin wallet has no bank behind it to reset your password.",
+    "shot": "banker",
+    "mood": "sly"
+   },
+   {
+    "beat": "yousee",
+    "text": "Lose the key, and the money is still there. You just can't touch it.",
+    "shot": "fence_react",
+    "who": "other"
+   },
+   {
+    "beat": "yousee",
+    "text": "That's why people keep backup copies of their keys somewhere safe.",
+    "shot": "cash",
+    "who": "hero",
+    "mood": "tired"
+   },
+   {
+    "beat": "payoff",
+    "text": "As far as we know, his ^8,000 coins are still buried in Newport.",
+    "shot": "end",
+    "mood": "sad",
+    "cards": [
+     {
+      "label": "HE MINED",
+      "value": "8,000 BTC",
+      "color": "gold"
+     },
+     {
+      "label": "HE SAYS",
+      "value": "£600M+",
+      "color": "red"
+     }
+    ]
+   }
+  ],
+  "math": [],
+  "facts": [
+   {
+    "claim": "Howells mined 8,000 Bitcoin in early 2009 after first running the software at his home in Newport, South Wales",
+    "source": "https://www.bailii.org/ew/cases/EWHC/Ch/2025/22.html",
+    "quote": "On 15 February 2009 the claimant ran Bitcoin software for the first time at his home in Newport, South Wales. In early 2009 he was able to mine 8,000 Bitcoin"
+   },
+   {
+    "claim": "In August 2013 the hard drive with the private key was deposited in error at Docksway Landfill, Newport; he says the coins are worth over £600 million",
+    "source": "https://www.bailii.org/ew/cases/EWHC/Ch/2025/22.html",
+    "quote": "in August 2013 a hard drive containing the private key to his Bitcoin was deposited in error at Docksway Landfill Site, Newport, which is owned and operated by the defendant, Newport City Council. He says that his Bitcoin are now worth in excess of £600 million"
+   },
+   {
+    "claim": "In Oct-Nov 2013 his holding rose to about £9 million",
+    "source": "https://www.bailii.org/ew/cases/EWHC/Ch/2025/22.html",
+    "quote": "In October and November 2013 the value of Bitcoin rose sharply and the claimant's holding increased in value to approximately £9 million."
+   },
+   {
+    "claim": "He met the council on 25 November 2013 about access to the drive",
+    "source": "https://www.bailii.org/ew/cases/EWHC/Ch/2025/22.html",
+    "quote": "The claimant first met with a local representative of the defendant (Mr Gwyn Jones, the Operations Manager) on 25 November 2013 to discuss the question of access to the Hard Drive."
+   },
+   {
+    "claim": "He offered the city 10% of the value recovered",
+    "source": "https://www.bailii.org/ew/cases/EWHC/Ch/2025/22.html",
+    "quote": "his offer to give to the city of Newport 10% of the value he realises from his Bitcoin in the event that he recovers the Hard Drive and the private key"
+   },
+   {
+    "claim": "On 9 January 2025 the High Court gave summary judgment for the council",
+    "source": "https://www.bailii.org/ew/cases/EWHC/Ch/2025/22.html",
+    "quote": "Howells v Newport City Council [2025] EWHC 22 (Ch) (09 January 2025) ... it is open to me to strike out the claim under CPR Part 3 or to give summary judgment for the defendant under CPR Part 24. The latter course seems preferable."
+   }
+  ],
+  "description": "In 2013 a hard drive holding the private key to James Howells' 8,000 Bitcoin went to a Newport landfill by mistake. He spent over a decade trying to get it back, until the High Court ruled for the council in January 2025.",
+  "tags": [
+   "bitcoin",
+   "james howells",
+   "lost bitcoin",
+   "landfill",
+   "crypto",
+   "money story",
+   "backups",
+   "shorts"
+  ],
+  "verified": false,
+  "review_note": "Format-2 pilot (2026-12-07): facts/sources unchanged from the verified v1; awaiting render review.",
+  "format": 2
+ }
+]

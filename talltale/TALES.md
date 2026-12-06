@@ -82,3 +82,31 @@ bank clerk, lottery office, pizza shop owner, casino... the set's sign says whic
 - sign: up to 14 chars CAPS; counter: up to 10 chars; poster: two short words, the first may start with "!"
   (red); wall: a dark hex colour.
 - title: at most 55 characters including one emoji at the end, curiosity-first, a real number in it.
+
+---
+
+# Format 2: the six-beat story (~60 s)  — `"format": 2`
+
+Why: our analytics (Dec 7, 2026) showed viewers stay for the hook (~5 s) and then half of them leave in seconds
+6-13, during a slow setup. The viral true-story Shorts (e.g. Ricks Clips) run ~60 s with a fixed six-beat
+structure. Format 2 copies the STRUCTURE (never another channel's stories or look).
+
+Format-2 rewrites live in `data/tales/tales_v2.json`; an entry there replaces the tales.json tale with the same
+id. Keep `"verified": false` until a test render was reviewed, then set it to true.
+
+- 13-20 lines, 160-220 words, each line at most 16 words. Voice speed 1.12 (~3.2 words/s), no music.
+- Every line has `"beat"`, in this order:
+  | beat | lines | what |
+  |---|---|---|
+  | hook | exactly 1 (line 0) | something strange, the REASON hidden ("When this janitor died, his town learned his secret.") |
+  | setup | 1-3 | who, where, one exact number |
+  | mocker | 1-2, must appear by line 3 | someone doubts/laughs (banker_laugh, fence_react) — keep the narration factual |
+  | twist | 3+ | it gets stranger, each line a new fact |
+  | yousee | 1-3, one starts "You see," | the trick explained with an everyday example |
+  | payoff | the last line | the BIGGEST reveal, shot "end" with 2 cards. No lesson, no "subscribe": it just ends and loops |
+- Mocker lines may sit between setup lines; all other beats keep the order above.
+- No "Lesson:" lines and no calls to subscribe (the checker refuses them).
+- Shots: same table as above; at least 8 different shots, "end" only on the last line, max 9 cards.
+- Title: curiosity-first, the answer hidden ("Why Pepsi Got Sued Over a Fighter Jet"). A number is optional.
+- The engine adds a hard punch-in half way through every line longer than 2.4 s (picture changes ~every 2 s).
+- Facts: every claim still needs a source quote in "facts"; write "about"/"over" when sources round.
