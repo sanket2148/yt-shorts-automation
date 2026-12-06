@@ -206,8 +206,11 @@ export function buildTale(E, script) {
   B.forEach((b, i) => {
     const make = SHOT[b.shot]; if (!make) throw new Error(`tale line ${i}: unknown shot "${b.shot}"`);
     const st = cut(i), h = hit(i), s = make(i, b, st, h);
-    const len = Le(i) - L(i), punch = V2 && b.shot !== 'end' && len > 2.4 ? L(i) + len * 0.5 : null;
-    const draw = punch == null ? s.draw : (lt, d, t, blit) => { ZOOM = t >= punch ? 0.8 : 1; s.draw(lt, d, t, blit); ZOOM = 1; };
+    // punch-in only where one face fills the frame (review of the first pilot: two-shots and the pan lost people
+    // at the frame edge, and a tight banker zoom pushed his head under the card)
+    const PUNCH = { home: 0.82, home2: 0.82, cash: 0.85, banker: 0.9, banker_laugh: 0.88, banker_sad: 0.88, counter: 0.9, counter_stack: 0.9 };
+    const len = Le(i) - L(i), zf = PUNCH[b.shot], punch = V2 && zf && len > 2.4 ? L(i) + len * 0.5 : null;
+    const draw = punch == null ? s.draw : (lt, d, t, blit) => { ZOOM = t >= punch ? zf : 1; s.draw(lt, d, t, blit); ZOOM = 1; };
     add({ id: 'T' + i, at: st, note: s.note + (b.card ? ' · card: ' + b.card.label : '') + (punch == null ? '' : ' · punch-in'), draw });
     s.sfx();
     if (punch != null) cue(punch, 'whoosh', { gain: 0.35 });
