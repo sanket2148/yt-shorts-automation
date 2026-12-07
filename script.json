@@ -1,0 +1,207 @@
+{
+ "title": "Why a Janitor's Will Shocked His Whole Town 🧹",
+ "voice": "f5-clone",
+ "lead": 0.05,
+ "outro": 0.12,
+ "music": "none",
+ "sources": [
+  "https://www.cnbc.com/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html",
+  "https://www.cnbc.com/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html",
+  "https://www.cnbc.com/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html",
+  "https://www.nbcnews.com/news/us-news/vermont-ex-janitor-bequeaths-secret-millions-library-hospital-n301396",
+  "https://www.cnbc.com/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html",
+  "https://www.cnbc.com/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html",
+  "https://www.nbcnews.com/news/us-news/vermont-ex-janitor-bequeaths-secret-millions-library-hospital-n301396"
+ ],
+ "lines": [
+  {
+   "text": "When this Vermont janitor died at ninety two, his whole town learned his secret.",
+   "caps": "When | this | Vermont | janitor | died | at | ninety@92, | his whole | town | learned | his secret."
+  },
+  {
+   "text": "Ronald Read worked at a gas station, then as a janitor at JCPenney.",
+   "caps": "Ronald | Read | worked | at a | gas | station, | then | as | a janitor | at JCPenney."
+  },
+  {
+   "text": "He held his coat together with safety pins. Nobody guessed he had money.",
+   "caps": "He held | his coat | together | with | safety | pins. | Nobody | guessed | he had | money."
+  },
+  {
+   "text": "He drove a second hand Toyota and parked far away to save a few coins.",
+   "caps": "He drove | a second | hand | Toyota | and parked | far | away | to save | a few | coins."
+  },
+  {
+   "text": "But quietly, he was doing something nobody at work knew about.",
+   "caps": "But quietly, | he was | doing | something | nobody | at work | knew | about."
+  },
+  {
+   "text": "He was buying stocks in solid companies and holding them for the long haul.",
+   "caps": "He was | buying | stocks | in solid | companies | and holding | them | for the | long | haul."
+  },
+  {
+   "text": "Year after year, the pile grew, and he kept living like a man with nothing.",
+   "caps": "Year | after | year, | the pile | grew, | and he | kept | living | like | a man | with | nothing."
+  },
+  {
+   "text": "When he died in twenty fourteen, he owned at least ninety five different stocks.",
+   "caps": "When | he died | in | twenty@2014, | he owned | at least | ninety@95 | different | stocks.",
+   "hit": "ninety"
+  },
+  {
+   "text": "Then his will was read, and his town got the surprise of a lifetime.",
+   "caps": "Then | his will | was read, | and his | town | got | the surprise | of a | lifetime."
+  },
+  {
+   "text": "He left four point eight million dollars to the local hospital.",
+   "caps": "He left | four@$4.8 million | to the | local | hospital.",
+   "hit": "four"
+  },
+  {
+   "text": "And one point two million dollars to the town library.",
+   "caps": "And | one@$1.2 million | to the | town | library.",
+   "hit": "one"
+  },
+  {
+   "text": "You see, he didn't need a big salary. He needed time and patience.",
+   "caps": "You | see, | he didn't | need | a big | salary. | He needed | time | and | patience."
+  },
+  {
+   "text": "Money left in good companies can keep growing, year after year, for decades.",
+   "caps": "Money | left | in good | companies | can | keep | growing, | year | after | year, | for decades."
+  },
+  {
+   "text": "Every dollar he didn't spend on a new coat had decades to grow.",
+   "caps": "Every | dollar | he didn't | spend | on a | new | coat | had | decades | to grow."
+  },
+  {
+   "text": "In total, the man in the pinned coat had quietly built about eight million dollars.",
+   "caps": "In total, | the man | in the | pinned | coat | had | quietly | built | about | eight@$8 million.",
+   "hit": "eight"
+  }
+ ],
+ "story": {
+  "kind": "tale",
+  "format": 2,
+  "hero": "oldman",
+  "other": "woman",
+  "set": {
+   "sign": "TOWN BANK",
+   "counter": "TELLER",
+   "poster": [
+    "!SAVE",
+    "MORE"
+   ],
+   "wall": "#2E4A3A"
+  },
+  "lines": [
+   {
+    "shot": "home",
+    "who": "hero",
+    "mood": "sly",
+    "beat": "hook"
+   },
+   {
+    "shot": "home2",
+    "who": "hero",
+    "mood": "neutral",
+    "beat": "setup"
+   },
+   {
+    "shot": "fence_react",
+    "who": "other",
+    "beat": "mocker"
+   },
+   {
+    "shot": "banker_laugh",
+    "beat": "mocker"
+   },
+   {
+    "shot": "counter",
+    "mood": "sly",
+    "prop": "paper:STOCKS",
+    "beat": "twist"
+   },
+   {
+    "shot": "banker",
+    "mood": "shock",
+    "beat": "twist"
+   },
+   {
+    "shot": "home",
+    "who": "hero",
+    "mood": "smug",
+    "beat": "twist"
+   },
+   {
+    "shot": "counter_stack",
+    "who": "hero",
+    "card": {
+     "label": "STOCKS HE OWNED",
+     "value": "95+",
+     "color": "gold"
+    },
+    "beat": "twist"
+   },
+   {
+    "shot": "home2",
+    "who": "other",
+    "mood": "shock",
+    "beat": "twist"
+   },
+   {
+    "shot": "fence_react",
+    "who": "other",
+    "card": {
+     "label": "TO THE HOSPITAL",
+     "value": "$4.8M",
+     "color": "green"
+    },
+    "beat": "twist"
+   },
+   {
+    "shot": "banker",
+    "mood": "worried",
+    "card": {
+     "label": "TO THE LIBRARY",
+     "value": "$1.2M",
+     "color": "green"
+    },
+    "beat": "twist"
+   },
+   {
+    "shot": "cash",
+    "who": "hero",
+    "mood": "proud",
+    "beat": "yousee"
+   },
+   {
+    "shot": "home",
+    "who": "hero",
+    "mood": "happy",
+    "beat": "yousee"
+   },
+   {
+    "shot": "pan",
+    "prop": "cash",
+    "beat": "yousee"
+   },
+   {
+    "shot": "end",
+    "mood": "proud",
+    "cards": [
+     {
+      "label": "GAVE AWAY",
+      "value": "$6M",
+      "color": "green"
+     },
+     {
+      "label": "HIS FORTUNE",
+      "value": "$8M",
+      "color": "gold"
+     }
+    ],
+    "beat": "payoff"
+   }
+  ]
+ }
+}
