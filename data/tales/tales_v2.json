@@ -602,5 +602,1124 @@
   "verified": false,
   "review_note": "Format-2 pilot (2026-12-07): facts/sources unchanged from the verified v1; awaiting render review.",
   "format": 2
+ },
+ {
+  "id": "grace_groner_180",
+  "title": "Why a College Got $7 Million From a Secretary 📈",
+  "hero": "oldwoman",
+  "other": "woman",
+  "set": {
+   "sign": "LAKE BANK",
+   "counter": "SHARES",
+   "poster": [
+    "!HOLD",
+    "FOREVER"
+   ],
+   "wall": "#3A2E4A"
+  },
+  "lines": [
+   {
+    "beat": "hook",
+    "text": "A secretary who walked everywhere left her old college a gift nobody expected.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "sly"
+   },
+   {
+    "beat": "setup",
+    "text": "Grace Groner worked as a secretary at Abbott Laboratories for ^43 years.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "neutral",
+    "card": {
+     "label": "YEARS AT WORK",
+     "value": "43",
+     "color": "gold"
+    }
+   },
+   {
+    "beat": "mocker",
+    "text": "She shopped at rummage sales and walked instead of buying a car.",
+    "shot": "banker_laugh"
+   },
+   {
+    "beat": "setup",
+    "text": "She lived in a one-bedroom house in Lake Forest, Illinois.",
+    "shot": "fence"
+   },
+   {
+    "beat": "twist",
+    "text": "But back in 1935, she made one small purchase that changed everything.",
+    "shot": "counter",
+    "prop": "paper:STOCK",
+    "mood": "sly"
+   },
+   {
+    "beat": "twist",
+    "text": "She bought ^$180 of stock.",
+    "shot": "banker",
+    "mood": "shock",
+    "card": {
+     "label": "IN 1935",
+     "value": "$180",
+     "color": "gold"
+    }
+   },
+   {
+    "beat": "twist",
+    "text": "She never cashed out. She kept reinvesting what it earned, year after year.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "smug"
+   },
+   {
+    "beat": "twist",
+    "text": "Decade after decade, that one small purchase kept quietly growing.",
+    "shot": "pan",
+    "prop": "cash"
+   },
+   {
+    "beat": "twist",
+    "text": "She died in 2010 at age ^100, and her will surprised everyone.",
+    "shot": "fence_react",
+    "who": "other",
+    "card": {
+     "label": "SHE LIVED TO",
+     "value": "100",
+     "color": "gold"
+    }
+   },
+   {
+    "beat": "twist",
+    "text": "It went to Lake Forest College, the school she once attended.",
+    "shot": "home2",
+    "who": "other",
+    "mood": "shock"
+   },
+   {
+    "beat": "yousee",
+    "text": "You see, she didn't need lots of stocks. She needed to leave one alone.",
+    "shot": "cash",
+    "who": "hero",
+    "mood": "proud"
+   },
+   {
+    "beat": "yousee",
+    "text": "Every payout bought more shares, and those new shares paid out too.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "happy"
+   },
+   {
+    "beat": "yousee",
+    "text": "That is what $180 can do when nobody touches it for ^75 years.",
+    "shot": "banker",
+    "mood": "smug",
+    "card": {
+     "label": "YEARS HELD",
+     "value": "75",
+     "color": "gold"
+    }
+   },
+   {
+    "beat": "payoff",
+    "text": "The secretary who walked everywhere had turned ^$180 into about $7 million.",
+    "shot": "end",
+    "mood": "proud",
+    "cards": [
+     {
+      "label": "SHE BOUGHT",
+      "value": "$180",
+      "color": "red"
+     },
+     {
+      "label": "SHE LEFT",
+      "value": "$7M",
+      "color": "gold"
+     }
+    ]
+   }
+  ],
+  "math": [
+   {
+    "what": "Years from her 1935 purchase to her death in 2010",
+    "expr": "2010-1935",
+    "shown": "75 years"
+   }
+  ],
+  "facts": [
+   {
+    "claim": "Her wealth came from a $180 stock purchase in 1935",
+    "source": "https://www.nbcnews.com/news/amp/wbna35729174",
+    "quote": "The source of her wealth, it turns out, emanates from $180 stock purchase she made in 1935."
+   },
+   {
+    "claim": "She was a secretary at Abbott Laboratories for 43 years",
+    "source": "https://www.nbcnews.com/news/amp/wbna35729174",
+    "quote": "worked for Abbott Laboratories as a secretary for 43 years"
+   },
+   {
+    "claim": "She lived in a one-bedroom house in Lake Forest",
+    "source": "https://www.nbcnews.com/news/amp/wbna35729174",
+    "quote": "She lived in a one-bedroom house in Lake Forest."
+   },
+   {
+    "claim": "She shopped at rummage sales and walked instead of buying a car",
+    "source": "https://www.nbcnews.com/news/amp/wbna35729174",
+    "quote": "She shopped for clothes at rummage sales and walked places instead of buying a car."
+   },
+   {
+    "claim": "She reinvested her earnings",
+    "source": "https://www.nbcnews.com/news/amp/wbna35729174",
+    "quote": "She consistently reinvested her earnings and grew the purchase into a $7 million fortune."
+   },
+   {
+    "claim": "She died in January 2010 at age 100 and left about $7 million to Lake Forest College",
+    "source": "https://www.philanthropy.com/news/former-secretary-leaves-7-million-to-her-illinois-alma-mater/",
+    "quote": "approximately $7-million bequest ... She died in January at age 100."
+   },
+   {
+    "claim": "Lake Forest College was her alma mater",
+    "source": "https://www.nbcnews.com/news/amp/wbna35729174",
+    "quote": "left $7 million to Lake Forest College, her alma mater"
+   }
+  ],
+  "description": "In 1935, Abbott Laboratories secretary Grace Groner spent $180 on company stock and never sold. She lived simply in a one-bedroom house, and when she died at 100 she left about $7 million to Lake Forest College.",
+  "tags": [
+   "grace groner",
+   "abbott stock",
+   "buy and hold",
+   "compound interest",
+   "secret millionaire",
+   "money story",
+   "investing",
+   "dividends"
+  ],
+  "verified": false,
+  "review_note": "Format-2 rewrite (2026-12-07): facts/sources unchanged from the verified v1; awaiting format sign-off.",
+  "format": 2
+ },
+ {
+  "id": "apple_wayne_800",
+  "title": "Why Apple's Third Founder Isn't a Billionaire 🍎",
+  "hero": "oldman",
+  "other": "geek",
+  "set": {
+   "sign": "GARAGE CO.",
+   "counter": "CONTRACTS",
+   "poster": [
+    "!10%",
+    "STAKE"
+   ],
+   "wall": "#2E3A5A"
+  },
+  "lines": [
+   {
+    "beat": "hook",
+    "text": "Apple had three founders. Most people only know two of them.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "sly"
+   },
+   {
+    "beat": "setup",
+    "text": "In 1976, Ronald Wayne, then 41, started Apple with Steve Jobs and Steve Wozniak.",
+    "shot": "fence"
+   },
+   {
+    "beat": "setup",
+    "text": "He typed up the partnership papers. Jobs and Wozniak got 45% each.",
+    "shot": "counter",
+    "prop": "paper:DEAL",
+    "mood": "proud"
+   },
+   {
+    "beat": "mocker",
+    "text": "Wayne got ^10%, but he worried he'd be personally liable for company debts.",
+    "shot": "banker_laugh",
+    "card": {
+     "label": "HIS STAKE",
+     "value": "10%",
+     "color": "gold"
+    }
+   },
+   {
+    "beat": "twist",
+    "text": "So just twelve days after Apple began, he walked away.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "worried"
+   },
+   {
+    "beat": "twist",
+    "text": "He cashed out his stake for just ^$800.",
+    "shot": "banker",
+    "mood": "sly",
+    "card": {
+     "label": "HE SOLD FOR",
+     "value": "$800",
+     "color": "red"
+    }
+   },
+   {
+    "beat": "twist",
+    "text": "Months later, a letter offered ^$1,500 to give up every claim. He signed.",
+    "shot": "counter_stack",
+    "who": "hero",
+    "card": {
+     "label": "TO SIGN AWAY",
+     "value": "$1,500",
+     "color": "red"
+    }
+   },
+   {
+    "beat": "twist",
+    "text": "He even sold his own copy of the contract for $500.",
+    "shot": "pan",
+    "prop": "paper:DEAL"
+   },
+   {
+    "beat": "twist",
+    "text": "In 2011, that same paper sold at auction for ^$1.6 million.",
+    "shot": "fence_react",
+    "who": "other",
+    "card": {
+     "label": "THE CONTRACT",
+     "value": "$1.6M",
+     "color": "gold"
+    }
+   },
+   {
+    "beat": "twist",
+    "text": "Meanwhile, Apple grew into one of the biggest companies on Earth.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "shock"
+   },
+   {
+    "beat": "yousee",
+    "text": "You see, a small slice of a tiny startup looks small, until the company grows.",
+    "shot": "cash",
+    "who": "other",
+    "mood": "smug"
+   },
+   {
+    "beat": "yousee",
+    "text": "Sell early, and you give up every dollar of growth that comes after.",
+    "shot": "banker_sad"
+   },
+   {
+    "beat": "yousee",
+    "text": "Wayne says his reasons were sound, and he still says so today.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "neutral"
+   },
+   {
+    "beat": "payoff",
+    "text": "By 2016, his ^10% would have been worth almost $60 billion.",
+    "shot": "end",
+    "mood": "dizzy",
+    "cards": [
+     {
+      "label": "HE SOLD FOR",
+      "value": "$800",
+      "color": "red"
+     },
+     {
+      "label": "10% IN 2016",
+      "value": "$60B",
+      "color": "gold"
+     }
+    ]
+   }
+  ],
+  "math": [],
+  "facts": [
+   {
+    "claim": "Wayne was given a 10% stake and cashed out 12 days after Apple's inception for $800",
+    "source": "https://fortune.com/article/apple-cofounder-sold-10-percent-stake-for-800-dollars-would-be-worth-400-billion-today/",
+    "quote": "was originally given a 10% stake in the now $4 trillion computer company. He cashed out just 12 days after Apple’s inception for $800"
+   },
+   {
+    "claim": "The sale happened in 1976",
+    "source": "https://fortune.com/article/apple-cofounder-sold-10-percent-stake-for-800-dollars-would-be-worth-400-billion-today/",
+    "quote": "Apple cofounder Ronald Wayne sold his 10% stake for $800 in 1976"
+   },
+   {
+    "claim": "Wayne was 41; Jobs and Wozniak got 45% each and Wayne 10%; he typed up the documents",
+    "source": "https://www.bbc.com/news/technology-35940300",
+    "quote": "When he was 41, he worked at Atari. ... Wayne typed up the documents there and then, on an IBM typewriter ... Jobs and Wozniak got 45% each, and Wayne had 10%"
+   },
+   {
+    "claim": "Twelve days later he left, fearing personal liability for debts",
+    "source": "https://www.bbc.com/news/technology-35940300",
+    "quote": "Twelve days later Wayne removed himself from the contract. ... \"If the company goes poof, we are individually liable for the debts,\" Wayne explained."
+   },
+   {
+    "claim": "Months later a letter offered $1,500 to sign away all interest",
+    "source": "https://www.bbc.com/news/technology-35940300",
+    "quote": "Months after severing formal ties with Apple, Wayne received a letter. ... In return he was given $1,500."
+   },
+   {
+    "claim": "In 2016 a 10% share of Apple would be worth almost $60bn",
+    "source": "https://www.bbc.com/news/technology-35940300",
+    "quote": "Today, a 10% share of Apple would be worth almost $60bn."
+   },
+   {
+    "claim": "He sold his copy of the contract for $500; it fetched $1.6m at auction in 2011",
+    "source": "https://www.bbc.com/news/technology-35940300",
+    "quote": "selling his copy of the original signed contract, for $500. In 2011, that same document fetched $1.6m at auction."
+   },
+   {
+    "claim": "He says his reasons are still sound",
+    "source": "https://www.bbc.com/news/technology-35940300",
+    "quote": "\"For very excellent reasons that are still sound to me today,\" he said"
+   }
+  ],
+  "description": "Ronald Wayne co-founded Apple in 1976 with a 10% stake, then walked away 12 days later for $800, plus $1,500 later to give up any claim. By 2016 that 10% would have been worth almost $60 billion.",
+  "tags": [
+   "apple",
+   "ronald wayne",
+   "steve jobs",
+   "startup equity",
+   "money story",
+   "investing",
+   "opportunity cost",
+   "shorts"
+  ],
+  "verified": false,
+  "review_note": "Format-2 rewrite (2026-12-07): facts/sources unchanged from the verified v1; awaiting format sign-off.",
+  "format": 2
+ },
+ {
+  "id": "sylvia_bloom_secretary",
+  "title": "The Secretary Who Copied Her Bosses' Stocks 🗽",
+  "hero": "oldwoman",
+  "other": "man",
+  "set": {
+   "sign": "CITY BANK",
+   "counter": "ORDERS",
+   "poster": [
+    "!COPY",
+    "THE BOSS"
+   ],
+   "wall": "#2E3A4A"
+  },
+  "lines": [
+   {
+    "beat": "hook",
+    "text": "For decades, a secretary quietly copied her bosses' stock trades.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "sly"
+   },
+   {
+    "beat": "setup",
+    "text": "Sylvia Bloom joined the New York law firm Cleary Gottlieb in 1947.",
+    "shot": "fence"
+   },
+   {
+    "beat": "mocker",
+    "text": "She still took the subway to work, even at age 96.",
+    "shot": "banker_laugh"
+   },
+   {
+    "beat": "setup",
+    "text": "She worked there for ^67 years as a legal secretary.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "proud",
+    "card": {
+     "label": "YEARS AT WORK",
+     "value": "67",
+     "color": "gold"
+    }
+   },
+   {
+    "beat": "twist",
+    "text": "When her bosses bought a stock, she placed the order for them.",
+    "shot": "counter",
+    "prop": "paper:ORDER",
+    "mood": "neutral"
+   },
+   {
+    "beat": "twist",
+    "text": "Then she bought the same stock for herself, just in a smaller amount.",
+    "shot": "banker",
+    "mood": "sly"
+   },
+   {
+    "beat": "twist",
+    "text": "She was on a secretary's salary, so her buys were small.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "smug"
+   },
+   {
+    "beat": "twist",
+    "text": "But year after year, those small buys kept quietly growing.",
+    "shot": "pan",
+    "prop": "cash"
+   },
+   {
+    "beat": "twist",
+    "text": "She died in 2016, and her will revealed a hidden fortune.",
+    "shot": "fence_react",
+    "who": "other"
+   },
+   {
+    "beat": "twist",
+    "text": "One charity, Henry Street Settlement, received ^$6.24 million for scholarships.",
+    "shot": "counter_stack",
+    "who": "hero",
+    "card": {
+     "label": "ONE CHARITY GOT",
+     "value": "$6.24M",
+     "color": "green"
+    }
+   },
+   {
+    "beat": "yousee",
+    "text": "You see, she didn't need a big salary. She needed small buys and time.",
+    "shot": "cash",
+    "who": "hero",
+    "mood": "proud"
+   },
+   {
+    "beat": "yousee",
+    "text": "Every small purchase had decades to grow before anyone saw it.",
+    "shot": "banker_sad"
+   },
+   {
+    "beat": "yousee",
+    "text": "Now that money helps pay for students' scholarships.",
+    "shot": "home2",
+    "who": "other",
+    "mood": "happy"
+   },
+   {
+    "beat": "payoff",
+    "text": "In total, the secretary who rode the subway gave away ^$8.2 million.",
+    "shot": "end",
+    "mood": "proud",
+    "cards": [
+     {
+      "label": "ONE CHARITY",
+      "value": "$6.24M",
+      "color": "green"
+     },
+     {
+      "label": "IN TOTAL",
+      "value": "$8.2M",
+      "color": "gold"
+     }
+    ]
+   }
+  ],
+  "math": [],
+  "facts": [
+   {
+    "claim": "Sylvia Bloom's donations total $8.2 million, to be used for scholarships",
+    "source": "https://forward.com/news/400551/sylvia-bloom-henry-street-settlement-hunter-college-millions-donated/",
+    "quote": "Her donations, which altogether total $8.2 million, are intended to be used to finance scholarships."
+   },
+   {
+    "claim": "She joined Cleary Gottlieb in 1947",
+    "source": "https://www.cbsnews.com/newyork/news/legal-secretary-amasses-9-million-fortune-gives-most-of-it-to-students/",
+    "quote": "In 1947, she joined the firm of Cleary Gottlieb Steen & Hamilton."
+   },
+   {
+    "claim": "She was a legal secretary for 67 years",
+    "source": "https://forward.com/news/400551/sylvia-bloom-henry-street-settlement-hunter-college-millions-donated/",
+    "quote": "She was a legal secretary for 67 years."
+   },
+   {
+    "claim": "She took the subway to work, including at 96",
+    "source": "https://www.cbsnews.com/newyork/news/legal-secretary-amasses-9-million-fortune-gives-most-of-it-to-students/",
+    "quote": "trudging out of the subway toward work in the middle of a fierce snowstorm when she was 96"
+   },
+   {
+    "claim": "She placed stock orders for her bosses, then bought the same stock in smaller amounts",
+    "source": "https://forward.com/news/400551/sylvia-bloom-henry-street-settlement-hunter-college-millions-donated/",
+    "quote": "and then buy the same stock for herself, but in a smaller amount because she was on a secretary's salary."
+   },
+   {
+    "claim": "She died in 2016",
+    "source": "https://www.cbsnews.com/newyork/news/legal-secretary-amasses-9-million-fortune-gives-most-of-it-to-students/",
+    "quote": "died not long after, in 2016"
+   },
+   {
+    "claim": "Henry Street Settlement received $6.24 million",
+    "source": "https://forward.com/news/400551/sylvia-bloom-henry-street-settlement-hunter-college-millions-donated/",
+    "quote": "Henry Street Settlement, at which Bloom's niece and estate executor Jane Lockshin is treasurer of the board, received $6.24 million."
+   }
+  ],
+  "description": "Sylvia Bloom spent 67 years as a legal secretary in New York and rode the subway to work into her 90s. By copying her bosses' stock picks in small amounts, she built a fortune and left $8.2 million for scholarships.",
+  "tags": [
+   "sylvia bloom",
+   "secret millionaire",
+   "legal secretary",
+   "stock investing",
+   "compound interest",
+   "money story",
+   "philanthropy",
+   "scholarships"
+  ],
+  "verified": false,
+  "review_note": "Format-2 rewrite (2026-12-07): facts/sources unchanged from the verified v1; awaiting format sign-off.",
+  "format": 2
+ },
+ {
+  "id": "pudding_miles",
+  "title": "Why a Man Bought 12,560 Cups of Pudding 🍮",
+  "hero": "geek",
+  "other": "man",
+  "set": {
+   "sign": "SUPERMARKET",
+   "counter": "CHECKOUT",
+   "poster": [
+    "!SALE",
+    "PUDDING"
+   ],
+   "wall": "#5A3A1E"
+  },
+  "lines": [
+   {
+    "beat": "hook",
+    "text": "A man bought 12,560 cups of pudding, then gave most of them away.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "sly"
+   },
+   {
+    "beat": "setup",
+    "text": "In 1999, David Phillips, a civil engineer, spotted a Healthy Choice promotion.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "neutral"
+   },
+   {
+    "beat": "setup",
+    "text": "The deal: mail in bar codes, and get free airline miles.",
+    "shot": "banker",
+    "mood": "sly"
+   },
+   {
+    "beat": "mocker",
+    "text": "Buying that much pudding sounds crazy. Most people would call it a waste.",
+    "shot": "fence_react",
+    "who": "other"
+   },
+   {
+    "beat": "twist",
+    "text": "But he had found the pudding cups for just ^25 cents each.",
+    "shot": "counter_stack",
+    "who": "hero",
+    "card": {
+     "label": "PER CUP",
+     "value": "25 CENTS",
+     "color": "green"
+    }
+   },
+   {
+    "beat": "twist",
+    "text": "So he snapped up 12,560 cups, for about $3,140 in total.",
+    "shot": "counter",
+    "prop": "parcels",
+    "mood": "smug"
+   },
+   {
+    "beat": "twist",
+    "text": "He gave most of the pudding to food banks.",
+    "shot": "fence"
+   },
+   {
+    "beat": "twist",
+    "text": "Then he mailed in the bar codes.",
+    "shot": "pan",
+    "prop": "letters"
+   },
+   {
+    "beat": "twist",
+    "text": "He banked ^1.25 million airline miles.",
+    "shot": "banker",
+    "mood": "shock",
+    "card": {
+     "label": "MILES",
+     "value": "1.25M",
+     "color": "gold"
+    }
+   },
+   {
+    "beat": "yousee",
+    "text": "You see, the promotion paid out for bar codes, not for how much you spent.",
+    "shot": "cash",
+    "who": "hero",
+    "mood": "proud"
+   },
+   {
+    "beat": "yousee",
+    "text": "Cheap pudding meant cheap bar codes, and cheap bar codes meant cheap miles.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "happy"
+   },
+   {
+    "beat": "yousee",
+    "text": "Lots of people skip the fine print. He did the math instead.",
+    "shot": "banker_laugh"
+   },
+   {
+    "beat": "yousee",
+    "text": "He valued the miles at about ^$50,000, while the pudding cost him $3,140.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "joy",
+    "card": {
+     "label": "MILES WORTH",
+     "value": "$50,000",
+     "color": "gold"
+    }
+   },
+   {
+    "beat": "payoff",
+    "text": "That's about ^16 times what he paid, all from reading the rules.",
+    "shot": "end",
+    "mood": "happy",
+    "cards": [
+     {
+      "label": "PUDDING COST",
+      "value": "$3,140",
+      "color": "red"
+     },
+     {
+      "label": "MILES WORTH",
+      "value": "16X",
+      "color": "gold"
+     }
+    ]
+   }
+  ],
+  "math": [
+   {
+    "what": "12,560 cups at 25 cents each",
+    "expr": "12560*0.25",
+    "shown": "$3,140"
+   },
+   {
+    "what": "Estimated value of miles divided by pudding cost",
+    "expr": "round(50000/3140)",
+    "shown": "16"
+   }
+  ],
+  "facts": [
+   {
+    "claim": "He turned $3,140 of pudding into 1.25 million airline miles",
+    "source": "https://www.ucdavis.edu/news/pudding-guy-asks-who-wants-be-mileage-millionaire",
+    "quote": "parlaying $3,140 worth of chocolate fudge into 1.25 million airline miles"
+   },
+   {
+    "claim": "It was the promotion's own offer: send bar codes, get miles (legal)",
+    "source": "https://www.ucdavis.edu/news/pudding-guy-asks-who-wants-be-mileage-millionaire",
+    "quote": "Phillips discovered a Healthy Choice promotion inviting people to send in bar codes"
+   },
+   {
+    "claim": "The pudding deal was in 1999 and Phillips is a civil engineer",
+    "source": "https://www.ucdavis.edu/news/pudding-guy-asks-who-wants-be-mileage-millionaire",
+    "quote": "Phillips, a civil engineer, works for Meyer as director of Utilities."
+   },
+   {
+    "claim": "Cups were 25 cents each",
+    "source": "https://www.ucdavis.edu/news/pudding-guy-asks-who-wants-be-mileage-millionaire",
+    "quote": "Subsequently, he came across Healthy Choice pudding cups for 25 cents each at Grocery Outlet."
+   },
+   {
+    "claim": "He bought 12,560 cups, donated most to food banks, banked 1.25 million miles",
+    "source": "https://www.ucdavis.edu/news/pudding-guy-asks-who-wants-be-mileage-millionaire",
+    "quote": "He snapped up 12,560 cups — donating most of them to food banks — and banked his 1.25 million miles"
+   },
+   {
+    "claim": "He valued the miles at about $50,000",
+    "source": "https://www.ucdavis.edu/news/pudding-guy-asks-who-wants-be-mileage-millionaire",
+    "quote": "Phillips estimated the total value of those miles at about $50,000, considering he flew coach most of the time."
+   }
+  ],
+  "description": "In 1999, civil engineer David Phillips noticed a Healthy Choice promotion trading bar codes for airline miles, and pudding cups selling for 25 cents. He bought 12,560 cups for $3,140, gave most to food banks, and legally banked 1.25 million miles.",
+  "tags": [
+   "pudding guy",
+   "airline miles",
+   "loophole",
+   "frequent flyer",
+   "money story",
+   "deal hacking",
+   "true story",
+   "personal finance"
+  ],
+  "verified": false,
+  "review_note": "Format-2 rewrite (2026-12-07): facts/sources unchanged from the verified v1; awaiting format sign-off.",
+  "format": 2
+ },
+ {
+  "id": "blockbuster_netflix_50m",
+  "title": "Why Blockbuster Said No to Netflix 📼",
+  "hero": "man",
+  "other": "man",
+  "set": {
+   "sign": "VIDEO RENTALS",
+   "counter": "RETURNS",
+   "poster": [
+    "!LATE",
+    "FEES"
+   ],
+   "wall": "#1E2A5A"
+  },
+  "lines": [
+   {
+    "beat": "hook",
+    "text": "Blockbuster once had a chance to buy Netflix, and it said no.",
+    "shot": "banker",
+    "mood": "smug"
+   },
+   {
+    "beat": "setup",
+    "text": "In 2000, Netflix was a young DVD rent-by-mail service.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "neutral"
+   },
+   {
+    "beat": "setup",
+    "text": "Customers picked their movies online, and the discs came in the mail.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "happy"
+   },
+   {
+    "beat": "mocker",
+    "text": "And Netflix was losing more money than it was making.",
+    "shot": "banker_laugh"
+   },
+   {
+    "beat": "twist",
+    "text": "Founders Reed Hastings and Marc Randolph sat down with Blockbuster's top executives.",
+    "shot": "fence"
+   },
+   {
+    "beat": "twist",
+    "text": "Their offer: Blockbuster could buy the whole company for ^$50 million.",
+    "shot": "counter_stack",
+    "who": "hero",
+    "card": {
+     "label": "THE OFFER",
+     "value": "$50M",
+     "color": "gold"
+    }
+   },
+   {
+    "beat": "twist",
+    "text": "Blockbuster said no.",
+    "shot": "banker_laugh"
+   },
+   {
+    "beat": "twist",
+    "text": "Its former CEO says there were never serious talks at all.",
+    "shot": "home2",
+    "who": "other",
+    "mood": "sly"
+   },
+   {
+    "beat": "twist",
+    "text": "Netflix kept growing.",
+    "shot": "pan",
+    "prop": "sign:DVD"
+   },
+   {
+    "beat": "twist",
+    "text": "Ten years later, in ^2010, Blockbuster filed for bankruptcy.",
+    "shot": "banker_sad",
+    "card": {
+     "label": "BANKRUPT",
+     "value": "2010",
+     "color": "red"
+    }
+   },
+   {
+    "beat": "twist",
+    "text": "By 2021, Netflix was worth about ^$231 billion.",
+    "shot": "fence_react",
+    "who": "hero",
+    "card": {
+     "label": "NETFLIX 2021",
+     "value": "$231B",
+     "color": "gold"
+    }
+   },
+   {
+    "beat": "yousee",
+    "text": "You see, Netflix was small and losing money. It was easy to wave it off.",
+    "shot": "cash",
+    "who": "hero",
+    "mood": "proud"
+   },
+   {
+    "beat": "yousee",
+    "text": "But a small company that solves a real problem can grow very fast.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "happy"
+   },
+   {
+    "beat": "yousee",
+    "text": "A $50 million price tag can look huge, until the company becomes a giant.",
+    "shot": "banker",
+    "mood": "sad"
+   },
+   {
+    "beat": "payoff",
+    "text": "Netflix ended up worth about ^4,620 times the price Blockbuster passed on.",
+    "shot": "end",
+    "mood": "dizzy",
+    "cards": [
+     {
+      "label": "THE OFFER",
+      "value": "$50M",
+      "color": "red"
+     },
+     {
+      "label": "NETFLIX 2021",
+      "value": "$231B",
+      "color": "gold"
+     }
+    ]
+   }
+  ],
+  "math": [
+   {
+    "what": "Netflix value in March 2021 (~$231 billion, Newsweek) divided by the $50 million asking price in 2000",
+    "expr": "231e9/50e6",
+    "shown": "about 4,620 times"
+   }
+  ],
+  "facts": [
+   {
+    "claim": "In 2000 Netflix's co-founders offered the company to Blockbuster for $50 million and Blockbuster declined; the ex-CEO denies serious talks",
+    "source": "https://www.newsweek.com/fact-check-did-blockbuster-turn-down-chance-buy-netflix-50-million-1575557",
+    "quote": "Both Netflix co-founders document that they offered the company to Blockbuster for $50 million in 2000. Blockbuster declined, though its CEO denies that any serious discussions took place."
+   },
+   {
+    "claim": "Hastings and Randolph met Blockbuster's CEO and top executives",
+    "source": "https://www.newsweek.com/fact-check-did-blockbuster-turn-down-chance-buy-netflix-50-million-1575557",
+    "quote": "Netflix's growth eventually landed Hastings and co-founder Marc Randolph at a table with former Blockbuster CEO John Antioco and other top executives."
+   },
+   {
+    "claim": "Netflix was a rent-by-mail service and was losing money",
+    "source": "https://www.newsweek.com/fact-check-did-blockbuster-turn-down-chance-buy-netflix-50-million-1575557",
+    "quote": "While Netflix was growing its subscriber base, it was losing more than it was making, and the co-founders were eager to sell"
+   },
+   {
+    "claim": "Blockbuster filed for bankruptcy protection on Sept. 23, 2010",
+    "source": "https://www.nbcnews.com/id/wbna39321630",
+    "quote": "Sept. 23, 2010 ... filed for bankruptcy protection and said it plans to keep stores and kiosks open as it reorganizes."
+   },
+   {
+    "claim": "Netflix was worth about $231 billion (Newsweek, March 2021)",
+    "source": "https://www.newsweek.com/fact-check-did-blockbuster-turn-down-chance-buy-netflix-50-million-1575557",
+    "quote": "Netflix is now worth about $231 billion."
+   }
+  ],
+  "description": "In 2000, Netflix's founders offered to sell the company to Blockbuster for $50 million. Blockbuster declined, filed for bankruptcy in 2010, and by 2021 Netflix was worth about $231 billion.",
+  "tags": [
+   "netflix",
+   "blockbuster",
+   "business history",
+   "missed opportunity",
+   "money story",
+   "investing",
+   "disruption",
+   "shorts"
+  ],
+  "verified": false,
+  "review_note": "Format-2 rewrite (2026-12-07): facts/sources unchanged from the verified v1; awaiting format sign-off.",
+  "format": 2
+ },
+ {
+  "id": "anne_scheiber_5000",
+  "title": "The Tax Auditor Nobody Knew Was Rich 💼",
+  "hero": "oldwoman",
+  "other": "woman",
+  "set": {
+   "sign": "STOCK BANK",
+   "counter": "PORTFOLIO",
+   "poster": [
+    "!BUY",
+    "QUALITY"
+   ],
+   "wall": "#4A3A2E"
+  },
+  "lines": [
+   {
+    "beat": "hook",
+    "text": "When this retired tax auditor died at 101, she surprised a whole university.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "sly"
+   },
+   {
+    "beat": "setup",
+    "text": "Anne Scheiber worked as an auditor at the Internal Revenue Service.",
+    "shot": "fence"
+   },
+   {
+    "beat": "mocker",
+    "text": "Her highest yearly salary was just ^$3,150.",
+    "shot": "banker_laugh",
+    "card": {
+     "label": "BEST SALARY",
+     "value": "$3,150",
+     "color": "red"
+    }
+   },
+   {
+    "beat": "setup",
+    "text": "She wrote that her career was held back because she was Jewish and a woman.",
+    "shot": "home2",
+    "who": "hero",
+    "mood": "sad"
+   },
+   {
+    "beat": "twist",
+    "text": "But she had a nest egg of about ^$5,000.",
+    "shot": "banker",
+    "mood": "sly",
+    "card": {
+     "label": "NEST EGG",
+     "value": "$5,000",
+     "color": "gold"
+    }
+   },
+   {
+    "beat": "twist",
+    "text": "She lived in a rent-stabilized apartment and kept buying stocks.",
+    "shot": "counter",
+    "prop": "paper:STOCKS",
+    "mood": "smug"
+   },
+   {
+    "beat": "twist",
+    "text": "Year after year, for about 50 years, she let them grow.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "proud"
+   },
+   {
+    "beat": "twist",
+    "text": "Her portfolio grew to 140 different holdings.",
+    "shot": "pan",
+    "prop": "cash"
+   },
+   {
+    "beat": "twist",
+    "text": "She died in 1995, at age 101.",
+    "shot": "fence_react",
+    "who": "other"
+   },
+   {
+    "beat": "twist",
+    "text": "Then her will was read, and Yeshiva University got a surprise.",
+    "shot": "home2",
+    "who": "other",
+    "mood": "shock"
+   },
+   {
+    "beat": "yousee",
+    "text": "You see, her salary never made her rich. Holding stocks for decades did.",
+    "shot": "cash",
+    "who": "hero",
+    "mood": "proud"
+   },
+   {
+    "beat": "yousee",
+    "text": "Small amounts, left alone for decades, can grow far beyond what you put in.",
+    "shot": "banker_sad"
+   },
+   {
+    "beat": "yousee",
+    "text": "Her gift was meant to help women students, the chance her career never got.",
+    "shot": "home",
+    "who": "hero",
+    "mood": "happy"
+   },
+   {
+    "beat": "payoff",
+    "text": "The auditor who never earned more than $3,150 a year left ^$22 million.",
+    "shot": "end",
+    "mood": "proud",
+    "cards": [
+     {
+      "label": "BEST SALARY",
+      "value": "$3,150",
+      "color": "red"
+     },
+     {
+      "label": "SHE LEFT",
+      "value": "$22M",
+      "color": "gold"
+     }
+    ]
+   }
+  ],
+  "math": [],
+  "facts": [
+   {
+    "claim": "Anne Scheiber spent 50 years building a fortune from a $5,000 nest egg",
+    "source": "https://jweekly.com/1995/12/08/22-million-gift-to-yeshiva-u-sparks-big-fund-raising-effort/",
+    "quote": "spent 50 years quietly amassing a fortune built from a $5,000 nest egg"
+   },
+   {
+    "claim": "She was an IRS auditor whose career was stymied because she was Jewish and a woman",
+    "source": "https://jweekly.com/1995/12/08/22-million-gift-to-yeshiva-u-sparks-big-fund-raising-effort/",
+    "quote": "her career as an auditor at the Internal Revenue Service had been stymied because she was Jewish and a woman"
+   },
+   {
+    "claim": "Her highest salary was $3,150",
+    "source": "https://jweekly.com/1995/12/08/22-million-gift-to-yeshiva-u-sparks-big-fund-raising-effort/",
+    "quote": "Her highest annual salary: $3,150."
+   },
+   {
+    "claim": "She lived in a rent-stabilized apartment",
+    "source": "https://jweekly.com/1995/12/08/22-million-gift-to-yeshiva-u-sparks-big-fund-raising-effort/",
+    "quote": "lived in a rent-stabilized apartment"
+   },
+   {
+    "claim": "Her portfolio held 140 securities",
+    "source": "https://jweekly.com/1995/12/08/22-million-gift-to-yeshiva-u-sparks-big-fund-raising-effort/",
+    "quote": "diversified stock portfolio of 140 securities"
+   },
+   {
+    "claim": "She died in January 1995 at 101 (article dated Dec 1995)",
+    "source": "https://jweekly.com/1995/12/08/22-million-gift-to-yeshiva-u-sparks-big-fund-raising-effort/",
+    "quote": "died last January at 101"
+   },
+   {
+    "claim": "She left a surprise $22 million bequest to Yeshiva University, for scholarships and loans for women students (Stern College and the medical school)",
+    "source": "https://jweekly.com/1995/12/08/22-million-gift-to-yeshiva-u-sparks-big-fund-raising-effort/",
+    "quote": "surprise bequest of $22 million"
+   }
+  ],
+  "description": "Anne Scheiber was an IRS auditor whose top salary was $3,150 a year. Over about 50 years she turned a $5,000 nest egg into a stock portfolio worth about $22 million, which she left to Yeshiva University to help women students.",
+  "tags": [
+   "anne scheiber",
+   "secret millionaire",
+   "buy and hold",
+   "compound interest",
+   "stock market",
+   "money story",
+   "investing",
+   "patience"
+  ],
+  "verified": false,
+  "review_note": "Format-2 rewrite (2026-12-07): facts/sources unchanged from the verified v1; awaiting format sign-off.",
+  "format": 2
  }
 ]
