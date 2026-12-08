@@ -64,5 +64,13 @@
     "hook_number": "$26 MILLION",
     "date": "2026-12-07T09:57:25.416532+00:00",
     "note": "uploaded K3CyGI9dZow (private, public at 2026-12-07T23:00:00Z); ntfy skipped (NTFY_TOPIC secret not set)"
+  },
+  {
+    "theme_id": "tale_aairpass_unlimited",
+    "topic_key": "tale:aairpass_unlimited",
+    "title": "He Paid $350K To Fly First Class Forever ✈️",
+    "hook_number": "$350,000+",
+    "date": "2026-12-08T11:57:42.003979+00:00",
+    "note": "uploaded IH-EZQEg6u4 (private, public at 2026-12-08T23:00:00Z); ntfy skipped (NTFY_TOPIC secret not set)"
   }
 ]
