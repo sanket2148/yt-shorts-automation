@@ -80,5 +80,13 @@
     "hook_number": "$159,682",
     "date": "2026-12-09T12:57:49.570877+00:00",
     "note": "uploaded 6gG96L6WWzU (private, public at 2026-12-09T23:00:00Z); ntfy skipped (NTFY_TOPIC secret not set)"
+  },
+  {
+    "theme_id": "tale_koch_forgotten_bitcoin",
+    "topic_key": "tale:koch_forgotten_bitcoin",
+    "title": "$27 Of Forgotten Bitcoin Bought An Apartment 🏠",
+    "hook_number": "$27",
+    "date": "2026-12-10T15:29:45.766990+00:00",
+    "note": "uploaded VrSdKx7LKfM (private, public at 2026-12-10T23:00:00Z); ntfy skipped (NTFY_TOPIC secret not set)"
   }
 ]
