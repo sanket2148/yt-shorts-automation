@@ -96,5 +96,13 @@
     "hook_number": "$70 MILLION",
     "date": "2026-12-11T16:35:02.227913+00:00",
     "note": "uploaded 1azsZhk7vsM (private, public at 2026-12-12T23:00:00Z); ntfy skipped (NTFY_TOPIC secret not set)"
+  },
+  {
+    "theme_id": "inflation_trap",
+    "topic_key": "inflation_trap:cash_amount=100000,inflation_rate=0.035,years=20",
+    "title": "Cash Is A Trap: $49,743 Lost To Inflation ⚠️",
+    "hook_number": "$49,743",
+    "date": "2026-12-12T15:43:05.523939+00:00",
+    "note": "uploaded YD1R47WXG64 (private, public at 2026-12-13T23:00:00Z); ntfy skipped (NTFY_TOPIC secret not set)"
   }
 ]
