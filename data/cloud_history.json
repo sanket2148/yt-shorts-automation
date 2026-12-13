@@ -104,5 +104,13 @@
     "hook_number": "$49,743",
     "date": "2026-12-12T15:43:05.523939+00:00",
     "note": "uploaded YD1R47WXG64 (private, public at 2026-12-13T23:00:00Z); ntfy skipped (NTFY_TOPIC secret not set)"
+  },
+  {
+    "theme_id": "tale_red_paperclip_house",
+    "topic_key": "tale:red_paperclip_house",
+    "title": "He Traded 1 Red Paperclip For A House 📎",
+    "hook_number": "1 PAPERCLIP",
+    "date": "2026-12-13T14:34:26.501113+00:00",
+    "note": "uploaded Kb7QQfnPUeQ (private, public at 2026-12-13T23:00:00Z); ntfy skipped (NTFY_TOPIC secret not set)"
   }
 ]
