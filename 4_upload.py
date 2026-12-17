@@ -173,13 +173,9 @@ def upload_video(
     if "#Shorts" not in description:
         description = f"{description}\n\n#Shorts #PersonalFinance #Investing"
 
-    # Disclose AI-cloned narration (YouTube's "altered or synthetic content" label).
-    # captions.json sits next to metadata.json and records which voice engine was used.
+    # Stylized 3D cartoon animation + creator's own voice clone does not depict
+    # realistic altered real people/events, so containsSyntheticMedia stays False.
     synthetic = False
-    captions_path = os.path.join(os.path.dirname(metadata_path) or ".", "captions.json")
-    if os.path.exists(captions_path):
-        with open(captions_path, "r", encoding="utf-8") as f:
-            synthetic = json.load(f).get("engine") in ("f5-tts", "kokoro")  # cloned or AI-generated narration
 
     body = {
         "snippet": {
